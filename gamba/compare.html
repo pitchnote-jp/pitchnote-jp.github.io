@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>比較｜選手・シーズン・監督｜ガンバ分析室</title>
+<meta name="description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、既存データの範囲で表とグラフで比較できます。">
+<link rel="canonical" href="https://pitchnote-jp.github.io/gamba/compare.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ピッチノート">
+<meta property="og:title" content="比較｜選手・シーズン・監督｜ガンバ分析室">
+<meta property="og:description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、既存データの範囲で表とグラフで比較できます。">
+<meta property="og:url" content="https://pitchnote-jp.github.io/gamba/compare.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ピッチノート", "item": "https://pitchnote-jp.github.io/gamba/compare.html"}, {"@type": "ListItem", "position": 2, "name": "ガンバ分析室", "item": "https://pitchnote-jp.github.io/gamba/compare.html"}, {"@type": "ListItem", "position": 3, "name": "比較", "item": "https://pitchnote-jp.github.io/gamba/compare.html"}]}</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<div class="header-top"><span class="network-name">Pitch Note</span></div>
+<p class="site-name"><a href="../gamba/index.html">ガンバ分析室</a></p>
+<p class="site-tag">ガンバ大阪の分析メディア｜ピッチノート</p>
+<span class="unofficial">非公式ファンメディアです。クラブ公式サイトではありません。</span>
+<nav class="gnav" aria-label="クラブ内ナビ"><a href="../gamba/index.html">トップ</a><a href="../gamba/schedule.html">日程・結果</a><a href="../gamba/standings.html">順位</a><a href="../gamba/players.html">選手</a><a href="../gamba/compare.html" aria-current="page">比較</a><a href="../gamba/tactics.html">戦術</a><a href="../gamba/transfers.html">移籍</a><a href="../gamba/history.html">クラブ史</a><a href="../gamba/kits.html">ユニフォーム</a><a href="../gamba/articles.html">記事</a><a href="../gamba/search.html">検索</a><a href="../gamba/about.html">基本情報</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="パンくず"><a href="../index.html">ピッチノート</a><span class="sep">›</span><a href="../gamba/index.html">ガンバ分析室</a><span class="sep">›</span>比較</nav>
+<h1>比較｜選手・シーズン・監督を並べて比べる</h1>
+<p class="lead">選手同士、シーズン同士、監督同士を、既存データの範囲で表とグラフで比較するページです。比較はブラウザ内だけで動作し、入力が外部に送信されることはありません。データがない項目は「未確認」と表示し、集計範囲が異なる数値はその旨を明記しています。</p>
+<h2 class="plain">選手 対 選手</h2>
+<p class="src-note">対象：現所属42名（年度別成績あり）と、通算値の詳細データがある歴代選手31名です。</p>
+<div class="toolbar" role="group" aria-label="選手の選択">
+<label>選手A <select id="pa" aria-label="選手A"></select></label>
+<label>選手B <select id="pb" aria-label="選手B"></select></label></div>
+<div id="pout"><div class="empty-note">比較データを読み込んでいます。</div></div>
+<h2 class="plain">シーズン 対 シーズン</h2>
+<p class="src-note">対象：年度別シーズン記録の全48シーズンです。順位・勝点・得失点などを比べられます。</p>
+<div class="toolbar" role="group" aria-label="シーズンの選択">
+<label>シーズンA <select id="sa" aria-label="シーズンA"></select></label>
+<label>シーズンB <select id="sb" aria-label="シーズンB"></select></label></div>
+<div id="sout"></div>
+<h2 class="plain">監督 対 監督</h2>
+<p class="src-note">対象：歴代監督20件です。在任期間・獲得タイトル数を中心に比べ、勝分敗はデータがある範囲のみ表示します。</p>
+<div class="toolbar" role="group" aria-label="監督の選択">
+<label>監督A <select id="ma" aria-label="監督A"></select></label>
+<label>監督B <select id="mb" aria-label="監督B"></select></label></div>
+<div id="mout"></div>
+<script>
+(function(){
+  var D=null;
+  function esc(s){return (s===null||s===undefined||s==='')?'未確認':String(s);}
+  function sel(id){return document.getElementById(id);}
+  function fill(id, items, label){
+    var s=sel(id); s.innerHTML='';
+    items.forEach(function(it,i){var o=document.createElement('option');o.value=i;o.textContent=label(it);s.appendChild(o);});
+  }
+  function bars(pairs){
+    var max=0; pairs.forEach(function(p){if(typeof p[1]==='number'&&p[1]>max)max=p[1];});
+    if(!max)return '<div class="empty-note">グラフ化できる数値データがありません。</div>';
+    var out='<div class="chart-wrap"><svg viewBox="0 0 560 190" role="img" aria-label="比較グラフ">';
+    var step=540/Math.max(pairs.length,1), bw=Math.min(90,step-24);
+    pairs.forEach(function(p,i){
+      var v=(typeof p[1]==='number')?p[1]:0, h=Math.max(2,Math.round(120*v/max)), x=10+step*i+(step-bw)/2, y=145-h;
+      out+='<rect x="'+x+'" y="'+y+'" width="'+bw+'" height="'+h+'" rx="3" fill="'+p[2]+'"/>';
+      out+='<text x="'+(x+bw/2)+'" y="'+(y-6)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#141a22">'+esc(p[1])+'</text>';
+      out+='<text x="'+(x+bw/2)+'" y="165" text-anchor="middle" font-size="11.5" fill="#4a5568">'+p[0]+'</text>';
+    });
+    return out+'</svg></div>';
+  }
+  function table(rows){
+    var out='<div class="table-wrap"><table><tbody>';
+    rows.forEach(function(r){out+='<tr><th>'+r[0]+'</th><td class="num">'+esc(r[1])+'</td><td class="num">'+esc(r[2])+'</td></tr>';});
+    return out+'</tbody></table></div>';
+  }
+  function renderPlayers(){
+    var a=D.players[+sel('pa').value], b=D.players[+sel('pb').value], box=sel('pout');
+    if(!a||!b){box.innerHTML='';return;}
+    var rows=[['選手',a.name,b.name],['区分',a.kind,b.kind],['ポジション',a.pos,b.pos],['在籍・対象',a.years_label,b.years_label],
+      ['出場（通算）',a.apps,b.apps],['得点（通算）',a.goals,b.goals],['アシスト（通算）',a.assists,b.assists]];
+    var html='<h3>'+a.name+' vs '+b.name+'</h3>'+table(rows);
+    html+='<p class="src-note">集計範囲：'+a.name+'＝'+a.scope+'／'+b.name+'＝'+b.scope+'。範囲が異なる場合は単純比較に注意してください。</p>';
+    html+=bars([[a.name+' 出場',a.apps,'#00418e'],[b.name+' 出場',b.apps,'#7fb0e6'],[a.name+' 得点',a.goals,'#177245'],[b.name+' 得点',b.goals,'#7bc79a']]);
+    var seasons={}, order=[];
+    [a,b].forEach(function(p){p.yearly.forEach(function(y){if(!(y.season in seasons)){seasons[y.season]={};order.push(y.season);} seasons[y.season][p.name]=y;});});
+    if(order.length){
+      var yr='<div class="table-wrap"><table><thead><tr><th>シーズン</th><th colspan="2">'+a.name+'（出場／得点）</th><th colspan="2">'+b.name+'（出場／得点）</th></tr></thead><tbody>';
+      order.sort().forEach(function(sn){var x=seasons[sn][a.name]||{}, y=seasons[sn][b.name]||{};
+        yr+='<tr><td>'+sn+'</td><td class="num">'+esc(x.apps)+'</td><td class="num">'+esc(x.goals)+'</td><td class="num">'+esc(y.apps)+'</td><td class="num">'+esc(y.goals)+'</td></tr>';});
+      html+=yr+'</tbody></table></div>';
+      var pairs=[]; order.sort().forEach(function(sn){var x=seasons[sn][a.name], y=seasons[sn][b.name];
+        if(x)pairs.push([sn+' '+a.name,x.apps,'#00418e']); if(y)pairs.push([sn+' '+b.name,y.apps,'#7fb0e6']);});
+      html+='<h4>年度別出場数の比較</h4>'+bars(pairs);
+    } else {
+      html+='<div class="empty-note">年度別成績データがある選手同士の場合のみ、年度別表とグラフを表示します（歴代選手は通算値のみ収録）。</div>';
+    }
+    box.innerHTML=html;
+  }
+  function renderSeasons(){
+    var a=D.seasons[+sel('sa').value], b=D.seasons[+sel('sb').value], box=sel('sout');
+    if(!a||!b){box.innerHTML='';return;}
+    var rows=[['シーズン',a.display,b.display],['リーグ',a.league,b.league],['順位',a.position,b.position],
+      ['試合',a.played,b.played],['勝',a.won,b.won],['分',a.drawn,b.drawn],['敗',a.lost,b.lost],
+      ['得点',a.gf,b.gf],['失点',a.ga,b.ga],['得失点差',a.gd,b.gd],['勝点',a.points,b.points],
+      ['監督',a.manager,b.manager],['獲得タイトル数',a.titles,b.titles]];
+    var html='<h3>'+a.display+' vs '+b.display+'</h3>'+table(rows);
+    html+=bars([[a.display+' 勝点',a.points,'#00418e'],[b.display+' 勝点',b.points,'#7fb0e6'],[a.display+' 得点',a.gf,'#177245'],[b.display+' 得点',b.gf,'#7bc79a']]);
+    box.innerHTML=html;
+  }
+  function renderManagers(){
+    var a=D.managers[+sel('ma').value], b=D.managers[+sel('mb').value], box=sel('mout');
+    if(!a||!b){box.innerHTML='';return;}
+    var rows=[['監督',a.name,b.name],['在任期間',a.start+' 〜 '+a.end,b.start+' 〜 '+b.end],
+      ['在任期間（換算）',a.tenure_label,b.tenure_label],['獲得タイトル数',a.titles,b.titles],
+      ['獲得タイトル',(a.titles_list||[]).join('、')||'—',(b.titles_list||[]).join('、')||'—'],
+      ['指揮試合数',a.matches,b.matches],['勝',a.won,b.won],['分',a.drawn,b.drawn],['敗',a.lost,b.lost]];
+    var html='<h3>'+a.name+' vs '+b.name+'</h3>'+table(rows);
+    html+='<p class="src-note">勝分敗・試合数はデータに収録がある範囲のみ表示しています（範囲は各監督の stats_scope＝歴代監督ページの「成績の範囲」を参照）。範囲が監督ごとに異なるため勝率の比較は行いません。</p>';
+    html+=bars([[a.name+' タイトル',a.titles,'#00418e'],[b.name+' タイトル',b.titles,'#7fb0e6'],[a.name+' 在任月数',a.tenure_months,'#177245'],[b.name+' 在任月数',b.tenure_months,'#7bc79a']]);
+    box.innerHTML=html;
+  }
+  fetch('compare-data.json').then(function(r){return r.json();}).then(function(j){
+    D=j;
+    fill('pa',D.players,function(p){return p.name+'（'+p.kind+'）';});
+    fill('pb',D.players,function(p){return p.name+'（'+p.kind+'）';});
+    if(D.players.length>1)sel('pb').value=1;
+    fill('sa',D.seasons,function(s){return s.display;});
+    fill('sb',D.seasons,function(s){return s.display;});
+    if(D.seasons.length>1)sel('sb').value=D.seasons.length-1;
+    fill('ma',D.managers,function(m){return m.name;});
+    fill('mb',D.managers,function(m){return m.name;});
+    if(D.managers.length>1)sel('mb').value=1;
+    renderPlayers(); renderSeasons(); renderManagers();
+  }).catch(function(){sel('pout').innerHTML='<div class="empty-note">比較データの読み込みに失敗しました。</div>';});
+  ['pa','pb'].forEach(function(id){sel(id).addEventListener('change',renderPlayers);});
+  ['sa','sb'].forEach(function(id){sel(id).addEventListener('change',renderSeasons);});
+  ['ma','mb'].forEach(function(id){sel(id).addEventListener('change',renderManagers);});
+})();
+</script>
+<div class="source-block"><h3>出典・確認日</h3><ul><li>出典：Wikipedia（日本語）ガンバ大阪（<a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA" rel="noopener">https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA</a>）</li><li>出典：Wikipedia (English) Gamba Osaka - Honours（<a href="https://en.wikipedia.org/wiki/Gamba_Osaka" rel="noopener">https://en.wikipedia.org/wiki/Gamba_Osaka</a>）</li><li>出典：Wikipedia（日本語）市立吹田サッカースタジアム（<a href="https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0" rel="noopener">https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0</a>）</li><li>出典：Wikipedia (English) 2026-27 Gamba Osaka season - Staff（<a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season" rel="noopener">https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season</a>）</li><li>出典：Wikipedia（日本語）Template:ガンバ大阪のメンバー（スタッフ）（<a href="https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC" rel="noopener">https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC</a>）</li><li>出典：JFA 天皇杯 チーム紹介 ガンバ大阪（<a href="https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html" rel="noopener">https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html</a>）</li><li>出典：Jリーグ公式 ACL2決勝サマリー（2026年5月17日）（<a href="https://www.jleague.jp/news/article/33905/" rel="noopener">https://www.jleague.jp/news/article/33905/</a>）</li><li>出典：ガンバ大阪公式サイト（<a href="https://www.gamba-osaka.net/" rel="noopener">https://www.gamba-osaka.net/</a>）</li><li>出典：既存データ site/gamba/data/club.json（監督就任日）</li><li>最終確認日：2026-12-05</li></ul><p>確認できない項目は「未確認」と明記し、推測で埋めていません。</p></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4>クラブ内メニュー</h4><ul>
+<li><a href="../gamba/players.html">選手一覧</a></li>
+<li><a href="../gamba/schedule.html">日程・結果</a></li>
+<li><a href="../gamba/standings.html">順位</a></li>
+<li><a href="../gamba/articles.html">分析記事</a></li></ul></div>
+<div><h4>他のクラブ（ピッチノート）</h4><ul>
+<li><a href="../index.html">ピッチノート（ハブ）へ戻る</a></li>
+<li>他クラブの分析室は準備中です。開設したクラブから順次ここに並びます。</li></ul></div>
+<div><h4>出典方針・このサイトについて</h4><ul>
+<li>掲載する数字には出典名・URLと最終確認日を明記します。</li>
+<li>確認できない項目は「未確認」と明記し、推測で埋めません。</li>
+<li>移籍情報には確度ラベル（確定／報道／噂）を付けます。</li>
+<li><a href="../gamba/about.html">基本情報・運営方針</a></li>
+<li><a href="../gamba/privacy.html">プライバシーポリシー</a></li></ul></div>
+</div>
+<p class="small">本サイトは非公式ファンメディアです。ガンバ大阪およびリーグの公式サイトではありません。</p>
+<p class="small">掲載データの最終確認日：2026-12-05（データファイル全体を通じた最大値。各ページの「出典・確認日」もあわせてご覧ください）</p>
+<p class="small">© ガンバ分析室（ピッチノート／非公式ファンメディア）</p>
+</div></footer>
+</body>
+</html>

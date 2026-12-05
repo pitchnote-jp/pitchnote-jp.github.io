@@ -1,0 +1,2524 @@
+{
+ "managers": [
+  {
+   "drawn": null,
+   "end": "1991",
+   "lost": null,
+   "matches": null,
+   "name": "水口洋次",
+   "scope": "",
+   "start": "1980-04",
+   "tenure_label": "11年9か月",
+   "tenure_months": 141,
+   "titles": 3,
+   "titles_list": [
+    "天皇杯 1990",
+    "JSL2部優勝 1985/86（1部昇格）",
+    "JSL2部準優勝 1987/88（1部復帰）"
+   ],
+   "won": null
+  },
+  {
+   "drawn": 0,
+   "end": "1994-12",
+   "lost": 49,
+   "matches": 80,
+   "name": "釜本邦茂",
+   "scope": "Jリーグ（J1）リーグ戦のみ 1993-1994合計。1991-92のJSL・カップ戦は含まない。公式ヒストリー年度別リーグ成績（1993:16勝20敗、1994:15勝29敗）からの合算。当時は延長・PK等で引き分けなし。",
+   "start": "1991",
+   "tenure_label": "4年0か月",
+   "tenure_months": 48,
+   "titles": 0,
+   "titles_list": [],
+   "won": 31
+  },
+  {
+   "drawn": 0,
+   "end": "1995-12",
+   "lost": 34,
+   "matches": 52,
+   "name": "ジークフリート・ヘルト",
+   "scope": "J1リーグ戦のみ 1995（サントリー10勝16敗＋ニコス8勝18敗、公式ヒストリー合算）。引き分けなし時代。",
+   "start": "1995-01",
+   "tenure_label": "1年0か月",
+   "tenure_months": 12,
+   "titles": 0,
+   "titles_list": [],
+   "won": 18
+  },
+  {
+   "drawn": 0,
+   "end": "1997-12",
+   "lost": 31,
+   "matches": 62,
+   "name": "ヨジップ・クゼ",
+   "scope": "J1リーグ戦のみ 1996-1997合計（1996:11勝19敗、1997:20勝12敗、公式ヒストリー合算）。1997年天皇杯はコンシリアが指揮したため含む試合はリーグ戦のみで整合。",
+   "start": "1995-12",
+   "tenure_label": "2年1か月",
+   "tenure_months": 25,
+   "titles": 0,
+   "titles_list": [],
+   "won": 31
+  },
+  {
+   "drawn": 0,
+   "end": "1998-06",
+   "lost": 10,
+   "matches": 17,
+   "name": "フリードリッヒ・コンシリア",
+   "scope": "J1リーグ戦のみ 1998年1stステージ（7勝10敗、公式ヒストリー）。1997年天皇杯（ベスト4）指揮分は含まない。",
+   "start": "1997-12",
+   "tenure_label": "7か月",
+   "tenure_months": 7,
+   "titles": 0,
+   "titles_list": [],
+   "won": 7
+  },
+  {
+   "drawn": 0,
+   "end": "1999-06",
+   "lost": 21,
+   "matches": 32,
+   "name": "フレデリック・アントネッティ",
+   "scope": "J1リーグ戦のみ（1998年2ndステージ5勝12敗＋1999年1stステージ6勝9敗、公式ヒストリー合算）",
+   "start": "1998-05",
+   "tenure_label": "1年2か月",
+   "tenure_months": 14,
+   "titles": 0,
+   "titles_list": [],
+   "won": 11
+  },
+  {
+   "drawn": null,
+   "end": "2001-10",
+   "lost": null,
+   "matches": null,
+   "name": "早野宏史",
+   "scope": "",
+   "start": "1999-06",
+   "tenure_label": "2年5か月",
+   "tenure_months": 29,
+   "titles": 0,
+   "titles_list": [],
+   "won": null
+  },
+  {
+   "drawn": 1,
+   "end": "2001-12",
+   "lost": 3,
+   "matches": 7,
+   "name": "竹本一彦",
+   "scope": "J1リーグ戦のみ 2001年2ndステージ残り7試合（ブログ/二次資料による。有力情報として扱う）",
+   "start": "2001-10",
+   "tenure_label": "3か月",
+   "tenure_months": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": 3
+  },
+  {
+   "drawn": 67,
+   "end": "2011-12",
+   "lost": 89,
+   "matches": 328,
+   "name": "西野朗",
+   "scope": "J1リーグ戦のみ 2002-2011合計。公式ヒストリー各年度リーグ成績の合算（2002:19-1-10、2003:10-9-11、2004:15-6-9、2005:18-6-10、2006:20-6-8、2007:19-10-5、2008:14-8-12、2009:18-6-10、2010:18-8-8、2011:21-7-6）",
+   "start": "2002-01",
+   "tenure_label": "10年0か月",
+   "tenure_months": 120,
+   "titles": 6,
+   "titles_list": [
+    "J1リーグ優勝 2005",
+    "Jリーグカップ優勝 2007",
+    "天皇杯優勝 2008, 2009",
+    "AFCチャンピオンズリーグ優勝 2008",
+    "FUJI XEROX SUPER CUP優勝 2007",
+    "パンパシフィックチャンピオンシップ優勝 2008"
+   ],
+   "won": 172
+  },
+  {
+   "drawn": null,
+   "end": "2012-03-26",
+   "lost": null,
+   "matches": null,
+   "name": "ジョゼ・カルロス・セホーン",
+   "scope": "",
+   "start": "2012-01",
+   "tenure_label": "3か月",
+   "tenure_months": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": null
+  },
+  {
+   "drawn": 11,
+   "end": "2012-12",
+   "lost": 11,
+   "matches": 31,
+   "name": "松波正信",
+   "scope": "J1リーグ戦のみ 2012年残り31試合。公式ヒストリー通年成績9勝11分14敗からセホーン分（開幕3連敗）を差し引いた推計合算。天皇杯準優勝等のカップ戦は含まない。",
+   "start": "2012-03-26",
+   "tenure_label": "10か月",
+   "tenure_months": 10,
+   "titles": 0,
+   "titles_list": [],
+   "won": 9
+  },
+  {
+   "drawn": 44,
+   "end": "2017-12",
+   "lost": 44,
+   "matches": 178,
+   "name": "長谷川健太",
+   "scope": "リーグ戦のみ（J2 2013＋J1 2014-2017）。公式ヒストリー合算：2013 J2 25-12-5、2014 19-6-9、2015 18-9-7、2016 17-7-10、2017 11-10-13",
+   "start": "2013-01",
+   "tenure_label": "5年0か月",
+   "tenure_months": 60,
+   "titles": 5,
+   "titles_list": [
+    "J2リーグ優勝 2013",
+    "J1リーグ優勝 2014",
+    "Jリーグカップ優勝 2014",
+    "天皇杯優勝 2014, 2015",
+    "FUJI XEROX SUPER CUP優勝 2015"
+   ],
+   "won": 90
+  },
+  {
+   "drawn": 3,
+   "end": "2018-07-23",
+   "lost": 10,
+   "matches": 17,
+   "name": "レヴィー・クルピ",
+   "scope": "J1リーグ戦のみ 2018年第17節終了時点。Jリーグ公式発表による。",
+   "start": "2018-01",
+   "tenure_label": "7か月",
+   "tenure_months": 7,
+   "titles": 0,
+   "titles_list": [],
+   "won": 4
+  },
+  {
+   "drawn": 23,
+   "end": "2021-05-14",
+   "lost": 29,
+   "matches": 95,
+   "name": "宮本恒靖",
+   "scope": "J1リーグ戦のみ・収録済み試合からの集計（対象範囲：2018年7月23日就任後〜2021年5月14日解任まで。内訳：2018年残り17試合10勝3分4敗、2019年34試合12勝11分11敗、2020年34試合20勝5分9敗、2021年10試合1勝4分5敗）。data/matches-registry.json（J1リーグ戦2014-2025は全試合収録済み）から監督在任期間で切り分けて集計。カップ戦・ACL・天皇杯は含まない。通算成績ではなく対象範囲内の集計値",
+   "start": "2018-07-23",
+   "tenure_label": "2年11か月",
+   "tenure_months": 35,
+   "titles": 0,
+   "titles_list": [],
+   "won": 43
+  },
+  {
+   "drawn": 4,
+   "end": "2021-12",
+   "lost": 13,
+   "matches": 28,
+   "name": "松波正信",
+   "scope": "J1リーグ戦のみ・収録済み試合からの集計（対象範囲：2021年5月14日就任後〜2021シーズン終了までの残り28試合）。data/matches-registry.json（J1リーグ戦2014-2025は全試合収録済み）から監督在任期間で切り分けて集計。カップ戦・ACL・天皇杯は含まない。通算成績ではなく対象範囲内の集計値",
+   "start": "2021-05-14",
+   "tenure_label": "8か月",
+   "tenure_months": 8,
+   "titles": 0,
+   "titles_list": [],
+   "won": 11
+  },
+  {
+   "drawn": 7,
+   "end": "2022-08-17",
+   "lost": 12,
+   "matches": 24,
+   "name": "片野坂知宏",
+   "scope": "J1リーグ戦のみ 2022年解任時点までの24試合（二次資料・報道による合算）",
+   "start": "2022-01",
+   "tenure_label": "8か月",
+   "tenure_months": 8,
+   "titles": 0,
+   "titles_list": [],
+   "won": 5
+  },
+  {
+   "drawn": 3,
+   "end": "2022-12",
+   "lost": 3,
+   "matches": 10,
+   "name": "松田浩",
+   "scope": "J1リーグ戦のみ 2022年残り10試合（二次資料による）",
+   "start": "2022-08-17",
+   "tenure_label": "5か月",
+   "tenure_months": 5,
+   "titles": 0,
+   "titles_list": [],
+   "won": 4
+  },
+  {
+   "drawn": 27,
+   "end": "2025-12",
+   "lost": 49,
+   "matches": 137,
+   "name": "ダニエル・ポヤトス",
+   "scope": "全公式戦相当（Playmakerstats/zerozero集計）。リーグ戦のみではない。リーグ年度成績は公式ヒストリー：2023年16位、2024年4位（18勝12分8敗）、2025年9位（17勝6分15敗）",
+   "start": "2023-01",
+   "tenure_label": "3年0か月",
+   "tenure_months": 36,
+   "titles": 1,
+   "titles_list": [
+    "AFCチャンピオンズリーグ2 2025/26 優勝への出場権獲得（2024年4位・ACL2出場権。優勝自体は後任ヴィッシング期）"
+   ],
+   "won": 61
+  },
+  {
+   "drawn": 11,
+   "end": "2026-07-10",
+   "lost": 6,
+   "matches": 27,
+   "name": "イェンス・ヴィッシング",
+   "scope": "全公式戦相当（Playmakerstats集計、2026-12-03更新時点）。J1百年構想リーグのリーグ戦成績は特殊形式：WEST 5位（5勝5PK勝3PK敗5敗）＋プレーオフで最終9位（公式ヒストリー）",
+   "start": "2025-12-12",
+   "tenure_label": "8か月",
+   "tenure_months": 8,
+   "titles": 1,
+   "titles_list": [
+    "AFCチャンピオンズリーグ2 2025/26 優勝"
+   ],
+   "won": 10
+  },
+  {
+   "drawn": 8,
+   "end": "現在",
+   "lost": 9,
+   "matches": 26,
+   "name": "明神智和",
+   "scope": "全公式戦相当（Playmakerstats集計、2026-12-03更新時点。在任中のため変動する）",
+   "start": "2026-07-18",
+   "tenure_label": "6か月",
+   "tenure_months": 6,
+   "titles": 0,
+   "titles_list": [],
+   "won": 9
+  }
+ ],
+ "players": [
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-camara-ali",
+   "kind": "現所属",
+   "name": "アリ・カマラ",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 41,
+   "assists": 8,
+   "goals": 12,
+   "id": "cur-jebali-issam",
+   "kind": "現所属",
+   "name": "イッサム・ジェバリ",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 29,
+     "assists": 5,
+     "goals": 7,
+     "minutes": 1446,
+     "season": "2025"
+    },
+    {
+     "apps": 12,
+     "assists": 3,
+     "goals": 5,
+     "minutes": 871,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 9,
+   "assists": 0,
+   "goals": 1,
+   "id": "cur-adams-eli",
+   "kind": "現所属",
+   "name": "イーライ・アダムス",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 9,
+     "assists": 0,
+     "goals": 1,
+     "minutes": 340,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 19,
+   "assists": 2,
+   "goals": 3,
+   "id": "cur-welton",
+   "kind": "現所属",
+   "name": "ウェルトン",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 14,
+     "assists": 2,
+     "goals": 1,
+     "minutes": 743,
+     "season": "2025"
+    },
+    {
+     "apps": 5,
+     "assists": 0,
+     "goals": 2,
+     "minutes": 259,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 41,
+   "assists": 3,
+   "goals": 10,
+   "id": "cur-hummet-deniz",
+   "kind": "現所属",
+   "name": "デニス・ヒュメット",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 29,
+     "assists": 3,
+     "goals": 7,
+     "minutes": 1760,
+     "season": "2025"
+    },
+    {
+     "apps": 12,
+     "assists": 0,
+     "goals": 3,
+     "minutes": 688,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 1,
+   "assists": 0,
+   "goals": 1,
+   "id": "cur-juanpe",
+   "kind": "現所属",
+   "name": "フアンペ",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 1,
+     "assists": 0,
+     "goals": 1,
+     "minutes": 73,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 48,
+   "assists": 1,
+   "goals": 0,
+   "id": "cur-ichimori-jun",
+   "kind": "現所属",
+   "name": "一森純",
+   "pos": "GK",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 37,
+     "assists": 1,
+     "goals": 0,
+     "minutes": 3330,
+     "season": "2025"
+    },
+    {
+     "apps": 11,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 952,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 9,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-miura-genta",
+   "kind": "現所属",
+   "name": "三浦弦太",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 8,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 516,
+     "season": "2025"
+    },
+    {
+     "apps": 1,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 17,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 2,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-nakatsumi-naru",
+   "kind": "現所属",
+   "name": "中積爲",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 2,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 57,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 51,
+   "assists": 1,
+   "goals": 3,
+   "id": "cur-nakatani-shinnosuke",
+   "kind": "現所属",
+   "name": "中谷進之介",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 35,
+     "assists": 0,
+     "goals": 2,
+     "minutes": 3069,
+     "season": "2025"
+    },
+    {
+     "apps": 16,
+     "assists": 1,
+     "goals": 1,
+     "minutes": 1440,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 17,
+   "assists": 1,
+   "goals": 0,
+   "id": "cur-nakano-shinya",
+   "kind": "現所属",
+   "name": "中野伸哉",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 7,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 27,
+     "season": "2025"
+    },
+    {
+     "apps": 10,
+     "assists": 1,
+     "goals": 0,
+     "minutes": 419,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-maruoka-kaita",
+   "kind": "現所属",
+   "name": "丸岡海太",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 18,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-sasaki-shogo",
+   "kind": "現所属",
+   "name": "佐々木翔悟",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 7,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 323,
+     "season": "2025"
+    },
+    {
+     "apps": 11,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 575,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 28,
+   "assists": 0,
+   "goals": 4,
+   "id": "cur-kurata-shu",
+   "kind": "現所属",
+   "name": "倉田秋",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 25,
+     "assists": 0,
+     "goals": 4,
+     "minutes": 1095,
+     "season": "2025"
+    },
+    {
+     "apps": 3,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 104,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 20,
+   "assists": 3,
+   "goals": 0,
+   "id": "cur-hatsuse-ryo",
+   "kind": "現所属",
+   "name": "初瀬亮",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 5,
+     "assists": 2,
+     "goals": 0,
+     "minutes": 330,
+     "season": "2025"
+    },
+    {
+     "apps": 15,
+     "assists": 1,
+     "goals": 0,
+     "minutes": 1035,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 38,
+   "assists": 4,
+   "goals": 1,
+   "id": "cur-handa-riku",
+   "kind": "現所属",
+   "name": "半田陸",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 38,
+     "assists": 4,
+     "goals": 1,
+     "minutes": 3410,
+     "season": "2025"
+    },
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 2,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-yoshihara-yuki",
+   "kind": "現所属",
+   "name": "吉原優輝",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 2,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 57,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 7,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-nawata-gaku",
+   "kind": "現所属",
+   "name": "名和田我空",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 4,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 96,
+     "season": "2025"
+    },
+    {
+     "apps": 3,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 134,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 7,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-toshida-yusei",
+   "kind": "現所属",
+   "name": "土信田悠生",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 7,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 283,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 12,
+   "assists": 1,
+   "goals": 1,
+   "id": "cur-okunuki-kanji",
+   "kind": "現所属",
+   "name": "奥抜侃志",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 12,
+     "assists": 1,
+     "goals": 1,
+     "minutes": 400,
+     "season": "2025"
+    },
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 40,
+   "assists": 2,
+   "goals": 10,
+   "id": "cur-usami-takashi",
+   "kind": "現所属",
+   "name": "宇佐美貴史",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 29,
+     "assists": 2,
+     "goals": 8,
+     "minutes": 1930,
+     "season": "2025"
+    },
+    {
+     "apps": 11,
+     "assists": 0,
+     "goals": 2,
+     "minutes": 587,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 30,
+   "assists": 3,
+   "goals": 2,
+   "id": "cur-abe-shuto",
+   "kind": "現所属",
+   "name": "安部柊斗",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 15,
+     "assists": 1,
+     "goals": 2,
+     "minutes": 1249,
+     "season": "2025"
+    },
+    {
+     "apps": 15,
+     "assists": 2,
+     "goals": 0,
+     "minutes": 1266,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 5,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-ogashiwa-tsuyoshi",
+   "kind": "現所属",
+   "name": "小柏剛",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 5,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 72,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 47,
+   "assists": 4,
+   "goals": 7,
+   "id": "cur-yamashita-ryoya",
+   "kind": "現所属",
+   "name": "山下諒也",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 34,
+     "assists": 1,
+     "goals": 7,
+     "minutes": 2224,
+     "season": "2025"
+    },
+    {
+     "apps": 13,
+     "assists": 3,
+     "goals": 0,
+     "minutes": 1163,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 2,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-okamoto-arata",
+   "kind": "現所属",
+   "name": "岡本新大",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 2,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 4,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 37,
+   "assists": 2,
+   "goals": 4,
+   "id": "cur-kishimoto-takeru",
+   "kind": "現所属",
+   "name": "岸本武流",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 24,
+     "assists": 0,
+     "goals": 4,
+     "minutes": 677,
+     "season": "2025"
+    },
+    {
+     "apps": 13,
+     "assists": 2,
+     "goals": 0,
+     "minutes": 905,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-zhang-aolin",
+   "kind": "現所属",
+   "name": "張奥林",
+   "pos": "GK",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 4,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-higashiguchi-masaaki",
+   "kind": "現所属",
+   "name": "東口順昭",
+   "pos": "GK",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 1,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 90,
+     "season": "2025"
+    },
+    {
+     "apps": 3,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 214,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-hayashi-daichi",
+   "kind": "現所属",
+   "name": "林大地",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 3,
+   "assists": 0,
+   "goals": 1,
+   "id": "cur-uenaka-asahi",
+   "kind": "現所属",
+   "name": "植中朝日",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 3,
+     "assists": 0,
+     "goals": 1,
+     "minutes": 184,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-yokoi-yuya",
+   "kind": "現所属",
+   "name": "横井佑弥",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 3,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-ikegaya-ginjiro",
+   "kind": "現所属",
+   "name": "池谷銀姿郎",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 3,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 225,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 1,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-tono-taiki",
+   "kind": "現所属",
+   "name": "當野泰生",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 1,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 7,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 43,
+   "assists": 0,
+   "goals": 1,
+   "id": "cur-fukuoka-shota",
+   "kind": "現所属",
+   "name": "福岡将太",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 34,
+     "assists": 0,
+     "goals": 1,
+     "minutes": 2928,
+     "season": "2025"
+    },
+    {
+     "apps": 9,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 728,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 35,
+   "assists": 1,
+   "goals": 1,
+   "id": "cur-mito-rin",
+   "kind": "現所属",
+   "name": "美藤倫",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 23,
+     "assists": 1,
+     "goals": 1,
+     "minutes": 1056,
+     "season": "2025"
+    },
+    {
+     "apps": 12,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 944,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 3,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-araki-rui",
+   "kind": "現所属",
+   "name": "荒木琉偉",
+   "pos": "GK",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 3,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 270,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 6,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-fujiwara-soya",
+   "kind": "現所属",
+   "name": "藤原奏哉",
+   "pos": "DF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 6,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 477,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-fujimoto-yoshiki",
+   "kind": "現所属",
+   "name": "藤本祥輝",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 7,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-sumi-kohshiro",
+   "kind": "現所属",
+   "name": "角昂志郎",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 7,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 296,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 0,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-nobata-yuma",
+   "kind": "現所属",
+   "name": "野畑優真",
+   "pos": "GK",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 0,
+     "assists": 0,
+     "goals": 0,
+     "minutes": null,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 40,
+   "assists": 0,
+   "goals": 0,
+   "id": "cur-suzuki-tokuma",
+   "kind": "現所属",
+   "name": "鈴木徳真",
+   "pos": "MF",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 33,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 1908,
+     "season": "2025"
+    },
+    {
+     "apps": 7,
+     "assists": 0,
+     "goals": 0,
+     "minutes": 413,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 22,
+   "assists": 2,
+   "goals": 2,
+   "id": "cur-meshino-ryotaro",
+   "kind": "現所属",
+   "name": "食野亮太郎",
+   "pos": "FW",
+   "scope": "squad の年度別成績の合算",
+   "yearly": [
+    {
+     "apps": 9,
+     "assists": 2,
+     "goals": 0,
+     "minutes": 370,
+     "season": "2025"
+    },
+    {
+     "apps": 13,
+     "assists": 0,
+     "goals": 2,
+     "minutes": 687,
+     "season": "2026-27"
+    }
+   ],
+   "years_label": "2026-27"
+  },
+  {
+   "apps": 115,
+   "assists": null,
+   "goals": null,
+   "id": "hist-dawhan",
+   "kind": "歴代",
+   "name": "Dawhan",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": ""
+  },
+  {
+   "apps": 45,
+   "assists": null,
+   "goals": null,
+   "id": "hist-lins",
+   "kind": "歴代",
+   "name": "Lins",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2014-2015"
+  },
+  {
+   "apps": 49,
+   "assists": null,
+   "goals": null,
+   "id": "hist-masahiro-wada",
+   "kind": "歴代",
+   "name": "Masahiro Wada",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1987-1995"
+  },
+  {
+   "apps": 95,
+   "assists": null,
+   "goals": null,
+   "id": "hist-takuya-takei",
+   "kind": "歴代",
+   "name": "Takuya Takei",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2008-2013"
+  },
+  {
+   "apps": 97,
+   "assists": null,
+   "goals": null,
+   "id": "hist-toshihiro-yamaguchi",
+   "kind": "歴代",
+   "name": "Toshihiro Yamaguchi",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1993-1996"
+  },
+  {
+   "apps": 157,
+   "assists": null,
+   "goals": 42,
+   "id": "hist-ademilson",
+   "kind": "歴代",
+   "name": "アデミウソン",
+   "pos": "FW",
+   "scope": "全公式戦（G-DATA）",
+   "yearly": [],
+   "years_label": "2016-2020"
+  },
+  {
+   "apps": 33,
+   "assists": null,
+   "goals": 33,
+   "id": "hist-araujo",
+   "kind": "歴代",
+   "name": "アラウージョ",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2005"
+  },
+  {
+   "apps": 171,
+   "assists": null,
+   "goals": null,
+   "id": "hist-oh-jae-suk",
+   "kind": "歴代",
+   "name": "オ・ジェソク",
+   "pos": "DF",
+   "scope": "全公式戦（G-DATA）。得点は未確認のためnull",
+   "yearly": [],
+   "years_label": "2013-2019"
+  },
+  {
+   "apps": 122,
+   "assists": null,
+   "goals": 9,
+   "id": "hist-sidiclei",
+   "kind": "歴代",
+   "name": "シジクレイ",
+   "pos": "DF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2004-2007"
+  },
+  {
+   "apps": 91,
+   "assists": null,
+   "goals": 18,
+   "id": "hist-sergei-aleynikov",
+   "kind": "歴代",
+   "name": "セルゲイ・アレイニコフ",
+   "pos": "MF",
+   "scope": "全公式戦（G-DATA）",
+   "yearly": [],
+   "years_label": "1993-1996"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 52,
+   "id": "hist-patric",
+   "kind": "歴代",
+   "name": "パトリック",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）（得点のみ確定。出場数はリーグ戦単独値が未確定のためnull）",
+   "yearly": [],
+   "years_label": "2014-2017, 2019-2022"
+  },
+  {
+   "apps": 34,
+   "assists": null,
+   "goals": 29,
+   "id": "hist-patrick-m-boma",
+   "kind": "歴代",
+   "name": "パトリック・エムボマ",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1997-1998"
+  },
+  {
+   "apps": 100,
+   "assists": null,
+   "goals": null,
+   "id": "hist-juan-alano",
+   "kind": "歴代",
+   "name": "ファン・アラーノ",
+   "pos": "MF",
+   "scope": "全公式戦（G-DATA）。得点は未確認のためnull",
+   "yearly": [],
+   "years_label": "2020-2023"
+  },
+  {
+   "apps": 53,
+   "assists": null,
+   "goals": 42,
+   "id": "hist-magno-alves",
+   "kind": "歴代",
+   "name": "マグノ・アウベス",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2006-2007"
+  },
+  {
+   "apps": 126,
+   "assists": null,
+   "goals": 40,
+   "id": "hist-lucas-severino",
+   "kind": "歴代",
+   "name": "ルーカス",
+   "pos": "FW",
+   "scope": "全公式戦（G-DATA）",
+   "yearly": [],
+   "years_label": "2008-2010"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 38,
+   "id": "hist-leandro",
+   "kind": "歴代",
+   "name": "レアンドロ",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）（得点のみ）",
+   "yearly": [],
+   "years_label": "2009-2012, 2014"
+  },
+  {
+   "apps": 430,
+   "assists": null,
+   "goals": 47,
+   "id": "hist-takahiro-futagawa",
+   "kind": "歴代",
+   "name": "二川孝広",
+   "pos": "MF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1999-2016"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 38,
+   "id": "hist-kota-yoshihara",
+   "kind": "歴代",
+   "name": "吉原宏太",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）（得点のみ）",
+   "yearly": [],
+   "years_label": "1998-2003"
+  },
+  {
+   "apps": 15,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-ritsu-doan",
+   "kind": "歴代",
+   "name": "堂安律",
+   "pos": "MF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2015-2017"
+  },
+  {
+   "apps": 111,
+   "assists": null,
+   "goals": 48,
+   "id": "hist-masashi-oguro",
+   "kind": "歴代",
+   "name": "大黒将志",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1999-2005"
+  },
+  {
+   "apps": 295,
+   "assists": null,
+   "goals": 7,
+   "id": "hist-tsuneyasu-miyamoto",
+   "kind": "歴代",
+   "name": "宮本恒靖",
+   "pos": "DF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1995-2006"
+  },
+  {
+   "apps": 320,
+   "assists": null,
+   "goals": 14,
+   "id": "hist-satoshi-yamaguchi",
+   "kind": "歴代",
+   "name": "山口智",
+   "pos": "DF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2001-2014"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-naoki-matsuyo",
+   "kind": "歴代",
+   "name": "松代直樹",
+   "pos": "GK",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "1998-2009"
+  },
+  {
+   "apps": 280,
+   "assists": null,
+   "goals": 45,
+   "id": "hist-masanobu-matsunami",
+   "kind": "歴代",
+   "name": "松波正信",
+   "pos": "FW",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1993-2005"
+  },
+  {
+   "apps": 287,
+   "assists": null,
+   "goals": 18,
+   "id": "hist-hideo-hashimoto",
+   "kind": "歴代",
+   "name": "橋本英郎",
+   "pos": "MF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1998-2011"
+  },
+  {
+   "apps": 105,
+   "assists": null,
+   "goals": 14,
+   "id": "hist-junichi-inamoto",
+   "kind": "歴代",
+   "name": "稲本潤一",
+   "pos": "MF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "1997-2001"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yosuke-fujigaya",
+   "kind": "歴代",
+   "name": "藤ヶ谷陽介",
+   "pos": "GK",
+   "scope": "全公式戦365試合（G-DATA）。リーグ戦数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2005-2017"
+  },
+  {
+   "apps": 313,
+   "assists": null,
+   "goals": 7,
+   "id": "hist-hiroki-fujiharu",
+   "kind": "歴代",
+   "name": "藤春廣輝",
+   "pos": "DF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2011-2023"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-kosei-tani",
+   "kind": "歴代",
+   "name": "谷晃生",
+   "pos": "GK",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2018-2020"
+  },
+  {
+   "apps": 605,
+   "assists": null,
+   "goals": 98,
+   "id": "hist-yasuhito-endo",
+   "kind": "歴代",
+   "name": "遠藤保仁",
+   "pos": "MF",
+   "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
+   "yearly": [],
+   "years_label": "2001-2020"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-ryota-tsuzuki",
+   "kind": "歴代",
+   "name": "都築龍太",
+   "pos": "GK",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "1997-2002, 2003-2010"
+  }
+ ],
+ "seasons": [
+  {
+   "display": "1980",
+   "drawn": null,
+   "ga": null,
+   "gd": null,
+   "gf": null,
+   "id": "1980",
+   "league": "奈良県社会人リーグ2部",
+   "lost": null,
+   "manager": "水口洋次",
+   "played": null,
+   "points": null,
+   "position": 1,
+   "titles": 1,
+   "titles_list": [
+    "奈良県社会人リーグ2部優勝"
+   ],
+   "won": null
+  },
+  {
+   "display": "1981",
+   "drawn": null,
+   "ga": null,
+   "gd": null,
+   "gf": null,
+   "id": "1981",
+   "league": "奈良県社会人リーグ1部",
+   "lost": null,
+   "manager": "水口洋次",
+   "played": null,
+   "points": null,
+   "position": 1,
+   "titles": 1,
+   "titles_list": [
+    "奈良県社会人リーグ1部優勝"
+   ],
+   "won": null
+  },
+  {
+   "display": "1982",
+   "drawn": null,
+   "ga": null,
+   "gd": null,
+   "gf": null,
+   "id": "1982",
+   "league": "奈良県社会人リーグ1部",
+   "lost": null,
+   "manager": "水口洋次",
+   "played": null,
+   "points": null,
+   "position": 1,
+   "titles": 0,
+   "titles_list": [],
+   "won": null
+  },
+  {
+   "display": "1983",
+   "drawn": 3,
+   "ga": 5,
+   "gd": 74,
+   "gf": 79,
+   "id": "1983",
+   "league": "関西サッカーリーグ",
+   "lost": 0,
+   "manager": "水口洋次",
+   "played": 18,
+   "points": 33,
+   "position": 1,
+   "titles": 2,
+   "titles_list": [
+    "関西サッカーリーグ優勝",
+    "全国社会人サッカー選手権大会優勝"
+   ],
+   "won": 15
+  },
+  {
+   "display": "1984",
+   "drawn": 6,
+   "ga": 19,
+   "gd": 6,
+   "gf": 25,
+   "id": "1984",
+   "league": "JSL",
+   "lost": 4,
+   "manager": "水口洋次",
+   "played": 18,
+   "points": 22,
+   "position": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": 8
+  },
+  {
+   "display": "1985年度（1985-86）",
+   "drawn": 6,
+   "ga": 13,
+   "gd": 24,
+   "gf": 37,
+   "id": "1985-86",
+   "league": "JSL",
+   "lost": 1,
+   "manager": "水口洋次",
+   "played": 20,
+   "points": 32,
+   "position": 1,
+   "titles": 1,
+   "titles_list": [
+    "JSL2部優勝"
+   ],
+   "won": 13
+  },
+  {
+   "display": "1986-87",
+   "drawn": 6,
+   "ga": 38,
+   "gd": -15,
+   "gf": 23,
+   "id": "1986-87",
+   "league": "JSL",
+   "lost": 11,
+   "manager": "水口洋次",
+   "played": 22,
+   "points": 16,
+   "position": 11,
+   "titles": 0,
+   "titles_list": [],
+   "won": 5
+  },
+  {
+   "display": "1987年度（1987-88）",
+   "drawn": 5,
+   "ga": 15,
+   "gd": 60,
+   "gf": 75,
+   "id": "1987-88",
+   "league": "JSL",
+   "lost": 3,
+   "manager": "水口洋次",
+   "played": 28,
+   "points": 45,
+   "position": 2,
+   "titles": 0,
+   "titles_list": [],
+   "won": 20
+  },
+  {
+   "display": "1988-89",
+   "drawn": 5,
+   "ga": 30,
+   "gd": -4,
+   "gf": 26,
+   "id": "1988-89",
+   "league": "JSL",
+   "lost": 9,
+   "manager": "水口洋次",
+   "played": 22,
+   "points": 29,
+   "position": 7,
+   "titles": 0,
+   "titles_list": [],
+   "won": 8
+  },
+  {
+   "display": "1989-90",
+   "drawn": 7,
+   "ga": 31,
+   "gd": -7,
+   "gf": 24,
+   "id": "1989-90",
+   "league": "JSL",
+   "lost": 11,
+   "manager": "水口洋次",
+   "played": 22,
+   "points": 19,
+   "position": 10,
+   "titles": 0,
+   "titles_list": [],
+   "won": 4
+  },
+  {
+   "display": "1990-91",
+   "drawn": 9,
+   "ga": 26,
+   "gd": -2,
+   "gf": 24,
+   "id": "1990-91",
+   "league": "JSL",
+   "lost": 6,
+   "manager": "水口洋次",
+   "played": 22,
+   "points": 30,
+   "position": 6,
+   "titles": 1,
+   "titles_list": [
+    "天皇杯優勝"
+   ],
+   "won": 7
+  },
+  {
+   "display": "1991-92",
+   "drawn": 8,
+   "ga": 27,
+   "gd": -2,
+   "gf": 25,
+   "id": "1991-92",
+   "league": "JSL",
+   "lost": 7,
+   "manager": "釜本邦茂",
+   "played": 22,
+   "points": 29,
+   "position": 5,
+   "titles": 0,
+   "titles_list": [],
+   "won": 7
+  },
+  {
+   "display": "1992",
+   "drawn": null,
+   "ga": null,
+   "gd": null,
+   "gf": null,
+   "id": "1992",
+   "league": "（リーグ戦なし）",
+   "lost": null,
+   "manager": "釜本邦茂",
+   "played": null,
+   "points": null,
+   "position": null,
+   "titles": 0,
+   "titles_list": [],
+   "won": null
+  },
+  {
+   "display": "1993",
+   "drawn": null,
+   "ga": 65,
+   "gd": -14,
+   "gf": 51,
+   "id": "1993",
+   "league": "J1",
+   "lost": 20,
+   "manager": "釜本邦茂",
+   "played": 36,
+   "points": null,
+   "position": 7,
+   "titles": 0,
+   "titles_list": [],
+   "won": 16
+  },
+  {
+   "display": "1994",
+   "drawn": null,
+   "ga": 82,
+   "gd": -16,
+   "gf": 66,
+   "id": "1994",
+   "league": "J1",
+   "lost": 29,
+   "manager": "釜本邦茂",
+   "played": 44,
+   "points": null,
+   "position": 10,
+   "titles": 0,
+   "titles_list": [],
+   "won": 15
+  },
+  {
+   "display": "1995",
+   "drawn": null,
+   "ga": 107,
+   "gd": -20,
+   "gf": 87,
+   "id": "1995",
+   "league": "J1",
+   "lost": 34,
+   "manager": "ジークフリート・ヘルト",
+   "played": 52,
+   "points": 57,
+   "position": 14,
+   "titles": 0,
+   "titles_list": [],
+   "won": 18
+  },
+  {
+   "display": "1996",
+   "drawn": null,
+   "ga": 59,
+   "gd": -21,
+   "gf": 38,
+   "id": "1996",
+   "league": "J1",
+   "lost": 19,
+   "manager": "ヨジップ・クゼ",
+   "played": 30,
+   "points": 33,
+   "position": 12,
+   "titles": 0,
+   "titles_list": [],
+   "won": 11
+  },
+  {
+   "display": "1997",
+   "drawn": null,
+   "ga": 46,
+   "gd": 20,
+   "gf": 66,
+   "id": "1997",
+   "league": "J1",
+   "lost": 12,
+   "manager": "ヨジップ・クゼ",
+   "played": 32,
+   "points": null,
+   "position": 4,
+   "titles": 0,
+   "titles_list": [],
+   "won": 20
+  },
+  {
+   "display": "1998",
+   "drawn": null,
+   "ga": 61,
+   "gd": -14,
+   "gf": 47,
+   "id": "1998",
+   "league": "J1",
+   "lost": 22,
+   "manager": "フリードリッヒ・コンシリア",
+   "played": 34,
+   "points": 30,
+   "position": 15,
+   "titles": 0,
+   "titles_list": [],
+   "won": 12
+  },
+  {
+   "display": "1999",
+   "drawn": 1,
+   "ga": 46,
+   "gd": -10,
+   "gf": 36,
+   "id": "1999",
+   "league": "J1",
+   "lost": 18,
+   "manager": "フレデリック・アントネッティ",
+   "played": 30,
+   "points": 32,
+   "position": 11,
+   "titles": 0,
+   "titles_list": [],
+   "won": 11
+  },
+  {
+   "display": "2000",
+   "drawn": 2,
+   "ga": 43,
+   "gd": 4,
+   "gf": 47,
+   "id": "2000",
+   "league": "J1",
+   "lost": 13,
+   "manager": "早野宏史",
+   "played": 30,
+   "points": 45,
+   "position": 6,
+   "titles": 0,
+   "titles_list": [],
+   "won": 15
+  },
+  {
+   "display": "2001",
+   "drawn": 2,
+   "ga": 48,
+   "gd": 2,
+   "gf": 50,
+   "id": "2001",
+   "league": "J1",
+   "lost": 14,
+   "manager": "早野宏史",
+   "played": 30,
+   "points": 42,
+   "position": 7,
+   "titles": 0,
+   "titles_list": [],
+   "won": 14
+  },
+  {
+   "display": "2002",
+   "drawn": 1,
+   "ga": 32,
+   "gd": 27,
+   "gf": 59,
+   "id": "2002",
+   "league": "J1",
+   "lost": 10,
+   "manager": "西野朗",
+   "played": 30,
+   "points": 54,
+   "position": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": 19
+  },
+  {
+   "display": "2003",
+   "drawn": 9,
+   "ga": 46,
+   "gd": 4,
+   "gf": 50,
+   "id": "2003",
+   "league": "J1",
+   "lost": 11,
+   "manager": "西野朗",
+   "played": 30,
+   "points": 39,
+   "position": 10,
+   "titles": 0,
+   "titles_list": [],
+   "won": 10
+  },
+  {
+   "display": "2004",
+   "drawn": 6,
+   "ga": 48,
+   "gd": 21,
+   "gf": 69,
+   "id": "2004",
+   "league": "J1",
+   "lost": 9,
+   "manager": "西野朗",
+   "played": 30,
+   "points": 51,
+   "position": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": 15
+  },
+  {
+   "display": "2005",
+   "drawn": 6,
+   "ga": 58,
+   "gd": 24,
+   "gf": 82,
+   "id": "2005",
+   "league": "J1",
+   "lost": 10,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 60,
+   "position": 1,
+   "titles": 1,
+   "titles_list": [
+    "J1リーグ優勝"
+   ],
+   "won": 18
+  },
+  {
+   "display": "2006",
+   "drawn": 6,
+   "ga": 48,
+   "gd": 32,
+   "gf": 80,
+   "id": "2006",
+   "league": "J1",
+   "lost": 8,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 66,
+   "position": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": 20
+  },
+  {
+   "display": "2007",
+   "drawn": 10,
+   "ga": 37,
+   "gd": 34,
+   "gf": 71,
+   "id": "2007",
+   "league": "J1",
+   "lost": 5,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 67,
+   "position": 3,
+   "titles": 2,
+   "titles_list": [
+    "Jリーグカップ優勝",
+    "FUJI XEROX SUPER CUP優勝"
+   ],
+   "won": 19
+  },
+  {
+   "display": "2008",
+   "drawn": 8,
+   "ga": 49,
+   "gd": -3,
+   "gf": 46,
+   "id": "2008",
+   "league": "J1",
+   "lost": 12,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 50,
+   "position": 8,
+   "titles": 3,
+   "titles_list": [
+    "天皇杯優勝",
+    "AFCチャンピオンズリーグ優勝",
+    "パンパシフィックチャンピオンシップ優勝"
+   ],
+   "won": 14
+  },
+  {
+   "display": "2009",
+   "drawn": 6,
+   "ga": 44,
+   "gd": 18,
+   "gf": 62,
+   "id": "2009",
+   "league": "J1",
+   "lost": 10,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 60,
+   "position": 3,
+   "titles": 1,
+   "titles_list": [
+    "天皇杯優勝"
+   ],
+   "won": 18
+  },
+  {
+   "display": "2010",
+   "drawn": 8,
+   "ga": 44,
+   "gd": 21,
+   "gf": 65,
+   "id": "2010",
+   "league": "J1",
+   "lost": 8,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 62,
+   "position": 2,
+   "titles": 0,
+   "titles_list": [],
+   "won": 18
+  },
+  {
+   "display": "2011",
+   "drawn": 7,
+   "ga": 51,
+   "gd": 27,
+   "gf": 78,
+   "id": "2011",
+   "league": "J1",
+   "lost": 6,
+   "manager": "西野朗",
+   "played": 34,
+   "points": 70,
+   "position": 3,
+   "titles": 0,
+   "titles_list": [],
+   "won": 21
+  },
+  {
+   "display": "2012",
+   "drawn": 11,
+   "ga": 65,
+   "gd": 2,
+   "gf": 67,
+   "id": "2012",
+   "league": "J1",
+   "lost": 14,
+   "manager": "松波正信",
+   "played": 34,
+   "points": 38,
+   "position": 17,
+   "titles": 0,
+   "titles_list": [],
+   "won": 9
+  },
+  {
+   "display": "2013",
+   "drawn": 12,
+   "ga": 46,
+   "gd": 53,
+   "gf": 99,
+   "id": "2013",
+   "league": "J2",
+   "lost": 5,
+   "manager": "長谷川健太",
+   "played": 42,
+   "points": 87,
+   "position": 1,
+   "titles": 1,
+   "titles_list": [
+    "J2リーグ優勝"
+   ],
+   "won": 25
+  },
+  {
+   "display": "2014",
+   "drawn": 6,
+   "ga": 31,
+   "gd": 28,
+   "gf": 59,
+   "id": "2014",
+   "league": "J1",
+   "lost": 9,
+   "manager": "長谷川健太",
+   "played": 34,
+   "points": 63,
+   "position": 1,
+   "titles": 3,
+   "titles_list": [
+    "J1リーグ優勝",
+    "Jリーグカップ優勝",
+    "天皇杯優勝"
+   ],
+   "won": 19
+  },
+  {
+   "display": "2015",
+   "drawn": 9,
+   "ga": 37,
+   "gd": 19,
+   "gf": 56,
+   "id": "2015",
+   "league": "J1",
+   "lost": 7,
+   "manager": "長谷川健太",
+   "played": 34,
+   "points": 63,
+   "position": 2,
+   "titles": 2,
+   "titles_list": [
+    "天皇杯優勝",
+    "FUJI XEROX SUPER CUP優勝"
+   ],
+   "won": 18
+  },
+  {
+   "display": "2016",
+   "drawn": 7,
+   "ga": 42,
+   "gd": 11,
+   "gf": 53,
+   "id": "2016",
+   "league": "J1",
+   "lost": 10,
+   "manager": "長谷川健太",
+   "played": 34,
+   "points": 58,
+   "position": 4,
+   "titles": 0,
+   "titles_list": [],
+   "won": 17
+  },
+  {
+   "display": "2017",
+   "drawn": 10,
+   "ga": 41,
+   "gd": 7,
+   "gf": 48,
+   "id": "2017",
+   "league": "J1",
+   "lost": 13,
+   "manager": "長谷川健太",
+   "played": 34,
+   "points": 43,
+   "position": 10,
+   "titles": 0,
+   "titles_list": [],
+   "won": 11
+  },
+  {
+   "display": "2018",
+   "drawn": 6,
+   "ga": 46,
+   "gd": -5,
+   "gf": 41,
+   "id": "2018",
+   "league": "J1",
+   "lost": 14,
+   "manager": "レヴィー・クルピ",
+   "played": 34,
+   "points": 48,
+   "position": 9,
+   "titles": 0,
+   "titles_list": [],
+   "won": 14
+  },
+  {
+   "display": "2019",
+   "drawn": 11,
+   "ga": 48,
+   "gd": 6,
+   "gf": 54,
+   "id": "2019",
+   "league": "J1",
+   "lost": 11,
+   "manager": "宮本恒靖",
+   "played": 34,
+   "points": 47,
+   "position": 7,
+   "titles": 0,
+   "titles_list": [],
+   "won": 12
+  },
+  {
+   "display": "2020",
+   "drawn": 5,
+   "ga": 42,
+   "gd": 4,
+   "gf": 46,
+   "id": "2020",
+   "league": "J1",
+   "lost": 9,
+   "manager": "宮本恒靖",
+   "played": 34,
+   "points": 65,
+   "position": 2,
+   "titles": 0,
+   "titles_list": [],
+   "won": 20
+  },
+  {
+   "display": "2021",
+   "drawn": 8,
+   "ga": 49,
+   "gd": -16,
+   "gf": 33,
+   "id": "2021",
+   "league": "J1",
+   "lost": 18,
+   "manager": "宮本恒靖",
+   "played": 38,
+   "points": 44,
+   "position": 13,
+   "titles": 0,
+   "titles_list": [],
+   "won": 12
+  },
+  {
+   "display": "2022",
+   "drawn": 10,
+   "ga": 44,
+   "gd": -11,
+   "gf": 33,
+   "id": "2022",
+   "league": "J1",
+   "lost": 15,
+   "manager": "片野坂知宏",
+   "played": 34,
+   "points": 37,
+   "position": 15,
+   "titles": 0,
+   "titles_list": [],
+   "won": 9
+  },
+  {
+   "display": "2023",
+   "drawn": 7,
+   "ga": 61,
+   "gd": -23,
+   "gf": 38,
+   "id": "2023",
+   "league": "J1",
+   "lost": 18,
+   "manager": "ダニエル・ポヤトス",
+   "played": 34,
+   "points": 34,
+   "position": 16,
+   "titles": 0,
+   "titles_list": [],
+   "won": 9
+  },
+  {
+   "display": "2024",
+   "drawn": 12,
+   "ga": 35,
+   "gd": 14,
+   "gf": 49,
+   "id": "2024",
+   "league": "J1",
+   "lost": 8,
+   "manager": "ダニエル・ポヤトス",
+   "played": 38,
+   "points": 66,
+   "position": 4,
+   "titles": 0,
+   "titles_list": [],
+   "won": 18
+  },
+  {
+   "display": "2025",
+   "drawn": 6,
+   "ga": 55,
+   "gd": -2,
+   "gf": 53,
+   "id": "2025",
+   "league": "J1",
+   "lost": 15,
+   "manager": "ダニエル・ポヤトス",
+   "played": 38,
+   "points": 57,
+   "position": 9,
+   "titles": 0,
+   "titles_list": [],
+   "won": 17
+  },
+  {
+   "display": "2026特別シーズン",
+   "drawn": 8,
+   "ga": 22,
+   "gd": 4,
+   "gf": 26,
+   "id": "2026",
+   "league": "明治安田J1百年構想リーグ",
+   "lost": 5,
+   "manager": "イェンス・ヴィッシング",
+   "played": 18,
+   "points": 28,
+   "position": 9,
+   "titles": 1,
+   "titles_list": [
+    "AFCチャンピオンズリーグ2優勝"
+   ],
+   "won": 5
+  },
+  {
+   "display": "2026-27",
+   "drawn": 6,
+   "ga": 26,
+   "gd": -8,
+   "gf": 18,
+   "id": "2026-27",
+   "league": "J1",
+   "lost": 7,
+   "manager": "明神智和",
+   "played": 16,
+   "points": 15,
+   "position": 17,
+   "titles": 0,
+   "titles_list": [],
+   "won": 3
+  }
+ ]
+}
