@@ -28,11 +28,16 @@
 <h1>比較｜選手・シーズン・監督を並べて比べる</h1>
 <p class="lead">選手同士、シーズン同士、監督同士を、既存データの範囲で表とグラフで比較するページです。比較はブラウザ内だけで動作し、入力が外部に送信されることはありません。データがない項目は「未確認」と表示し、集計範囲が異なる数値はその旨を明記しています。</p>
 <h2 class="plain">選手 対 選手</h2>
-<p class="src-note">対象：現所属42名（年度別成績あり）と、通算値の詳細データがある歴代選手31名です。</p>
+<p class="src-note">対象：現所属42名（年度別成績あり）と、通算値の詳細データがある歴代選手111名です。</p>
 <div class="toolbar" role="group" aria-label="選手の選択">
 <label>選手A <select id="pa" aria-label="選手A"></select></label>
 <label>選手B <select id="pb" aria-label="選手B"></select></label></div>
 <div id="pout"><div class="empty-note">比較データを読み込んでいます。</div></div>
+<h2 class="plain">選手の年度別比較（同一選手の複数シーズン）</h2>
+<p class="src-note">1人の選手を選ぶと、収録シーズンごとの出場・得点・アシスト・出場時間を並べて比較できます（現所属選手の年度別成績データがある場合のみ）。</p>
+<div class="toolbar" role="group" aria-label="年度別比較の選手選択">
+<label>選手 <select id="selfp" aria-label="年度別比較の選手"></select></label></div>
+<div id="selfout"></div>
 <h2 class="plain">シーズン 対 シーズン</h2>
 <p class="src-note">対象：年度別シーズン記録の全48シーズンです。順位・勝点・得失点などを比べられます。</p>
 <div class="toolbar" role="group" aria-label="シーズンの選択">
@@ -95,6 +100,17 @@
     }
     box.innerHTML=html;
   }
+  function renderSelf(){
+    var p=(D.selfPlayers||[])[+sel('selfp').value], box=sel('selfout');
+    if(!p){box.innerHTML='';return;}
+    if(!p.yearly||!p.yearly.length){box.innerHTML='<div class="empty-note">この選手には年度別成績データがありません（通算値のみ収録）。</div>';return;}
+    var html='<h3>'+p.name+' の年度別成績</h3><div class="table-wrap"><table><thead><tr><th>シーズン</th><th class="num">出場</th><th class="num">得点</th><th class="num">アシスト</th><th class="num">出場時間</th></tr></thead><tbody>';
+    p.yearly.forEach(function(y){html+='<tr><td>'+y.season+'</td><td class="num">'+esc(y.apps)+'</td><td class="num">'+esc(y.goals)+'</td><td class="num">'+esc(y.assists)+'</td><td class="num">'+esc(y.minutes)+'</td></tr>';});
+    html+='</tbody></table></div>';
+    var pairs=[]; p.yearly.forEach(function(y){if(typeof y.apps==='number')pairs.push([y.season+' 出場',y.apps,'#00418e']); if(typeof y.goals==='number')pairs.push([y.season+' 得点',y.goals,'#177245']);});
+    html+=bars(pairs);
+    box.innerHTML=html;
+  }
   function renderSeasons(){
     var a=D.seasons[+sel('sa').value], b=D.seasons[+sel('sb').value], box=sel('sout');
     if(!a||!b){box.innerHTML='';return;}
@@ -129,9 +145,11 @@
     fill('ma',D.managers,function(m){return m.name;});
     fill('mb',D.managers,function(m){return m.name;});
     if(D.managers.length>1)sel('mb').value=1;
-    renderPlayers(); renderSeasons(); renderManagers();
+    D.selfPlayers=D.players.filter(function(p){return p.yearly&&p.yearly.length;}); fill('selfp',D.selfPlayers,function(p){return p.name+'（'+p.kind+'）';});
+    renderPlayers(); renderSeasons(); renderManagers(); renderSelf();
   }).catch(function(){sel('pout').innerHTML='<div class="empty-note">比較データの読み込みに失敗しました。</div>';});
   ['pa','pb'].forEach(function(id){sel(id).addEventListener('change',renderPlayers);});
+  sel('selfp').addEventListener('change',renderSelf);
   ['sa','sb'].forEach(function(id){sel(id).addEventListener('change',renderSeasons);});
   ['ma','mb'].forEach(function(id){sel(id).addEventListener('change',renderManagers);});
 })();

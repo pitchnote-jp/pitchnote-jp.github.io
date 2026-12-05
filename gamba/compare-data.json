@@ -1298,21 +1298,69 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 115,
+   "apps": 8,
    "assists": null,
-   "goals": null,
-   "id": "hist-dawhan",
+   "goals": 9,
+   "id": "hist-adriano",
    "kind": "歴代",
-   "name": "Dawhan",
-   "pos": "MF",
+   "name": "Adriano",
+   "pos": "FW",
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
-   "years_label": ""
+   "years_label": "2011"
+  },
+  {
+   "apps": 75,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-akhrik-tsveiba",
+   "kind": "歴代",
+   "name": "Akhrik Tsveiba",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1994-1996"
+  },
+  {
+   "apps": 31,
+   "assists": null,
+   "goals": 12,
+   "id": "hist-anto-drobnjak",
+   "kind": "歴代",
+   "name": "Anto Drobnjak",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1998-1999"
+  },
+  {
+   "apps": 38,
+   "assists": null,
+   "goals": 6,
+   "id": "hist-boban-babunski",
+   "kind": "歴代",
+   "name": "Boban Babunski",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1996-1998"
+  },
+  {
+   "apps": 17,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-dario-pereyra",
+   "kind": "歴代",
+   "name": "Darío Pereyra",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1990-1992"
   },
   {
    "apps": 45,
    "assists": null,
-   "goals": null,
+   "goals": 6,
    "id": "hist-lins",
    "kind": "歴代",
    "name": "Lins",
@@ -1346,6 +1394,18 @@
    "years_label": "2008-2013"
   },
   {
+   "apps": 10,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-tomohiro-katanosaka",
+   "kind": "歴代",
+   "name": "Tomohiro Katanosaka",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2000-2001"
+  },
+  {
    "apps": 97,
    "assists": null,
    "goals": null,
@@ -1356,6 +1416,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "1993-1996"
+  },
+  {
+   "apps": 120,
+   "assists": null,
+   "goals": 15,
+   "id": "hist-yoshiyuki-matsuyama",
+   "kind": "歴代",
+   "name": "Yoshiyuki Matsuyama",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1991-1996"
   },
   {
    "apps": 157,
@@ -1382,16 +1454,28 @@
    "years_label": "2005"
   },
   {
-   "apps": 171,
+   "apps": 119,
    "assists": null,
-   "goals": null,
+   "goals": 0,
    "id": "hist-oh-jae-suk",
    "kind": "歴代",
    "name": "オ・ジェソク",
    "pos": "DF",
    "scope": "全公式戦（G-DATA）。得点は未確認のためnull",
    "yearly": [],
-   "years_label": "2013-2019"
+   "years_label": "2013-2020"
+  },
+  {
+   "apps": 76,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-kim-young-gwon",
+   "kind": "歴代",
+   "name": "キム・ヨングォン",
+   "pos": "DF",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2019-2021"
   },
   {
    "apps": 122,
@@ -1418,7 +1502,55 @@
    "years_label": "1993-1996"
   },
   {
-   "apps": null,
+   "apps": 115,
+   "assists": null,
+   "goals": 12,
+   "id": "hist-dawhan",
+   "kind": "歴代",
+   "name": "ダワン",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022-2024"
+  },
+  {
+   "apps": 11,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-harison",
+   "kind": "歴代",
+   "name": "ハリソン",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2003"
+  },
+  {
+   "apps": 60,
+   "assists": null,
+   "goals": 28,
+   "id": "hist-hans-gillhaus",
+   "kind": "歴代",
+   "name": "ハンス・ヒルハウス",
+   "pos": "FW",
+   "scope": "リーグ戦単独数値は未確定のためnull。全公式戦38得点（G-DATA外国籍）",
+   "yearly": [],
+   "years_label": "1995-1997"
+  },
+  {
+   "apps": 49,
+   "assists": null,
+   "goals": 30,
+   "id": "hist-bare",
+   "kind": "歴代",
+   "name": "バレー",
+   "pos": "FW",
+   "scope": "リーグ戦単独数値は未確定のためnull。全公式戦37得点（G-DATA外国籍）",
+   "yearly": [],
+   "years_label": "2007-2008"
+  },
+  {
+   "apps": 178,
    "assists": null,
    "goals": 52,
    "id": "hist-patric",
@@ -1442,6 +1574,30 @@
    "years_label": "1997-1998"
   },
   {
+   "apps": 47,
+   "assists": null,
+   "goals": 13,
+   "id": "hist-reginaldo-vital",
+   "kind": "歴代",
+   "name": "ビタウ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2000-2002"
+  },
+  {
+   "apps": 32,
+   "assists": null,
+   "goals": 6,
+   "id": "hist-witthaya-laohakul",
+   "kind": "歴代",
+   "name": "ビタヤ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1986-1987"
+  },
+  {
    "apps": 100,
    "assists": null,
    "goals": null,
@@ -1451,7 +1607,19 @@
    "pos": "MF",
    "scope": "全公式戦（G-DATA）。得点は未確認のためnull",
    "yearly": [],
-   "years_label": "2020-2023"
+   "years_label": "2022-2025"
+  },
+  {
+   "apps": 60,
+   "assists": null,
+   "goals": 23,
+   "id": "hist-hwang-ui-jo",
+   "kind": "歴代",
+   "name": "ファン・ウィジョ",
+   "pos": "FW",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2018-2019"
   },
   {
    "apps": 53,
@@ -1466,6 +1634,18 @@
    "years_label": "2006-2007"
   },
   {
+   "apps": 63,
+   "assists": null,
+   "goals": 42,
+   "id": "hist-magrao",
+   "kind": "歴代",
+   "name": "マグロン",
+   "pos": "FW",
+   "scope": "リーグ戦単独数値は未確定のためnull。全公式戦52得点（G-DATA）",
+   "yearly": [],
+   "years_label": "2002-2004"
+  },
+  {
    "apps": 126,
    "assists": null,
    "goals": 40,
@@ -1478,7 +1658,7 @@
    "years_label": "2008-2010"
   },
   {
-   "apps": null,
+   "apps": 55,
    "assists": null,
    "goals": 38,
    "id": "hist-leandro",
@@ -1487,7 +1667,31 @@
    "pos": "FW",
    "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）（得点のみ）",
    "yearly": [],
-   "years_label": "2009-2012, 2014"
+   "years_label": "2009, 2012-2013"
+  },
+  {
+   "apps": 24,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-keito-nakamura",
+   "kind": "歴代",
+   "name": "中村敬斗",
+   "pos": "FW",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2018-2021"
+  },
+  {
+   "apps": 131,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-daiki-niwa",
+   "kind": "歴代",
+   "name": "丹羽大輝",
+   "pos": "DF",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2012-2018"
   },
   {
    "apps": 430,
@@ -1502,7 +1706,103 @@
    "years_label": "1999-2016"
   },
   {
-   "apps": null,
+   "apps": 127,
+   "assists": null,
+   "goals": 14,
+   "id": "hist-yosuke-ideguchi",
+   "kind": "歴代",
+   "name": "井手口陽介",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2014-2017, 2019-2022"
+  },
+  {
+   "apps": 133,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-koji-kondo",
+   "kind": "歴代",
+   "name": "今藤幸治",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1991-1998"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-ibuki-konno",
+   "kind": "歴代",
+   "name": "今野息吹",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2024-2025"
+  },
+  {
+   "apps": 210,
+   "assists": null,
+   "goals": 17,
+   "id": "hist-yasuyuki-konno",
+   "kind": "歴代",
+   "name": "今野泰幸",
+   "pos": "MF",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2012-2019"
+  },
+  {
+   "apps": 22,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yota-sato",
+   "kind": "歴代",
+   "name": "佐藤瑶大",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2021-2023"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yuto-uchida",
+   "kind": "歴代",
+   "name": "内田裕斗",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2014-2015"
+  },
+  {
+   "apps": 225,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-akira-kaji",
+   "kind": "歴代",
+   "name": "加地亮",
+   "pos": "DF",
+   "scope": "リーグ戦単独数値は未確定のためnull。全公式戦では主力右SB",
+   "yearly": [],
+   "years_label": "2006-2014"
+  },
+  {
+   "apps": 5,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-takehiro-kato",
+   "kind": "歴代",
+   "name": "加藤豪宏",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1993-1996"
+  },
+  {
+   "apps": 134,
    "assists": null,
    "goals": 38,
    "id": "hist-kota-yoshihara",
@@ -1511,7 +1811,19 @@
    "pos": "FW",
    "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）（得点のみ）",
    "yearly": [],
-   "years_label": "1998-2003"
+   "years_label": "2000-2005"
+  },
+  {
+   "apps": 46,
+   "assists": null,
+   "goals": 11,
+   "id": "hist-isa-sakamoto",
+   "kind": "歴代",
+   "name": "坂本一彩",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022-2025"
   },
   {
    "apps": 15,
@@ -1526,6 +1838,18 @@
    "years_label": "2015-2017"
   },
   {
+   "apps": 100,
+   "assists": null,
+   "goals": 12,
+   "id": "hist-kotaro-omori",
+   "kind": "歴代",
+   "name": "大森晃太郎",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2011-2016"
+  },
+  {
    "apps": 111,
    "assists": null,
    "goals": 48,
@@ -1536,6 +1860,42 @@
    "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
    "yearly": [],
    "years_label": "1999-2005"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yoichi-futori",
+   "kind": "歴代",
+   "name": "太洋一",
+   "pos": "GK",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2009-2011"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-naoya-seno",
+   "kind": "歴代",
+   "name": "妹尾直哉",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2015-2018"
+  },
+  {
+   "apps": 111,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-michihiro-yasuda",
+   "kind": "歴代",
+   "name": "安田理大",
+   "pos": "DF",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2006-2010"
   },
   {
    "apps": 295,
@@ -1550,19 +1910,307 @@
    "years_label": "1995-2006"
   },
   {
+   "apps": 116,
+   "assists": null,
+   "goals": 11,
+   "id": "hist-akihiro-ienaga",
+   "kind": "歴代",
+   "name": "家長昭博",
+   "pos": "MF",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2004-2009"
+  },
+  {
+   "apps": 236,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-noritada-saneyoshi",
+   "kind": "歴代",
+   "name": "實好礼忠",
+   "pos": "DF",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "1995-2007"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-naoki-ogawa",
+   "kind": "歴代",
+   "name": "小川直毅",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2014-2016"
+  },
+  {
+   "apps": 128,
+   "assists": null,
+   "goals": 15,
+   "id": "hist-kosuke-onose",
+   "kind": "歴代",
+   "name": "小野瀬康介",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2018-2022"
+  },
+  {
    "apps": 320,
    "assists": null,
-   "goals": 14,
+   "goals": 32,
    "id": "hist-satoshi-yamaguchi",
    "kind": "歴代",
    "name": "山口智",
    "pos": "DF",
    "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
    "yearly": [],
-   "years_label": "2001-2014"
+   "years_label": "2001-2011"
   },
   {
-   "apps": null,
+   "apps": 5,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yamamoto-takato",
+   "kind": "歴代",
+   "name": "山本天翔",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2025-"
+  },
+  {
+   "apps": 13,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-rihito-yamamoto",
+   "kind": "歴代",
+   "name": "山本理仁",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022-2024"
+  },
+  {
+   "apps": 23,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-kota-yamada",
+   "kind": "歴代",
+   "name": "山田康太",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2024-2025"
+  },
+  {
+   "apps": 40,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-hiroto-yamami",
+   "kind": "歴代",
+   "name": "山見大登",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2021-2024"
+  },
+  {
+   "apps": 156,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-hayato-okanaka",
+   "kind": "歴代",
+   "name": "岡中勇人",
+   "pos": "MF",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "1992-2000"
+  },
+  {
+   "apps": 24,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-kenya-okazaki",
+   "kind": "歴代",
+   "name": "岡﨑建哉",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2013-2016"
+  },
+  {
+   "apps": 95,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-keisuke-iwashita",
+   "kind": "歴代",
+   "name": "岩下敬輔",
+   "pos": "DF",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2013-2016"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-kazuki-iwamoto",
+   "kind": "歴代",
+   "name": "岩本和希",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2015"
+  },
+  {
+   "apps": 2,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-shinsuke-sakimoto",
+   "kind": "歴代",
+   "name": "嵜本晋輔",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2001-2003"
+  },
+  {
+   "apps": 2,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-toru-kawashima",
+   "kind": "歴代",
+   "name": "川島透",
+   "pos": "GK",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1991-1995"
+  },
+  {
+   "apps": 70,
+   "assists": null,
+   "goals": 23,
+   "id": "hist-shoki-hirai",
+   "kind": "歴代",
+   "name": "平井将生",
+   "pos": "FW",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2007-2013"
+  },
+  {
+   "apps": 156,
+   "assists": null,
+   "goals": 11,
+   "id": "hist-naoki-hiraoka",
+   "kind": "歴代",
+   "name": "平岡直起",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1992-2000"
+  },
+  {
+   "apps": 33,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-yuji-hironaga",
+   "kind": "歴代",
+   "name": "廣長優志",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1998-1999"
+  },
+  {
+   "apps": 131,
+   "assists": null,
+   "goals": 31,
+   "id": "hist-ryuji-bando",
+   "kind": "歴代",
+   "name": "播戸竜二",
+   "pos": "FW",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "1998-1999, 2006-2009"
+  },
+  {
+   "apps": 140,
+   "assists": null,
+   "goals": 13,
+   "id": "hist-toru-araiba",
+   "kind": "歴代",
+   "name": "新井場徹",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1997-2003"
+  },
+  {
+   "apps": 1,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-ryo-shinzato",
+   "kind": "歴代",
+   "name": "新里亮",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2020"
+  },
+  {
+   "apps": 250,
+   "assists": null,
+   "goals": 14,
+   "id": "hist-tomokazu-myojin",
+   "kind": "歴代",
+   "name": "明神智和",
+   "pos": "MF",
+   "scope": "全公式戦358試合（G-DATA）。リーグ戦数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2006-2015"
+  },
+  {
+   "apps": 223,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-masao-kiba",
+   "kind": "歴代",
+   "name": "木場昌雄",
+   "pos": "DF",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "1993-2004"
+  },
+  {
+   "apps": 182,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-kenji-honnami",
+   "kind": "歴代",
+   "name": "本並健治",
+   "pos": "GK",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1986-1997"
+  },
+  {
+   "apps": 8,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-naohiro-sugiyama",
+   "kind": "歴代",
+   "name": "杉山直宏",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2023-2024"
+  },
+  {
+   "apps": 131,
    "assists": null,
    "goals": 0,
    "id": "hist-naoki-matsuyo",
@@ -1571,7 +2219,19 @@
    "pos": "GK",
    "scope": "リーグ戦単独数値は未確定のためnull",
    "yearly": [],
-   "years_label": "1998-2009"
+   "years_label": "1997-2009"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yasunobu-matsuoka",
+   "kind": "歴代",
+   "name": "松岡康暢",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2005-2008"
   },
   {
    "apps": 280,
@@ -1586,6 +2246,54 @@
    "years_label": "1993-2005"
   },
   {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-rikuto-kuwahara",
+   "kind": "歴代",
+   "name": "桒原陸人",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022"
+  },
+  {
+   "apps": 23,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-tomoyuki-kajino",
+   "kind": "歴代",
+   "name": "梶野智幸",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1992-1993"
+  },
+  {
+   "apps": 177,
+   "assists": null,
+   "goals": 18,
+   "id": "hist-shigeru-morioka",
+   "kind": "歴代",
+   "name": "森岡茂",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1992-1998, 2002-2005"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-ryujiro-ueda",
+   "kind": "歴代",
+   "name": "植田龍仁朗",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2006-2008"
+  },
+  {
    "apps": 287,
    "assists": null,
    "goals": 18,
@@ -1596,6 +2304,78 @@
    "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
    "yearly": [],
    "years_label": "1998-2011"
+  },
+  {
+   "apps": 17,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-yusei-egawa",
+   "kind": "歴代",
+   "name": "江川湧清",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2023-2025"
+  },
+  {
+   "apps": 35,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-makoto-mitsuta",
+   "kind": "歴代",
+   "name": "満田誠",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2025-"
+  },
+  {
+   "apps": 6,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-kei-ishikawa",
+   "kind": "歴代",
+   "name": "石川慧",
+   "pos": "GK",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2020-2024"
+  },
+  {
+   "apps": 46,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-hideki-ishige",
+   "kind": "歴代",
+   "name": "石毛秀樹",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022-2024"
+  },
+  {
+   "apps": 125,
+   "assists": null,
+   "goals": 26,
+   "id": "hist-hiromitsu-isogai",
+   "kind": "歴代",
+   "name": "礒貝洋光",
+   "pos": "MF",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "1992-1996"
+  },
+  {
+   "apps": 100,
+   "assists": null,
+   "goals": 6,
+   "id": "hist-yuya-fukuda",
+   "kind": "歴代",
+   "name": "福田湧矢",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2018-2024"
   },
   {
    "apps": 105,
@@ -1612,6 +2392,54 @@
   {
    "apps": null,
    "assists": null,
+   "goals": 5,
+   "id": "hist-koki-yonekura",
+   "kind": "歴代",
+   "name": "米倉恒貴",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2014-2019"
+  },
+  {
+   "apps": 57,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-kazuaki-koezuka",
+   "kind": "歴代",
+   "name": "肥塚一晃",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1989-1993"
+  },
+  {
+   "apps": 13,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-katsuhiro-kusaki",
+   "kind": "歴代",
+   "name": "草木克洋",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1992-1993"
+  },
+  {
+   "apps": 54,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-shunya-suganuma",
+   "kind": "歴代",
+   "name": "菅沼駿哉",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2009-2012, 2018-2021"
+  },
+  {
+   "apps": 260,
+   "assists": null,
    "goals": 0,
    "id": "hist-yosuke-fujigaya",
    "kind": "歴代",
@@ -1624,7 +2452,7 @@
   {
    "apps": 313,
    "assists": null,
-   "goals": 7,
+   "goals": 12,
    "id": "hist-hiroki-fujiharu",
    "kind": "歴代",
    "name": "藤春廣輝",
@@ -1634,7 +2462,7 @@
    "years_label": "2011-2023"
   },
   {
-   "apps": null,
+   "apps": 10,
    "assists": null,
    "goals": 0,
    "id": "hist-kosei-tani",
@@ -1643,7 +2471,19 @@
    "pos": "GK",
    "scope": "数値未確認のためnull",
    "yearly": [],
-   "years_label": "2018-2020"
+   "years_label": "2018-2024"
+  },
+  {
+   "apps": 67,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-keiju-karashima",
+   "kind": "歴代",
+   "name": "辛島啓珠",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1994-1996"
   },
   {
    "apps": 605,
@@ -1658,7 +2498,19 @@
    "years_label": "2001-2020"
   },
   {
-   "apps": null,
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-hiromu-kori",
+   "kind": "歴代",
+   "name": "郡大夢",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2017"
+  },
+  {
+   "apps": 63,
    "assists": null,
    "goals": 0,
    "id": "hist-ryota-tsuzuki",
@@ -1667,7 +2519,115 @@
    "pos": "GK",
    "scope": "リーグ戦単独数値は未確定のためnull",
    "yearly": [],
-   "years_label": "1997-2002, 2003-2010"
+   "years_label": "1997-2002"
+  },
+  {
+   "apps": 70,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-jung-ya-kim",
+   "kind": "歴代",
+   "name": "金正也",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2011-2017"
+  },
+  {
+   "apps": 29,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-musashi-suzuki",
+   "kind": "歴代",
+   "name": "鈴木武蔵",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022-2024"
+  },
+  {
+   "apps": 75,
+   "assists": null,
+   "goals": 23,
+   "id": "hist-shun-nagasawa",
+   "kind": "歴代",
+   "name": "長沢駿",
+   "pos": "FW",
+   "scope": "数値未確認のためnull",
+   "yearly": [],
+   "years_label": "2015-2018"
+  },
+  {
+   "apps": null,
+   "assists": null,
+   "goals": 21,
+   "id": "hist-hiroyuki-abe",
+   "kind": "歴代",
+   "name": "阿部浩之",
+   "pos": "MF",
+   "scope": "リーグ戦単独数値は未確定のためnull",
+   "yearly": [],
+   "years_label": "2012-2016"
+  },
+  {
+   "apps": 2,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-daisuke-takagi",
+   "kind": "歴代",
+   "name": "高木大輔",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2019-2020"
+  },
+  {
+   "apps": 111,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-ryu-takao",
+   "kind": "歴代",
+   "name": "髙尾瑠",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2019-2023"
+  },
+  {
+   "apps": 0,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-ryuta-takahashi",
+   "kind": "歴代",
+   "name": "髙橋隆大",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2023-2025"
+  },
+  {
+   "apps": 159,
+   "assists": null,
+   "goals": 6,
+   "id": "hist-keisuke-kurokawa",
+   "kind": "歴代",
+   "name": "黒川圭介",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2019-2025"
+  },
+  {
+   "apps": 26,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-mitsuki-saito",
+   "kind": "歴代",
+   "name": "齊藤未月",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2022"
   }
  ],
  "seasons": [
