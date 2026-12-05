@@ -1,0 +1,10 @@
+{
+  "scope_note": "収録範囲：2025シーズンおよび2026-27シーズンについて、公開情報源で確認できた主要スタッツのみ。全選手の網羅はしていない。",
+  "last_checked": "2026-12-05",
+  "players": [
+    {"slug": "usami", "name": "宇佐美貴史", "role": "FW", "note": "2025シーズンのチーム最多得点（8点）", "stat_label": "2025 J1 得点", "stat_value": "8"},
+    {"slug": "jebali", "name": "イッサム・ジェバリ", "role": "FW", "note": "2026-27シーズン、現時点のチーム最多得点（5点）", "stat_label": "2026-27 J1 得点（途中経過）", "stat_value": "5"},
+    {"slug": "ichimori", "name": "一森純", "role": "GK", "note": "2025、2026-27と2シーズン続けて正GKを務める", "stat_label": "2025 J1 チーム失点", "stat_value": "55"},
+    {"slug": "hummet", "name": "デニス・ヒュメット", "role": "FW", "note": "AFCチャンピオンズリーグ2 2025-26決勝（2026年5月16日、アル・ナスル戦）で決勝点を挙げた", "stat_label": "ACL2決勝 得点", "stat_value": "1"}
+  ]
+}
