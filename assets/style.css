@@ -239,3 +239,28 @@ dl.kit-specs dd{margin:0;padding:5px 0;border-bottom:1px solid var(--line-soft);
 .chart-wrap svg{width:100%;min-width:300px;height:auto;display:block}
 .toolbar select{max-width:100%}
 
+
+/* ---- v3 improvements (2026-12-05: 歴代選手個別ページ・目次・絞り込み拡張) ---- */
+/* ページ内目次 */
+.toc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:var(--radius-s);box-shadow:var(--shadow);padding:10px 16px;margin:16px 0}
+.toc .toc-title{font-weight:800;font-size:13px;color:var(--blue-dark);margin:0 0 4px}
+.toc ol{margin:4px 0 6px;padding-left:20px}
+.toc li{margin:3px 0;font-size:14px}
+/* 選手カード: 範囲ラベル付きスタッツ */
+.player-card{transition:transform .15s ease,box-shadow .15s ease}
+.player-card:hover{transform:translateY(-2px);box-shadow:0 4px 8px rgba(0,26,58,.14),0 10px 24px rgba(0,26,58,.10)}
+.player-card .pc-stats{flex-direction:column;gap:6px}
+.pc-stat{display:block;line-height:1.5}
+.pc-stat-label{display:block;font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:.02em}
+/* 年表: 年代見出しとカード化 */
+.tl-decade{font-size:17px;font-weight:800;color:#fff;background:linear-gradient(90deg,var(--blue-dark),var(--blue));border-radius:var(--radius-s);padding:5px 12px;margin:22px 0 14px -8px}
+.tl-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-s);box-shadow:var(--shadow);padding:10px 14px;margin:0 0 14px}
+.tl-item::before{top:16px}
+/* テーブル: 見出し行をスクロール時に固定 */
+.table-wrap thead th{position:sticky;top:0;z-index:1}
+/* 試合カード: スコアとメタの視認性 */
+.match-card .mc-main{margin-top:8px}
+.match-card{border-left:4px solid var(--blue)}
+/* 見出し・余白の統一 (長ページ) */
+h2[id],h2.plain[id]{scroll-margin-top:14px}
+section-anchor,.toc a{white-space:nowrap}
