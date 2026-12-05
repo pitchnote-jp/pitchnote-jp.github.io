@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>横断検索｜ガンバ分析室</title>
+<meta name="description" content="ガンバ大阪の選手・監督・シーズン・試合・大会成績・記事・クラブ記録を横断検索できます。検索はブラウザ内で動作し外部送信はありません。">
+<link rel="canonical" href="https://pitchnote-jp.github.io/gamba/search.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ピッチノート">
+<meta property="og:title" content="横断検索｜ガンバ分析室">
+<meta property="og:description" content="ガンバ大阪の選手・監督・シーズン・試合・大会成績・記事・クラブ記録を横断検索できます。検索はブラウザ内で動作し外部送信はありません。">
+<meta property="og:url" content="https://pitchnote-jp.github.io/gamba/search.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ピッチノート", "item": "https://pitchnote-jp.github.io/gamba/search.html"}, {"@type": "ListItem", "position": 2, "name": "ガンバ分析室", "item": "https://pitchnote-jp.github.io/gamba/search.html"}, {"@type": "ListItem", "position": 3, "name": "横断検索", "item": "https://pitchnote-jp.github.io/gamba/search.html"}]}</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<div class="header-top"><span class="network-name">Pitch Note</span></div>
+<p class="site-name"><a href="../gamba/index.html">ガンバ分析室</a></p>
+<p class="site-tag">ガンバ大阪の分析メディア｜ピッチノート</p>
+<span class="unofficial">非公式ファンメディアです。クラブ公式サイトではありません。</span>
+<nav class="gnav" aria-label="クラブ内ナビ"><a href="../gamba/index.html">トップ</a><a href="../gamba/schedule.html">日程・結果</a><a href="../gamba/standings.html">順位</a><a href="../gamba/players.html">選手</a><a href="../gamba/tactics.html">戦術</a><a href="../gamba/transfers.html">移籍</a><a href="../gamba/history.html">クラブ史</a><a href="../gamba/kits.html">ユニフォーム</a><a href="../gamba/articles.html">記事</a><a href="../gamba/search.html" aria-current="page">検索</a><a href="../gamba/about.html">基本情報</a></nav>
+</div></header>
+<main class="wrap">
+<nav class="breadcrumb" aria-label="パンくず"><a href="../index.html">ピッチノート</a><span class="sep">›</span><a href="../gamba/index.html">ガンバ分析室</a><span class="sep">›</span>横断検索</nav>
+<h1>横断検索｜選手・監督・シーズン・試合・記事・記録</h1>
+<p class="lead">選手（現所属・歴代）・監督・シーズン・試合・大会成績・記事・クラブ記録を横断して検索できます。検索はブラウザ内だけで動作し、入力内容が外部に送信されることはありません。ひらがな・カタカナ・ローマ字表記の揺れを吸収して照合します。</p>
+<div class="toolbar" role="search">
+<input type="search" id="sq" placeholder="キーワード（例：宇佐美、2005、大阪ダービー）" aria-label="キーワード">
+<label>種別 <select id="stype" aria-label="種別で絞り込み"><option value="">全て</option></select></label>
+<label>年度 <select id="syear" aria-label="年度で絞り込み"><option value="">全て</option></select></label>
+<span class="meta" id="scount"></span></div>
+<div id="sresults"><div class="empty-note">検索インデックスを読み込んでいます。</div></div>
+<script>
+(function(){
+  var q=document.getElementById('sq'),stype=document.getElementById('stype'),
+      syear=document.getElementById('syear'),count=document.getElementById('scount'),
+      box=document.getElementById('sresults'),data=[];
+  function norm(s){return (s||'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0x60);});}
+  function esc(s){return (s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function apply(){
+    var kw=norm(q.value).trim(),t=stype.value,y=syear.value,shown=0,out='';
+    var hits=[];
+    data.forEach(function(r){
+      if(t&&r.type!==t)return;
+      if(y&&r.years.indexOf(y)<0)return;
+      var score=0;
+      if(kw){
+        var title=norm(r.title),all=norm(r.title+' '+(r.kana||'')+' '+(r.text||''));
+        if(title===kw)score=3; else if(title.indexOf(kw)===0)score=2;
+        else if(all.indexOf(kw)>=0)score=1; else return;
+      }
+      hits.push({r:r,score:score});
+    });
+    hits.sort(function(a,b){return b.score-a.score;});
+    box.innerHTML='';
+    hits.slice(0,200).forEach(function(h){
+      var r=h.r; shown++;
+      var card=document.createElement('div'); card.className='card';
+      var badge=document.createElement('span'); badge.className='cat-badge'; badge.textContent=r.type;
+      card.appendChild(badge);
+      if(r.years.length){var meta=document.createElement('span'); meta.className='meta'; meta.textContent=' '+r.years.join('・'); card.appendChild(meta);}
+      var tdiv=document.createElement('div'); tdiv.className='t';
+      var a=document.createElement('a'); a.href=r.url.replace(/^gamba\//,''); a.textContent=r.title;
+      tdiv.appendChild(a); card.appendChild(tdiv);
+      if(r.text){var d=document.createElement('div'); d.className='d'; d.textContent=r.text.slice(0,120); card.appendChild(d);}
+      box.appendChild(card);
+    });
+    if(!shown){box.innerHTML='<div class="empty-note">該当する項目がありません。</div>';}
+    count.textContent=hits.length+' 件ヒット'+(hits.length>200?'（先頭200件を表示）':'');
+  }
+  fetch('search-index.json').then(function(res){return res.json();}).then(function(j){
+    data=j;
+    var types={},years={};
+    data.forEach(function(r){types[r.type]=1; (r.years||[]).forEach(function(y){if(y)years[y]=1;});});
+    Object.keys(types).sort().forEach(function(t){var o=document.createElement('option');o.value=t;o.textContent=t;stype.appendChild(o);});
+    Object.keys(years).sort().reverse().forEach(function(y){var o=document.createElement('option');o.value=y;o.textContent=y;syear.appendChild(o);});
+    apply();
+  }).catch(function(){box.innerHTML='<div class="empty-note">検索インデックスの読み込みに失敗しました。</div>';});
+  q.addEventListener('input',apply); stype.addEventListener('change',apply); syear.addEventListener('change',apply);
+})();
+</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><h4>クラブ内メニュー</h4><ul>
+<li><a href="../gamba/players.html">選手一覧</a></li>
+<li><a href="../gamba/schedule.html">日程・結果</a></li>
+<li><a href="../gamba/standings.html">順位</a></li>
+<li><a href="../gamba/articles.html">分析記事</a></li></ul></div>
+<div><h4>他のクラブ（ピッチノート）</h4><ul>
+<li><a href="../index.html">ピッチノート（ハブ）へ戻る</a></li>
+<li>他クラブの分析室は準備中です。開設したクラブから順次ここに並びます。</li></ul></div>
+<div><h4>出典方針・このサイトについて</h4><ul>
+<li>掲載する数字には出典名・URLと最終確認日を明記します。</li>
+<li>確認できない項目は「未確認」と明記し、推測で埋めません。</li>
+<li>移籍情報には確度ラベル（確定／報道／噂）を付けます。</li>
+<li><a href="../gamba/about.html">基本情報・運営方針</a></li>
+<li><a href="../gamba/privacy.html">プライバシーポリシー</a></li></ul></div>
+</div>
+<p class="small">本サイトは非公式ファンメディアです。ガンバ大阪およびリーグの公式サイトではありません。</p>
+<p class="small">掲載データの最終確認日：2026-12-05（データファイル全体を通じた最大値。各ページの「出典・確認日」もあわせてご覧ください）</p>
+<p class="small">© ガンバ分析室（ピッチノート／非公式ファンメディア）</p>
+</div></footer>
+</body>
+</html>
