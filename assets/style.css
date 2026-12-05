@@ -1,0 +1,78 @@
+/* ピッチノート共通スタイル（仮置きブランド：ネットワーク共通）
+   方針：スマホ優先、編集メディア風、クラブ公式と誤認させない中立色 */
+:root{
+  --ink:#1c2430; --ink-2:#46536a; --line:#d9dee6;
+  --bg:#fbfbf9; --card:#ffffff;
+  --accent:#177245; /* ピッチグリーン（ネットワーク共通色） */
+  --accent-ink:#0e4d2e;
+  --warn:#8a6d1a; --rumor:#7a4a12;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+  font-size:16px;line-height:1.85;}
+a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:2px}
+a:hover{opacity:.75}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+.site-header{border-bottom:3px solid var(--accent);background:var(--card)}
+.site-header .wrap{padding-top:14px;padding-bottom:10px}
+.site-name{font-size:22px;font-weight:800;letter-spacing:.02em;margin:0}
+.site-name a{color:var(--ink);text-decoration:none}
+.site-tag{font-size:12.5px;color:var(--ink-2);margin:2px 0 0}
+.unofficial{font-size:12px;color:var(--ink-2);background:#f0f3ee;border:1px solid var(--line);
+  border-radius:6px;padding:6px 10px;margin-top:10px}
+nav.gnav{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:10px;font-size:14px}
+nav.gnav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav.gnav a:hover{color:var(--accent-ink);text-decoration:underline}
+h1{font-size:24px;line-height:1.45;margin:26px 0 10px}
+h2{font-size:19px;line-height:1.5;margin:30px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
+h3{font-size:16.5px;margin:22px 0 6px}
+p{margin:10px 0}
+.lead{font-size:16.5px}
+.conclusion{background:#eef6f1;border:1px solid #cfe3d6;border-radius:var(--radius);
+  padding:12px 16px;margin:16px 0}
+.conclusion p{margin:4px 0}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#f0f3ee;font-weight:700}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.src-note{font-size:12.5px;color:var(--ink-2);margin:4px 0 14px}
+.source-block{border-top:1px solid var(--line);margin-top:34px;padding-top:12px;
+  font-size:13px;color:var(--ink-2)}
+.label{display:inline-block;font-size:11.5px;font-weight:700;border-radius:4px;
+  padding:1px 8px;margin-right:6px;vertical-align:2px}
+.label-confirmed{background:#177245;color:#fff}
+.label-reported{background:#e8c33a;color:#3a2f00}
+.label-rumor{background:#e8e0d0;color:var(--rumor);border:1px solid #cbb98f}
+.label-est{background:#e6e9ee;color:var(--ink-2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 16px;margin:14px 0}
+.card h3{margin-top:0}
+.meta{font-size:12.5px;color:var(--ink-2)}
+ul.tight li{margin:4px 0}
+.article-list{list-style:none;padding:0;margin:0}
+.article-list li{border-bottom:1px solid var(--line);padding:12px 2px}
+.article-list .t{font-weight:700;font-size:16.5px}
+.article-list .d{font-size:13.5px;color:var(--ink-2);margin-top:2px}
+.ad-slot{border:1.5px dashed #b9c2cf;border-radius:var(--radius);color:#8494a7;
+  text-align:center;font-size:12.5px;padding:18px 8px;margin:26px 0;background:#f6f8fa}
+footer.site-footer{border-top:1px solid var(--line);background:var(--card);margin-top:40px}
+footer.site-footer .wrap{padding-top:18px}
+footer .cols{font-size:13.5px}
+footer h4{font-size:13px;margin:14px 0 6px;color:var(--ink-2)}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin:3px 0}
+.small{font-size:12.5px;color:var(--ink-2)}
+.kpi-row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.kpi{flex:1 1 100px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:10px 12px;text-align:center}
+.kpi .v{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums}
+.kpi .k{font-size:12px;color:var(--ink-2)}
+.win{color:#177245;font-weight:700}.loss{color:#b03a2e;font-weight:700}.draw{color:#6b7686;font-weight:700}
+figure.photo{margin:18px 0}
+figure.photo img{width:100%;height:auto;display:block;border-radius:var(--radius)}
+figure.photo figcaption{font-size:12px;color:var(--ink-2);margin-top:6px;line-height:1.6}
+figure.photo.portrait{max-width:400px}
+@media (min-width:720px){ h1{font-size:27px} .site-name{font-size:25px} }
