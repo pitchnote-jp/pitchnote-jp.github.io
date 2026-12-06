@@ -987,7 +987,7 @@
   "kana": "Akihiro Ienaga",
   "nat": "",
   "no": "8",
-  "text": "家長昭博 Akihiro Ienaga MF 2004-2009 ガンバ大阪ユース RCDマジョルカ（スペイン） 国籍  背番号 8 生年月日",
+  "text": "家長昭博 Akihiro Ienaga MF 2004-2007, 2012-2013 ガンバ大阪ユース RCDマジョルカ（スペイン） 国籍  背番号 8 生年月日",
   "title": "家長昭博",
   "type": "歴代選手",
   "url": "gamba/player-history-akihiro-ienaga.html",
@@ -996,8 +996,8 @@
    "2005",
    "2006",
    "2007",
-   "2008",
-   "2009"
+   "2012",
+   "2013"
   ]
  },
  {
@@ -6361,7 +6361,7 @@
   "kana": "1982",
   "nat": "",
   "no": "",
-  "text": "1982 奈良県社会人リーグ1部 水口洋次 関西府県リーグ決勝大会決勝で北摂けまり団に1-0で勝利し、入替戦で三菱神戸に勝って関西リーグ昇格を決めた。",
+  "text": "1982 奈良県社会人リーグ1部 水口洋次 関西府県リーグ決勝大会決勝（1982年12月26日）で北摂けまり団に1-0で勝利し、関西リーグ入替戦で三菱神戸に第1戦（1983年1月9日）1-0・第2戦（同1月16日）0-0で勝って関西リーグ昇格を決めた。",
   "title": "1982シーズン",
   "type": "シーズン",
   "url": "gamba/season-1982.html",
@@ -25922,12 +25922,12 @@
   ]
  },
  {
-  "date": "None vs 読売",
+  "date": "1991-10-26",
   "kana": "Yomiuri",
   "nat": "",
   "no": "",
-  "text": "読売クラブ Yomiuri JSL1 試合日 None vs 読売",
-  "title": "None vs 読売クラブ（JSL1）",
+  "text": "読売クラブ Yomiuri JSL1 試合日 1991-10-26",
+  "title": "1991-10-26 vs 読売クラブ（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -25935,12 +25935,12 @@
   ]
  },
  {
-  "date": "None vs 読売",
+  "date": "1992-02-16",
   "kana": "Yomiuri",
   "nat": "",
   "no": "",
-  "text": "読売クラブ Yomiuri JSL1 試合日 None vs 読売",
-  "title": "None vs 読売クラブ（JSL1）",
+  "text": "読売クラブ Yomiuri JSL1 試合日 1992-02-16",
+  "title": "1992-02-16 vs 読売クラブ（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -25948,12 +25948,12 @@
   ]
  },
  {
-  "date": "None vs 日産",
+  "date": "1992-02-23",
   "kana": "Nissan Motors",
   "nat": "",
   "no": "",
-  "text": "日産自動車 Nissan Motors JSL1 試合日 None vs 日産",
-  "title": "None vs 日産自動車（JSL1）",
+  "text": "日産自動車 Nissan Motors JSL1 試合日 1992-02-23",
+  "title": "1992-02-23 vs 日産自動車（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -25961,12 +25961,12 @@
   ]
  },
  {
-  "date": "None vs 日産",
+  "date": "1991-10-20",
   "kana": "Nissan Motors",
   "nat": "",
   "no": "",
-  "text": "日産自動車 Nissan Motors JSL1 試合日 None vs 日産",
-  "title": "None vs 日産自動車（JSL1）",
+  "text": "日産自動車 Nissan Motors JSL1 試合日 1991-10-20",
+  "title": "1991-10-20 vs 日産自動車（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -25974,12 +25974,12 @@
   ]
  },
  {
-  "date": "None vs ヤマ",
+  "date": "1991-10-13",
   "kana": "Yamaha Motors",
   "nat": "",
   "no": "",
-  "text": "ヤマハ発動機 Yamaha Motors JSL1 試合日 None vs ヤマ",
-  "title": "None vs ヤマハ発動機（JSL1）",
+  "text": "ヤマハ発動機 Yamaha Motors JSL1 試合日 1991-10-13",
+  "title": "1991-10-13 vs ヤマハ発動機（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -25987,12 +25987,12 @@
   ]
  },
  {
-  "date": "None vs ヤマ",
+  "date": "1992-03-01",
   "kana": "Yamaha Motors",
   "nat": "",
   "no": "",
-  "text": "ヤマハ発動機 Yamaha Motors JSL1 試合日 None vs ヤマ",
-  "title": "None vs ヤマハ発動機（JSL1）",
+  "text": "ヤマハ発動機 Yamaha Motors JSL1 試合日 1992-03-01",
+  "title": "1992-03-01 vs ヤマハ発動機（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26000,12 +26000,12 @@
   ]
  },
  {
-  "date": "None vs 東芝",
+  "date": "1991-09-29",
   "kana": "Toshiba",
   "nat": "",
   "no": "",
-  "text": "東芝 Toshiba JSL1 試合日 None vs 東芝",
-  "title": "None vs 東芝（JSL1）",
+  "text": "東芝 Toshiba JSL1 試合日 1991-09-29",
+  "title": "1991-09-29 vs 東芝（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26013,12 +26013,12 @@
   ]
  },
  {
-  "date": "None vs 東芝",
+  "date": "1992-03-15",
   "kana": "Toshiba",
   "nat": "",
   "no": "",
-  "text": "東芝 Toshiba JSL1 試合日 None vs 東芝",
-  "title": "None vs 東芝（JSL1）",
+  "text": "東芝 Toshiba JSL1 試合日 1992-03-15",
+  "title": "1992-03-15 vs 東芝（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26026,12 +26026,12 @@
   ]
  },
  {
-  "date": "None vs マツ",
+  "date": "1992-03-22",
   "kana": "Mazda",
   "nat": "",
   "no": "",
-  "text": "マツダ Mazda JSL1 試合日 None vs マツ",
-  "title": "None vs マツダ（JSL1）",
+  "text": "マツダ Mazda JSL1 試合日 1992-03-22",
+  "title": "1992-03-22 vs マツダ（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26039,12 +26039,12 @@
   ]
  },
  {
-  "date": "None vs マツ",
+  "date": "1991-09-23",
   "kana": "Mazda",
   "nat": "",
   "no": "",
-  "text": "マツダ Mazda JSL1 試合日 None vs マツ",
-  "title": "None vs マツダ（JSL1）",
+  "text": "マツダ Mazda JSL1 試合日 1991-09-23",
+  "title": "1991-09-23 vs マツダ（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26052,12 +26052,12 @@
   ]
  },
  {
-  "date": "None vs 全日",
+  "date": "1992-02-09",
   "kana": "All Nippon Airways",
   "nat": "",
   "no": "",
-  "text": "全日空 All Nippon Airways JSL1 試合日 None vs 全日",
-  "title": "None vs 全日空（JSL1）",
+  "text": "全日空 All Nippon Airways JSL1 試合日 1992-02-09",
+  "title": "1992-02-09 vs 全日空（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26065,12 +26065,12 @@
   ]
  },
  {
-  "date": "None vs 全日",
+  "date": "1991-09-15",
   "kana": "All Nippon Airways",
   "nat": "",
   "no": "",
-  "text": "全日空 All Nippon Airways JSL1 試合日 None vs 全日",
-  "title": "None vs 全日空（JSL1）",
+  "text": "全日空 All Nippon Airways JSL1 試合日 1991-09-15",
+  "title": "1991-09-15 vs 全日空（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26078,12 +26078,12 @@
   ]
  },
  {
-  "date": "None vs 日立",
+  "date": "1991-11-24",
   "kana": "Hitachi",
   "nat": "",
   "no": "",
-  "text": "日立製作所 Hitachi JSL1 試合日 None vs 日立",
-  "title": "None vs 日立製作所（JSL1）",
+  "text": "日立製作所 Hitachi JSL1 試合日 1991-11-24",
+  "title": "1991-11-24 vs 日立製作所（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26091,12 +26091,12 @@
   ]
  },
  {
-  "date": "None vs 日立",
+  "date": "1992-01-18",
   "kana": "Hitachi",
   "nat": "",
   "no": "",
-  "text": "日立製作所 Hitachi JSL1 試合日 None vs 日立",
-  "title": "None vs 日立製作所（JSL1）",
+  "text": "日立製作所 Hitachi JSL1 試合日 1992-01-18",
+  "title": "1992-01-18 vs 日立製作所（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26104,12 +26104,12 @@
   ]
  },
  {
-  "date": "None vs 本田",
+  "date": "1992-01-26",
   "kana": "Honda",
   "nat": "",
   "no": "",
-  "text": "本田技研 Honda JSL1 試合日 None vs 本田",
-  "title": "None vs 本田技研（JSL1）",
+  "text": "本田技研 Honda JSL1 試合日 1992-01-26",
+  "title": "1992-01-26 vs 本田技研（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26117,12 +26117,12 @@
   ]
  },
  {
-  "date": "None vs 本田",
+  "date": "1991-11-17",
   "kana": "Honda",
   "nat": "",
   "no": "",
-  "text": "本田技研 Honda JSL1 試合日 None vs 本田",
-  "title": "None vs 本田技研（JSL1）",
+  "text": "本田技研 Honda JSL1 試合日 1991-11-17",
+  "title": "1991-11-17 vs 本田技研（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26130,12 +26130,12 @@
   ]
  },
  {
-  "date": "None vs 三菱",
+  "date": "1991-12-01",
   "kana": "Mitsubishi Motors",
   "nat": "",
   "no": "",
-  "text": "三菱自動車 Mitsubishi Motors JSL1 試合日 None vs 三菱",
-  "title": "None vs 三菱自動車（JSL1）",
+  "text": "三菱自動車 Mitsubishi Motors JSL1 試合日 1991-12-01",
+  "title": "1991-12-01 vs 三菱自動車（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26143,12 +26143,12 @@
   ]
  },
  {
-  "date": "None vs 三菱",
+  "date": "1992-03-29",
   "kana": "Mitsubishi Motors",
   "nat": "",
   "no": "",
-  "text": "三菱自動車 Mitsubishi Motors JSL1 試合日 None vs 三菱",
-  "title": "None vs 三菱自動車（JSL1）",
+  "text": "三菱自動車 Mitsubishi Motors JSL1 試合日 1992-03-29",
+  "title": "1992-03-29 vs 三菱自動車（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26156,12 +26156,12 @@
   ]
  },
  {
-  "date": "None vs トヨ",
+  "date": "1992-03-08",
   "kana": "Toyota Motors",
   "nat": "",
   "no": "",
-  "text": "トヨタ自動車 Toyota Motors JSL1 試合日 None vs トヨ",
-  "title": "None vs トヨタ自動車（JSL1）",
+  "text": "トヨタ自動車 Toyota Motors JSL1 試合日 1992-03-08",
+  "title": "1992-03-08 vs トヨタ自動車（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26169,12 +26169,38 @@
   ]
  },
  {
-  "date": "None vs トヨ",
+  "date": "1991-10-05",
   "kana": "Toyota Motors",
   "nat": "",
   "no": "",
-  "text": "トヨタ自動車 Toyota Motors JSL1 試合日 None vs トヨ",
-  "title": "None vs トヨタ自動車（JSL1）",
+  "text": "トヨタ自動車 Toyota Motors JSL1 試合日 1991-10-05",
+  "title": "1991-10-05 vs トヨタ自動車（JSL1）",
+  "type": "試合",
+  "url": "gamba/season-1991-92.html#matches",
+  "years": [
+   "1991-92"
+  ]
+ },
+ {
+  "date": "1991-11-10",
+  "kana": "JR East Furukawa",
+  "nat": "",
+  "no": "",
+  "text": "東日本JR古河 JR East Furukawa JSL1 試合日 1991-11-10",
+  "title": "1991-11-10 vs 東日本JR古河（JSL1）",
+  "type": "試合",
+  "url": "gamba/season-1991-92.html#matches",
+  "years": [
+   "1991-92"
+  ]
+ },
+ {
+  "date": "1992-01-11",
+  "kana": "JR East Furukawa",
+  "nat": "",
+  "no": "",
+  "text": "東日本JR古河 JR East Furukawa JSL1 試合日 1992-01-11",
+  "title": "1992-01-11 vs 東日本JR古河（JSL1）",
   "type": "試合",
   "url": "gamba/season-1991-92.html#matches",
   "years": [
@@ -26621,6 +26647,58 @@
   "url": "gamba/season-2025.html#matches",
   "years": [
    "2025-26"
+  ]
+ },
+ {
+  "date": "1981-12-19",
+  "kana": "Kawasaki Steel Mizushima",
+  "nat": "",
+  "no": "",
+  "text": "川崎製鉄水島 Kawasaki Steel Mizushima 天皇杯 試合日 1981-12-19",
+  "title": "1981-12-19 vs 川崎製鉄水島（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1981.html#matches",
+  "years": [
+   "1981"
+  ]
+ },
+ {
+  "date": "1981-12-20",
+  "kana": "Yomiuri",
+  "nat": "",
+  "no": "",
+  "text": "読売クラブ Yomiuri 天皇杯 試合日 1981-12-20",
+  "title": "1981-12-20 vs 読売クラブ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1981.html#matches",
+  "years": [
+   "1981"
+  ]
+ },
+ {
+  "date": "1982-12-18",
+  "kana": "Teijin",
+  "nat": "",
+  "no": "",
+  "text": "帝人 Teijin 天皇杯 試合日 1982-12-18",
+  "title": "1982-12-18 vs 帝人（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1982.html#matches",
+  "years": [
+   "1982"
+  ]
+ },
+ {
+  "date": "1982-12-19",
+  "kana": "Yanmar Diesel",
+  "nat": "",
+  "no": "",
+  "text": "ヤンマーディーゼル Yanmar Diesel 天皇杯 試合日 1982-12-19",
+  "title": "1982-12-19 vs ヤンマーディーゼル（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1982.html#matches",
+  "years": [
+   "1982"
   ]
  },
  {
@@ -28998,7 +29076,7 @@
   "kana": "",
   "nat": "",
   "no": "",
-  "text": "クラブ通算勝利数・得点数（リーグ戦） 未集計（未確認） J1・J2リーグ戦通算の勝利数・得点数は、Digital Data Book原本の直接照合が本調査では未完のため確定値を置かない",
+  "text": "クラブ通算勝利数・得点数（リーグ戦） 未集計（未確認） J1・J2リーグ戦通算の勝利数・得点数は、Digital Data Book原本の直接確認が未完のため確定値は掲載していません",
   "title": "クラブ通算勝利数・得点数（リーグ戦）",
   "type": "クラブ記録",
   "url": "gamba/history-records.html",
