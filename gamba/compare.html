@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>比較｜選手・シーズン・監督｜ガンバ分析室</title>
-<meta name="description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、既存データの範囲で表とグラフで比較できます。">
+<meta name="description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、本サイトに収録されているデータの範囲で表とグラフで比較できます。">
 <link rel="canonical" href="https://pitchnote-jp.github.io/gamba/compare.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ピッチノート">
 <meta property="og:title" content="比較｜選手・シーズン・監督｜ガンバ分析室">
-<meta property="og:description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、既存データの範囲で表とグラフで比較できます。">
+<meta property="og:description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、本サイトに収録されているデータの範囲で表とグラフで比較できます。">
 <meta property="og:url" content="https://pitchnote-jp.github.io/gamba/compare.html">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../assets/style.css">
@@ -26,7 +26,7 @@
 <main class="wrap">
 <nav class="breadcrumb" aria-label="パンくず"><a href="../index.html">ピッチノート</a><span class="sep">›</span><a href="../gamba/index.html">ガンバ分析室</a><span class="sep">›</span>比較</nav>
 <h1>比較｜選手・シーズン・監督を並べて比べる</h1>
-<p class="lead">選手同士、シーズン同士、監督同士を、既存データの範囲で表とグラフで比較するページです。比較はブラウザ内だけで動作し、入力が外部に送信されることはありません。データがない項目は「未確認」と表示し、集計範囲が異なる数値はその旨を明記しています。</p>
+<p class="lead">選手同士、シーズン同士、監督同士を、本サイトに収録されているデータの範囲で表とグラフで比較するページです。比較はブラウザ内だけで動作し、入力が外部に送信されることはありません。データがない項目は「未確認」と表示し、集計範囲が異なる数値はその旨を明記しています。</p>
 <h2 class="plain">選手 対 選手</h2>
 <p class="src-note">対象：現所属42名（年度別成績あり）と、通算値の詳細データがある歴代選手114名です。</p>
 <div class="toolbar" role="group" aria-label="選手の選択">
@@ -130,7 +130,7 @@
       ['獲得タイトル',(a.titles_list||[]).join('、')||'—',(b.titles_list||[]).join('、')||'—'],
       ['指揮試合数',a.matches,b.matches],['勝',a.won,b.won],['分',a.drawn,b.drawn],['敗',a.lost,b.lost]];
     var html='<h3>'+a.name+' vs '+b.name+'</h3>'+table(rows);
-    html+='<p class="src-note">勝分敗・試合数はデータに収録がある範囲のみ表示しています（範囲は各監督の stats_scope＝歴代監督ページの「成績の範囲」を参照）。範囲が監督ごとに異なるため勝率の比較は行いません。</p>';
+    html+='<p class="src-note">勝分敗・試合数はデータに収録がある範囲のみ表示しています（範囲は各監督の成績の集計範囲＝歴代監督ページの「成績の範囲」を参照）。範囲が監督ごとに異なるため勝率の比較は行いません。</p>';
     html+=bars([[a.name+' タイトル',a.titles,'#00418e'],[b.name+' タイトル',b.titles,'#7fb0e6'],[a.name+' 在任月数',a.tenure_months,'#177245'],[b.name+' 在任月数',b.tenure_months,'#7bc79a']]);
     box.innerHTML=html;
   }
@@ -154,7 +154,7 @@
   ['ma','mb'].forEach(function(id){sel(id).addEventListener('change',renderManagers);});
 })();
 </script>
-<div class="source-block"><h3>出典・確認日</h3><ul><li>出典：Wikipedia（日本語）ガンバ大阪（<a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA" rel="noopener">https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA</a>）</li><li>出典：Wikipedia (English) Gamba Osaka - Honours（<a href="https://en.wikipedia.org/wiki/Gamba_Osaka" rel="noopener">https://en.wikipedia.org/wiki/Gamba_Osaka</a>）</li><li>出典：Wikipedia（日本語）市立吹田サッカースタジアム（<a href="https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0" rel="noopener">https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0</a>）</li><li>出典：Wikipedia (English) 2026-27 Gamba Osaka season - Staff（<a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season" rel="noopener">https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season</a>）</li><li>出典：Wikipedia（日本語）Template:ガンバ大阪のメンバー（スタッフ）（<a href="https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC" rel="noopener">https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC</a>）</li><li>出典：JFA 天皇杯 チーム紹介 ガンバ大阪（<a href="https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html" rel="noopener">https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html</a>）</li><li>出典：Jリーグ公式 ACL2決勝サマリー（2026年5月17日）（<a href="https://www.jleague.jp/news/article/33905/" rel="noopener">https://www.jleague.jp/news/article/33905/</a>）</li><li>出典：ガンバ大阪公式サイト（<a href="https://www.gamba-osaka.net/" rel="noopener">https://www.gamba-osaka.net/</a>）</li><li>出典：既存データ site/gamba/data/club.json（監督就任日）</li><li>出典確認日：2026-12-06</li><li>データ更新日：2026-12-06（サイト生成日）</li></ul><p>出典確認日は各出典の内容を確認した日、データ更新日は本サイトの掲載データを再生成した日です。確認できない項目は「未確認」と明記し、推測で埋めていません。</p></div>
+<div class="source-block"><h3>出典・確認日</h3><ul><li>出典：Wikipedia（日本語）ガンバ大阪（<a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA" rel="noopener">https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA</a>）</li><li>出典：Wikipedia (English) Gamba Osaka - Honours（<a href="https://en.wikipedia.org/wiki/Gamba_Osaka" rel="noopener">https://en.wikipedia.org/wiki/Gamba_Osaka</a>）</li><li>出典：Wikipedia（日本語）市立吹田サッカースタジアム（<a href="https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0" rel="noopener">https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0</a>）</li><li>出典：Wikipedia (English) 2026-27 Gamba Osaka season - Staff（<a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season" rel="noopener">https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season</a>）</li><li>出典：Wikipedia（日本語）Template:ガンバ大阪のメンバー（スタッフ）（<a href="https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC" rel="noopener">https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC</a>）</li><li>出典：JFA 天皇杯 チーム紹介 ガンバ大阪（<a href="https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html" rel="noopener">https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html</a>）</li><li>出典：Jリーグ公式 ACL2決勝サマリー（2026年5月17日）（<a href="https://www.jleague.jp/news/article/33905/" rel="noopener">https://www.jleague.jp/news/article/33905/</a>）</li><li>出典：ガンバ大阪公式サイト（<a href="https://www.gamba-osaka.net/" rel="noopener">https://www.gamba-osaka.net/</a>）</li><li>出典：ピッチノート収録データ（監督就任日）</li><li>出典確認日：2026-12-06</li><li>データ更新日：2026-12-06（サイト生成日）</li></ul><p>出典確認日は各出典の内容を確認した日、データ更新日は本サイトの掲載データを再生成した日です。確認できない項目は「未確認」と明記し、推測で埋めていません。</p></div>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
