@@ -29,6 +29,7 @@
 <p class="lead">選手同士、シーズン同士、監督同士を、本サイトに収録されているデータの範囲で表とグラフで比較するページです。比較はブラウザ内だけで動作し、入力が外部に送信されることはありません。データがない項目は「未確認」と表示し、集計範囲が異なる数値はその旨を明記しています。</p>
 <h2 class="plain">選手 対 選手</h2>
 <p class="src-note">対象：現所属42名（年度別成績あり）と、通算値の詳細データがある歴代選手114名です。</p>
+<p class="src-note">集計範囲の区別：現所属選手の出場・得点はリーグ戦のみの数値です（収録シーズンの年度別成績の合算で、カップ戦・天皇杯・ACLは含みません）。歴代選手の通算値は選手ごとに集計範囲が異なります（リーグ戦のみ／全公式戦）。比較結果には各選手の集計範囲を必ず表示します。集計範囲が異なるため、記録ページの通算値とは一致しない場合があります。</p>
 <div class="toolbar" role="group" aria-label="選手の選択">
 <label>選手A <select id="pa" aria-label="選手A"></select></label>
 <label>選手B <select id="pb" aria-label="選手B"></select></label></div>
@@ -39,13 +40,13 @@
 <label>選手 <select id="selfp" aria-label="年度別比較の選手"></select></label></div>
 <div id="selfout"></div>
 <h2 class="plain">シーズン 対 シーズン</h2>
-<p class="src-note">対象：年度別シーズン記録の全48シーズンです。順位・勝点・得失点などを比べられます。</p>
+<p class="src-note">対象：年度別シーズン記録の全48シーズンです。順位・勝点・得失点などを比べられます。数値はいずれもリーグ戦の記録です（カップ戦・天皇杯・ACLの成績は含みません）。</p>
 <div class="toolbar" role="group" aria-label="シーズンの選択">
 <label>シーズンA <select id="sa" aria-label="シーズンA"></select></label>
 <label>シーズンB <select id="sb" aria-label="シーズンB"></select></label></div>
 <div id="sout"></div>
 <h2 class="plain">監督 対 監督</h2>
-<p class="src-note">対象：歴代監督20件です。在任期間・獲得タイトル数を中心に比べ、勝分敗はデータがある範囲のみ表示します。</p>
+<p class="src-note">対象：歴代監督20件です。在任期間・獲得タイトル数を中心に比べ、勝分敗はデータがある範囲のみ表示します。勝分敗の集計範囲は監督ごとに異なります（リーグ戦のみの集計と、全公式戦相当の集計があります）。各監督の範囲は比較結果と歴代監督ページで表示します。</p>
 <div class="toolbar" role="group" aria-label="監督の選択">
 <label>監督A <select id="ma" aria-label="監督A"></select></label>
 <label>監督B <select id="mb" aria-label="監督B"></select></label></div>
