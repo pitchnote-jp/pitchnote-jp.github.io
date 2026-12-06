@@ -1298,6 +1298,18 @@
    "years_label": "2026-27"
   },
   {
+   "apps": 13,
+   "assists": null,
+   "goals": 9,
+   "id": "hist-adi",
+   "kind": "歴代",
+   "name": "Adi Rocha",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2013"
+  },
+  {
    "apps": 8,
    "assists": null,
    "goals": 9,
@@ -1680,6 +1692,18 @@
    "scope": "数値未確認のためnull",
    "yearly": [],
    "years_label": "2018-2021"
+  },
+  {
+   "apps": 9,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-hirohito-nakamura",
+   "kind": "歴代",
+   "name": "中村洋仁",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1993-1995"
   },
   {
    "apps": 131,
@@ -2244,6 +2268,18 @@
    "scope": "リーグ戦（J1・J2合計、カップ戦・ACL含まず）",
    "yearly": [],
    "years_label": "1993-2005"
+  },
+  {
+   "apps": 13,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-riku-matsuda-1991",
+   "kind": "歴代",
+   "name": "松田陸",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2024"
   },
   {
    "apps": 0,
