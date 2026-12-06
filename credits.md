@@ -1,10 +1,10 @@
 # 画像クレジット一覧（ピッチノート／ガンバ分析室）
 
-本サイトで使用している写真の一覧です。使用しているのは、Wikimedia Commons のクリエイティブ・コモンズ／CC0 画像と、Pexels のフリー素材（Pexels License）のみです。クラブ公式ロゴ・公式写真・ニュースサイトの写真は使用していません。
+本サイトで使用している写真の一覧です。使用しているのは、Wikimedia Commons のクリエイティブ・コモンズ／CC0 画像のみです。クラブ公式ロゴ・公式写真・ニュースサイトの写真は使用していません。
 
 - 各画像は、表示用に幅1280px以下への縮小とJPEG再圧縮のみを行っています（内容の改変はしていません）。
 - CC BY-SA 画像は、元のライセンスと同じ条件で共有されます（継承）。
-- 確認日：2026-12-05
+- 確認日：2026-12-05（2026-12-07 更新：Pexels の汎用ストック写真は装飾画像として全て使用を取りやめたため、本一覧からも削除した）
 
 ## Wikimedia Commons（26枚）
 
@@ -36,23 +36,6 @@
 | gamba-2016-home-goya.jpg | ガンバ／歴代ユニフォーム（2016ホーム） | [Hiroto Goya.jpg](https://commons.wikimedia.org/wiki/File:Hiroto_Goya.jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | gamba-2024-home-uniform.jpg | ガンバ／歴代ユニフォーム（2024ホーム） | [Gamba Osaka 2024 Uniform1.jpg](https://commons.wikimedia.org/wiki/File:Gamba_Osaka_2024_Uniform1.jpg) | Mr.ちゅらさん | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | gamba-2024-away-uniform.jpg | ガンバ／歴代ユニフォーム（2024アウェイ） | [Gamba Osaka 2024Uniform2.jpg](https://commons.wikimedia.org/wiki/File:Gamba_Osaka_2024Uniform2.jpg) | Mr.ちゅらさん | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-
-## Pexels（10枚、Pexels License）
-
-Pexels の写真は Pexels License により無償で使用できます（出典表記はライセンス上必須ではありませんが、本サイトでは撮影者を明記しています）。選手ページ・記事では「イメージ写真」と明記し、選手本人や当該試合の写真であるかのような表示はしていません。
-
-| ファイル名 | 使用ページ | 出典ページ | 作者 | ライセンス |
-|---|---|---|---|---|
-| pexels-gk-hold.jpg | ガンバ／選手ページ（一森純）※イメージ写真 | [Photo of a Goalkeeper Keeping a Ball](https://www.pexels.com/photo/photo-of-a-goalkeeper-keeping-a-ball-12659335/) | BOOM 💥 Photography | Pexels License |
-| pexels-kick-night.jpg | ガンバ／選手ページ（ジェバリ）※イメージ写真 | [Person Kicks Soccer Ball in Field](https://www.pexels.com/photo/person-kicks-soccer-ball-in-field-918798/) | Zac Frith | Pexels License |
-| pexels-ball-adidas.jpg | ガンバ／戦術・フォーメーション | [Soccer ball on grass（274506）](https://www.pexels.com/photo/274506/) | Pixabay | Pexels License |
-| pexels-duel.jpg | ガンバ／移籍・編成 | [Intense Soccer Match with Players Competing](https://www.pexels.com/photo/intense-soccer-match-with-players-competing-29719243/) | Franco Monsalvo | Pexels License |
-| pexels-celebrate.jpg | 記事：明神監督就任の整理 | [Soccer Players Celebrating on Field](https://www.pexels.com/photo/soccer-players-celebrating-on-field-31543211/) | Franco Monsalvo | Pexels License |
-| pexels-fans-scarves.jpg | 記事：平均観客数 | [Crowd at Soccer Match](https://www.pexels.com/photo/crowd-at-soccer-match-21939229/) | Tito Zzzz | Pexels License |
-| pexels-kick-power.jpg | 記事：アラウージョ33得点 | [Football Player Kicking Ball During Match](https://www.pexels.com/photo/football-player-kicking-ball-during-match-32179164/) | Franco Monsalvo | Pexels License |
-| pexels-ball-empty-stadium.jpg | 記事：2012年「最多67得点で降格」 | [Soccer Ball on Grass Field during Daytime](https://www.pexels.com/photo/soccer-ball-on-grass-field-during-daytime-46798/) | Pixabay | Pexels License |
-| pexels-ball-line.jpg | 記事：xG解説 | [White and Black Soccer Ball on the Green Grass Field](https://www.pexels.com/photo/white-and-black-soccer-ball-on-the-green-grass-field-5733516/) | Grégory Costa | Pexels License |
-| pexels-topview.jpg | 記事：フォーメーションの読み方 | [Top View of Soccer Ball Near Person on Grass Field](https://www.pexels.com/photo/top-view-of-soccer-ball-near-person-on-grass-field-5246962/) | Thirdman | Pexels License |
 
 ## ユニフォーム写真の権利確認記録（歴代ユニフォームページ掲載分）
 
