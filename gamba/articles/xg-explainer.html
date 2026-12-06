@@ -53,16 +53,21 @@
     <li><strong>無料で取れる範囲に限りがある</strong>：JリーグのxGは、Football LABやOddAlerts、TACTIX（xPts）などで部分的に参照できます。一方、長年使われてきたFBrefでは、2026年1月にデータ提供元との契約終了に伴いxG等の高度指標が削除されました（本サイトの情報源カタログで確認）。</li>
     <li><strong>1試合のxGで断定しない</strong>：標本が小さいとブレが大きい指標です。複数試合の合計で傾向を見るのが基本です。</li>
   </ul>
+  <p class="src-note">出典：Football LAB、OddAlerts（J-League xG）、TACTIX（xPts）、TheStatsAPI（FBrefの高度指標削除の経緯の整理）（確認日：2026-12-07）</p>
 
   <h2>ガンバの記事での使い方</h2>
-  <p>本サイトでは、xGは「内容と結果のズレ」を見る補助線として使います。たとえば「負けたが決定機は作れていた」のか「決定機自体がなかった」のかで、次節への課題はまったく違います。ただし、出典を固定できない場合は無理に使わず、得点・失点・順位といった公式系の数字で語る方を優先します。</p>
+  <p>本サイトでは、xGは「内容と結果のズレ」を見る補助線として使います。たとえば「負けたが決定機は作れていた」のか「決定機自体がなかった」のかで、次節への課題はまったく違います。ただし、出典を固定できない場合は無理に使わず、得点・失点・順位といった公式系の数字で語る方を優先します。なお、本サイトが収録している試合・選手のデータにxGの数値は含まれておらず、本サイトはxGの実数値を収録・掲載していません。xGの値そのものが必要な場合は、上記の各提供元のサイトで、算出元を確認したうえで参照してください。</p>
 
   <div class="ad-slot">広告枠（広告審査の通過後に配信を開始します）</div>
 
-  <h2>次への接続</h2>
-  <p>指標の読み方に慣れてきたら、<a href="season-2026-27-start.html">2026-27序盤戦の分析</a>のような実データの記事で、数字の使い方を確認してみてください。</p></article>
+  <h2>定義（事実）と読み解き（考察）の分け方</h2>
+  <p>この記事のうち「xGの基本」と「使うときの注意点」は、指標の定義と提供状況という事実の整理です。それに対して「実際の得点がxGを上回れば決定力が良かった」という読み方は、数字から先へ進む考察であり、同じ数字でも別の読み方がありえます。本サイトの記事では、定義・事実は出典を付けて示し、それに基づく読み解きは考察として分けて書くことにしています。xGは特に、値そのものがモデル依存であるため、この区別が重要になります。</p>
 
-<h2>出典・検証メモ</h2><ul class="tight"><li><a href="https://www.oddalerts.com/xg/j-league" rel="noopener">OddAlerts（J-League xG）</a></li><li><a href="https://tactix.football/xpts/j1-league" rel="noopener">TACTIX（xPts J1 League）</a></li><li><a href="https://www.football-lab.jp/" rel="noopener">Football LAB</a></li><li><a href="https://www.thestatsapi.com/blog/best-football-statistics-websites" rel="noopener">TheStatsAPI（Best Football Stats Websites 2026：FBrefの高度指標削除の経緯）</a></li></ul><p><strong>確認した事実：</strong>本文の「FBrefでは2026年1月にデータ提供元との契約終了に伴いxG等の高度指標が削除された」は複数資料で裏付けられる：2026年1月20日にSports Referenceが、提供元（Stats Perform/Opta）との契約終了によりxG・xA・PSxG等の高度指標を削除したと公表した経緯と一致。xGの定義・モデル依存性に関する一般解説部分も標準的な説明と整合。</p><p class="src-note">出典確認日：2026-12-05</p>
+  <h2>次への接続</h2>
+  <p>指標の読み方に慣れてきたら、<a href="season-2026-27-start.html">2026-27序盤戦の分析</a>のような実データの記事で、数字の使い方を確認してみてください。表記の読み方は<a href="formation-reading.html">フォーメーション表記の読み方</a>、戦術面の整理は<a href="../tactics.html">戦術・フォーメーション</a>、現在の数字は<a href="../standings.html">順位・基本データ</a>で扱っています。</p>
+</article>
+
+<h2>出典・検証メモ</h2><ul class="tight"><li><a href="https://www.oddalerts.com/xg/j-league" rel="noopener">OddAlerts（J-League xG）</a></li><li><a href="https://tactix.football/xpts/j1-league" rel="noopener">TACTIX（xPts J1 League）</a></li><li><a href="https://www.football-lab.jp/" rel="noopener">Football LAB</a></li><li><a href="https://www.thestatsapi.com/blog/best-football-statistics-websites" rel="noopener">TheStatsAPI（Best Football Stats Websites 2026：FBrefの高度指標削除の経緯）</a></li></ul><p><strong>確認した事実：</strong>本文の「FBrefでは2026年1月にデータ提供元との契約終了に伴いxG等の高度指標が削除された」は複数資料で裏付けられる：2026年1月20日にSports Referenceが、提供元（Stats Perform/Opta）との契約終了によりxG・xA・PSxG等の高度指標を削除したと公表した経緯と一致。xGの定義・モデル依存性に関する一般解説部分も標準的な説明と整合。2026-12-07に追記した「本サイトの収録データにxGの数値は含まれていない」は、data/ 配下の試合・選手データにxGフィールドが存在しないことを確認したうえでの記述（本サイトはxG実数値を収録・掲載していない）。出典注記（src-note）を新設し、既存の出典エントリー（Football LAB、OddAlerts、TACTIX、TheStatsAPI）に対応づけた。新しい引用は追加していない。</p><p><strong>出典との差異：</strong>2026-12-07修正：旧稿は出典注記（src-note）がなく、考察と定義の分離もなかったため、src-noteと「定義（事実）と読み解き（考察）の分け方」節を追加した。事実主張の変更・削除はなし。</p><p class="src-note">出典確認日：2026-12-07</p>
 <p><a href="../articles.html">記事一覧に戻る</a></p>
 </main>
 <footer class="site-footer"><div class="wrap">
