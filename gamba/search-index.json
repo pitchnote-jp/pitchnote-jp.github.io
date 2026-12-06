@@ -2128,14 +2128,16 @@
  },
  {
   "date": "1985-12-15",
-  "kana": "Adi",
+  "kana": "Adi Rocha",
   "nat": "Brazil",
   "no": "",
-  "text": "Adi Adi FW Brazil 国籍 Brazil 背番号  生年月日 1985-12-15",
-  "title": "Adi",
+  "text": "Adi Rocha Adi Rocha FW Brazil 2013 FCSB（ルーマニア） FKジャルギリス（リトアニア） 国籍 Brazil 背番号  生年月日 1985-12-15",
+  "title": "Adi Rocha",
   "type": "歴代選手",
   "url": "gamba/player-history-adi.html",
-  "years": []
+  "years": [
+   "2013"
+  ]
  },
  {
   "date": "1982-01-21",
@@ -2686,7 +2688,7 @@
  },
  {
   "date": "1982-11-29",
-  "kana": "Hayato Sasaki",
+  "kana": "ササキ ハヤト",
   "nat": "Japan",
   "no": "",
   "text": "Hayato Sasaki Hayato Sasaki MF Japan 2008-2012 国籍 Japan 背番号  生年月日 1982-11-29",
@@ -3706,14 +3708,15 @@
   "kana": "Leo Takae",
   "nat": "Japan",
   "no": "",
-  "text": "Leo Takae Leo Takae MF Japan 2017-2019 国籍 Japan 背番号  生年月日 1998-06-27",
+  "text": "Leo Takae Leo Takae MF Japan 2017-2020 国籍 Japan 背番号  生年月日 1998-06-27",
   "title": "Leo Takae",
   "type": "歴代選手",
   "url": "gamba/player-history-leo-takae.html",
   "years": [
    "2017",
    "2018",
-   "2019"
+   "2019",
+   "2020"
   ]
  },
  {
@@ -3873,7 +3876,7 @@
  },
  {
   "date": "1969-10-05",
-  "kana": "Masayuki Mita",
+  "kana": "ミタ マサユキ",
   "nat": "Japan",
   "no": "",
   "text": "Masayuki Mita Masayuki Mita MF Japan 1991-1994 国籍 Japan 背番号  生年月日 1969-10-05",
@@ -4279,14 +4282,16 @@
   "kana": "Ren Shibamoto",
   "nat": "Japan",
   "no": "",
-  "text": "Ren Shibamoto Ren Shibamoto MF Japan 2018-2020 国籍 Japan 背番号  生年月日 1999-07-22",
+  "text": "Ren Shibamoto Ren Shibamoto MF Japan 2018-2022 国籍 Japan 背番号  生年月日 1999-07-22",
   "title": "Ren Shibamoto",
   "type": "歴代選手",
   "url": "gamba/player-history-ren-shibamoto.html",
   "years": [
    "2018",
    "2019",
-   "2020"
+   "2020",
+   "2021",
+   "2022"
   ]
  },
  {
@@ -4305,11 +4310,11 @@
   ]
  },
  {
-  "date": "1991-07-24",
+  "date": "1999-05-03",
   "kana": "Riku Matsuda",
   "nat": "Japan",
   "no": "",
-  "text": "Riku Matsuda Riku Matsuda DF Japan 2018-2020 国籍 Japan 背番号  生年月日 1991-07-24",
+  "text": "Riku Matsuda Riku Matsuda DF Japan 2018-2020 前橋育英高校 ツエーゲン金沢 国籍 Japan 背番号  生年月日 1999-05-03",
   "title": "Riku Matsuda",
   "type": "歴代選手",
   "url": "gamba/player-history-riku-matsuda.html",
@@ -4941,7 +4946,7 @@
  },
  {
   "date": "1998-04-20",
-  "kana": "Takahiro Ko",
+  "kana": "コウ タカヒロ",
   "nat": "Japan",
   "no": "",
   "text": "Takahiro Ko Takahiro Ko MF Japan 2018-2019 国籍 Japan 背番号  生年月日 1998-04-20",
@@ -5128,7 +5133,7 @@
  },
  {
   "date": "2000-02-09",
-  "kana": "Tatsuya Yamaguchi",
+  "kana": "ヤマグチ タツヤ",
   "nat": "Japan",
   "no": "",
   "text": "Tatsuya Yamaguchi Tatsuya Yamaguchi DF Japan 2018-2020 国籍 Japan 背番号  生年月日 2000-02-09",
@@ -5948,6 +5953,123 @@
   "years": [
    "1991",
    "1992"
+  ]
+ },
+ {
+  "date": "1991-07-24",
+  "kana": "マツダ リク",
+  "nat": "Japan",
+  "no": "",
+  "text": "松田陸 Riku Matsuda DF Japan 2024 セレッソ大阪 ヴィッセル神戸 国籍 Japan 背番号  生年月日 1991-07-24",
+  "title": "松田陸",
+  "type": "歴代選手",
+  "url": "gamba/player-history-riku-matsuda-1991.html",
+  "years": [
+   "2024"
+  ]
+ },
+ {
+  "date": "2003-08-22",
+  "kana": "ナカムラ ジロウ",
+  "nat": "Japan",
+  "no": "",
+  "text": "中村仁郎 Jiro Nakamura MF Japan 2021-2026 ガンバ大阪ユース 栃木SC 国籍 Japan 背番号  生年月日 2003-08-22",
+  "title": "中村仁郎",
+  "type": "歴代選手",
+  "url": "gamba/player-history-jiro-nakamura.html",
+  "years": [
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ]
+ },
+ {
+  "date": "2002-09-21",
+  "kana": "トウヤマ ショウジ",
+  "nat": "Japan",
+  "no": "",
+  "text": "唐山翔自 Shoji Toyama FW Japan 2020-2026 ガンバ大阪ユース 国籍 Japan 背番号  生年月日 2002-09-21",
+  "title": "唐山翔自",
+  "type": "歴代選手",
+  "url": "gamba/player-history-shoji-toyama.html",
+  "years": [
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ]
+ },
+ {
+  "date": "2004-04-18",
+  "kana": "オザワ ハルキ",
+  "nat": "Japan",
+  "no": "33",
+  "text": "小澤晴樹 Haruki Ozawa DF Japan 2026 明治大学 現所属（2026-27） 国籍 Japan 背番号 33 生年月日 2004-04-18",
+  "title": "小澤晴樹",
+  "type": "歴代選手",
+  "url": "gamba/player-history-haruki-ozawa.html",
+  "years": [
+   "2026"
+  ]
+ },
+ {
+  "date": "1974-05-09",
+  "kana": "ナカムラ ヒロヒト",
+  "nat": "Japan",
+  "no": "",
+  "text": "中村洋仁 Hirohito Nakamura FW Japan 1993-1995 北陽高校 本田技研工業サッカー部 国籍 Japan 背番号  生年月日 1974-05-09",
+  "title": "中村洋仁",
+  "type": "歴代選手",
+  "url": "gamba/player-history-hirohito-nakamura.html",
+  "years": [
+   "1993",
+   "1994",
+   "1995"
+  ]
+ },
+ {
+  "date": "",
+  "kana": "フジイ キヨシ",
+  "nat": "Japan",
+  "no": "",
+  "text": "藤井浄史 Kiyoshi Fujii GK Japan 国籍 Japan 背番号  生年月日",
+  "title": "藤井浄史",
+  "type": "歴代選手",
+  "url": "gamba/player-history-kiyoshi-fujii.html",
+  "years": []
+ },
+ {
+  "date": "",
+  "kana": "キシ ヒロユキ",
+  "nat": "Japan",
+  "no": "",
+  "text": "岸大之 Hiroyuki Kishi GK Japan 1996-1997 国籍 Japan 背番号  生年月日",
+  "title": "岸大之",
+  "type": "歴代選手",
+  "url": "gamba/player-history-hiroyuki-kishi.html",
+  "years": [
+   "1996",
+   "1997"
+  ]
+ },
+ {
+  "date": "",
+  "kana": "フルカワ ユウジ",
+  "nat": "Japan",
+  "no": "",
+  "text": "古河裕次 Yuji Furukawa DF Japan 1997-1998 国籍 Japan 背番号  生年月日",
+  "title": "古河裕次",
+  "type": "歴代選手",
+  "url": "gamba/player-history-yuji-furukawa.html",
+  "years": [
+   "1997",
+   "1998"
   ]
  },
  {
