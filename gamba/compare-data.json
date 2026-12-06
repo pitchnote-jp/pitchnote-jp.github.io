@@ -265,10 +265,8 @@
    "start": "2023-01",
    "tenure_label": "3年0か月",
    "tenure_months": 36,
-   "titles": 1,
-   "titles_list": [
-    "AFCチャンピオンズリーグ2 2025/26 優勝への出場権獲得（2024年4位・ACL2出場権。優勝自体は後任ヴィッシング期）"
-   ],
+   "titles": 0,
+   "titles_list": [],
    "won": 61
   },
   {
@@ -2288,7 +2286,7 @@
    "id": "hist-rikuto-kuwahara",
    "kind": "歴代",
    "name": "桒原陸人",
-   "pos": "DF",
+   "pos": "MF",
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2022"
@@ -3353,7 +3351,7 @@
    "id": "2018",
    "league": "J1",
    "lost": 14,
-   "manager": "レヴィー・クルピ",
+   "manager": "レヴィー・クルピ → 宮本恒靖",
    "played": 34,
    "points": 48,
    "position": 9,
