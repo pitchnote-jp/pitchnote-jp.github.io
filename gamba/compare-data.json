@@ -1,12 +1,12 @@
 {
  "managers": [
   {
-   "drawn": null,
+   "drawn": 44,
    "end": "1991",
-   "lost": null,
-   "matches": null,
+   "lost": 45,
+   "matches": 154,
    "name": "水口洋次",
-   "scope": "",
+   "scope": "JSLリーグ戦のみ・収録済み試合からの集計（対象範囲：1984〜1990-91シーズンのJSL1部・2部リーグ戦154試合。1980〜83年の奈良県リーグ・関西リーグ期の試合は未収録のため含まない。1991-92シーズンは釜本邦茂監督のシーズンとして記録されているため含まない）",
    "start": "1980-04",
    "tenure_label": "11年9か月",
    "tenure_months": 141,
@@ -16,7 +16,7 @@
     "JSL2部優勝 1985/86（1部昇格）",
     "JSL2部準優勝 1987/88（1部復帰）"
    ],
-   "won": null
+   "won": 65
   },
   {
    "drawn": 0,
@@ -89,18 +89,18 @@
    "won": 11
   },
   {
-   "drawn": null,
+   "drawn": 4,
    "end": "2001-10",
-   "lost": null,
-   "matches": null,
+   "lost": 33,
+   "matches": 68,
    "name": "早野宏史",
-   "scope": "",
+   "scope": "J1リーグ戦のみ・収録済み試合からの集計（対象範囲：1999年2ndステージ第1節（1999年8月7日）〜2001年2ndステージ第8節（2001年10月13日）の68試合。1999年6月の就任から最初のリーグ戦までの期間にリーグ戦はなく、前任アントネッティの1999年1stステージ15試合、後任・竹本一彦の2001年残り7試合とは連続し重複しない）",
    "start": "1999-06",
    "tenure_label": "2年5か月",
    "tenure_months": 29,
    "titles": 0,
    "titles_list": [],
-   "won": null
+   "won": 31
   },
   {
    "drawn": 1,
@@ -138,18 +138,18 @@
    "won": 172
   },
   {
-   "drawn": null,
+   "drawn": 0,
    "end": "2012-03-26",
-   "lost": null,
-   "matches": null,
+   "lost": 3,
+   "matches": 3,
    "name": "ジョゼ・カルロス・セホーン",
-   "scope": "",
+   "scope": "J1リーグ戦のみ・収録済み試合からの集計（対象範囲：2012年第1〜3節の3試合。2012年3月26日の退任発表前に行われた試合のみ）",
    "start": "2012-01",
    "tenure_label": "3か月",
    "tenure_months": 3,
    "titles": 0,
    "titles_list": [],
-   "won": null
+   "won": 0
   },
   {
    "drawn": 11,
@@ -1636,7 +1636,7 @@
   {
    "apps": 53,
    "assists": null,
-   "goals": 42,
+   "goals": 36,
    "id": "hist-magno-alves",
    "kind": "歴代",
    "name": "マグノ・アウベス",
@@ -2414,9 +2414,9 @@
    "years_label": "2018-2024"
   },
   {
-   "apps": 105,
+   "apps": 118,
    "assists": null,
-   "goals": 14,
+   "goals": 16,
    "id": "hist-junichi-inamoto",
    "kind": "歴代",
    "name": "稲本潤一",
