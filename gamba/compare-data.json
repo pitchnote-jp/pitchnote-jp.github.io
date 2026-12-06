@@ -322,7 +322,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 41,
+   "apps": 42,
    "assists": 8,
    "goals": 12,
    "id": "cur-jebali-issam",
@@ -339,10 +339,10 @@
      "season": "2025"
     },
     {
-     "apps": 12,
+     "apps": 13,
      "assists": 3,
      "goals": 5,
-     "minutes": 872,
+     "minutes": 900,
      "season": "2026-27"
     }
    ],
@@ -396,7 +396,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 41,
+   "apps": 42,
    "assists": 3,
    "goals": 10,
    "id": "cur-hummet-deniz",
@@ -413,17 +413,17 @@
      "season": "2025"
     },
     {
-     "apps": 12,
+     "apps": 13,
      "assists": 0,
      "goals": 3,
-     "minutes": 689,
+     "minutes": 774,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 1,
+   "apps": 2,
    "assists": 0,
    "goals": 1,
    "id": "cur-juanpe",
@@ -433,17 +433,17 @@
    "scope": "リーグ戦のみ（収録シーズンの年度別成績の合算。カップ戦・天皇杯・ACLは含まない）",
    "yearly": [
     {
-     "apps": 1,
+     "apps": 2,
      "assists": 0,
      "goals": 1,
-     "minutes": 74,
+     "minutes": 136,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 48,
+   "apps": 49,
    "assists": 1,
    "goals": 0,
    "id": "cur-ichimori-jun",
@@ -460,10 +460,10 @@
      "season": "2025"
     },
     {
-     "apps": 11,
+     "apps": 12,
      "assists": 0,
      "goals": 0,
-     "minutes": 953,
+     "minutes": 1043,
      "season": "2026-27"
     }
    ],
@@ -517,7 +517,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 51,
+   "apps": 52,
    "assists": 0,
    "goals": 3,
    "id": "cur-nakatani-shinnosuke",
@@ -534,17 +534,17 @@
      "season": "2025"
     },
     {
-     "apps": 16,
+     "apps": 17,
      "assists": 0,
      "goals": 1,
-     "minutes": 1440,
+     "minutes": 1530,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 17,
+   "apps": 18,
    "assists": 1,
    "goals": 0,
    "id": "cur-nakano-shinya",
@@ -561,10 +561,10 @@
      "season": "2025"
     },
     {
-     "apps": 10,
+     "apps": 11,
      "assists": 1,
      "goals": 0,
-     "minutes": 418,
+     "minutes": 503,
      "season": "2026-27"
     }
    ],
@@ -591,7 +591,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 18,
+   "apps": 19,
    "assists": 0,
    "goals": 0,
    "id": "cur-sasaki-shogo",
@@ -608,10 +608,10 @@
      "season": "2025"
     },
     {
-     "apps": 11,
+     "apps": 12,
      "assists": 0,
      "goals": 0,
-     "minutes": 573,
+     "minutes": 635,
      "season": "2026-27"
     }
    ],
@@ -746,7 +746,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 7,
+   "apps": 8,
    "assists": 0,
    "goals": 0,
    "id": "cur-toshida-yusei",
@@ -756,10 +756,10 @@
    "scope": "リーグ戦のみ（収録シーズンの年度別成績の合算。カップ戦・天皇杯・ACLは含まない）",
    "yearly": [
     {
-     "apps": 7,
+     "apps": 8,
      "assists": 0,
      "goals": 0,
-     "minutes": 283,
+     "minutes": 288,
      "season": "2026-27"
     }
    ],
@@ -820,7 +820,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 30,
+   "apps": 31,
    "assists": 3,
    "goals": 2,
    "id": "cur-abe-shuto",
@@ -837,17 +837,17 @@
      "season": "2025"
     },
     {
-     "apps": 15,
+     "apps": 16,
      "assists": 2,
      "goals": 0,
-     "minutes": 1267,
+     "minutes": 1357,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 5,
+   "apps": 6,
    "assists": 0,
    "goals": 0,
    "id": "cur-ogashiwa-tsuyoshi",
@@ -857,17 +857,17 @@
    "scope": "リーグ戦のみ（収録シーズンの年度別成績の合算。カップ戦・天皇杯・ACLは含まない）",
    "yearly": [
     {
-     "apps": 5,
+     "apps": 6,
      "assists": 0,
      "goals": 0,
-     "minutes": 67,
+     "minutes": 99,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 47,
+   "apps": 48,
    "assists": 4,
    "goals": 7,
    "id": "cur-yamashita-ryoya",
@@ -884,10 +884,10 @@
      "season": "2025"
     },
     {
-     "apps": 13,
+     "apps": 14,
      "assists": 3,
      "goals": 0,
-     "minutes": 1164,
+     "minutes": 1254,
      "season": "2026-27"
     }
    ],
@@ -914,7 +914,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 37,
+   "apps": 38,
    "assists": 2,
    "goals": 4,
    "id": "cur-kishimoto-takeru",
@@ -931,10 +931,10 @@
      "season": "2025"
     },
     {
-     "apps": 13,
+     "apps": 14,
      "assists": 2,
      "goals": 0,
-     "minutes": 903,
+     "minutes": 908,
      "season": "2026-27"
     }
    ],
@@ -1048,7 +1048,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 3,
+   "apps": 4,
    "assists": 0,
    "goals": 0,
    "id": "cur-ikegaya-ginjiro",
@@ -1058,10 +1058,10 @@
    "scope": "リーグ戦のみ（収録シーズンの年度別成績の合算。カップ戦・天皇杯・ACLは含まない）",
    "yearly": [
     {
-     "apps": 3,
+     "apps": 4,
      "assists": 0,
      "goals": 0,
-     "minutes": 225,
+     "minutes": 253,
      "season": "2026-27"
     }
    ],
@@ -1115,7 +1115,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 35,
+   "apps": 36,
    "assists": 1,
    "goals": 1,
    "id": "cur-mito-rin",
@@ -1132,10 +1132,10 @@
      "season": "2025"
     },
     {
-     "apps": 12,
+     "apps": 13,
      "assists": 0,
      "goals": 0,
-     "minutes": 947,
+     "minutes": 1037,
      "season": "2026-27"
     }
    ],
@@ -1162,7 +1162,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 6,
+   "apps": 7,
    "assists": 0,
    "goals": 0,
    "id": "cur-fujiwara-soya",
@@ -1172,10 +1172,10 @@
    "scope": "リーグ戦のみ（収録シーズンの年度別成績の合算。カップ戦・天皇杯・ACLは含まない）",
    "yearly": [
     {
-     "apps": 6,
+     "apps": 7,
      "assists": 0,
      "goals": 0,
-     "minutes": 479,
+     "minutes": 569,
      "season": "2026-27"
     }
    ],
@@ -1269,7 +1269,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 22,
+   "apps": 23,
    "assists": 2,
    "goals": 2,
    "id": "cur-meshino-ryotaro",
@@ -1286,10 +1286,10 @@
      "season": "2025"
     },
     {
-     "apps": 13,
+     "apps": 14,
      "assists": 0,
      "goals": 2,
-     "minutes": 691,
+     "minutes": 749,
      "season": "2026-27"
     }
    ],
