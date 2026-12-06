@@ -98,10 +98,11 @@ tr.self td:first-child{box-shadow:inset 4px 0 0 var(--gold)}
 .pos-MF{background:var(--pos-mf-bg);color:var(--pos-mf);border:1px solid var(--pos-mf)}
 .pos-FW{background:var(--pos-fw-bg);color:var(--pos-fw);border:1px solid var(--pos-fw)}
 .label{display:inline-block;font-size:11px;font-weight:800;border-radius:4px;padding:1px 8px;margin-right:5px;vertical-align:2px}
-.label-confirmed,.cert-確定{background:var(--green);color:#fff}
-.label-reported,.cert-報道{background:#e8c33a;color:#3a2f00}
-.label-rumor,.cert-噂{background:#f3e8cf;color:#7a4a12;border:1px solid #cbb98f}
-.label-est{background:#e6e9ee;color:var(--ink-2)}
+/* 確度ラベル（A〜U、2026-12-06 WS-1 移行） */
+.label-A{background:var(--green-dark);color:#fff}
+.label-B{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd}
+.label-C{background:#e6e9ee;color:var(--ink-2)}
+.label-D{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
 .win{color:var(--win);font-weight:800}.loss{color:var(--loss);font-weight:800}.draw{color:var(--draw);font-weight:800}
 /* ---- player cards ---- */
 .player-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
@@ -182,7 +183,7 @@ footer .small{color:#8fb0d8}
 .tag-list{display:flex;flex-wrap:wrap;gap:5px}.tag{font-size:11.5px;background:#eef2f7;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--ink-2)}
 
 /* ---- club history (2026-12-05 history rebuild) ---- */
-.label-unconfirmed,.cert-未確認{background:#f4f4f5;color:#6b7280;border:1px solid #c9ced6}
+.label-U{background:#f4f4f5;color:#6b7280;border:1px solid #c9ced6}
 .subnav{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:12px 0 2px;scrollbar-width:none}
 .subnav::-webkit-scrollbar{display:none}
 .subnav a{flex:0 0 auto;font-size:13px;font-weight:700;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2);text-decoration:none}
@@ -201,8 +202,6 @@ footer .small{color:#8fb0d8}
 td .src-name{font-size:11px;color:var(--ink-3);display:block}
 
 /* ---- kits archive (2026-12-05 kits rebuild) ---- */
-.label-official{background:var(--green-dark);color:#fff}
-.label-multi{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd}
 .label-dispute{background:#fee2e2;color:#991b1b;border:1px solid #fca5a5}
 .kit-toolbar select{font:inherit;font-size:14px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px;max-width:100%}
 .kit-season{scroll-margin-top:16px;margin:22px 0}
