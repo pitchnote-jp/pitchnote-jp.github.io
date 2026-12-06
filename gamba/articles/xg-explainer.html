@@ -29,25 +29,22 @@
 <p class="site-name"><a href="../../gamba/index.html">ガンバ分析室</a></p>
 <p class="site-tag">ガンバ大阪の分析メディア｜ピッチノート</p>
 <span class="unofficial">非公式ファンメディアです。クラブ公式サイトではありません。</span>
-<nav class="gnav" aria-label="クラブ内ナビ"><a href="../../gamba/index.html">トップ</a><a href="../../gamba/schedule.html">日程・結果</a><a href="../../gamba/standings.html">順位</a><a href="../../gamba/players.html">選手</a><a href="../../gamba/compare.html">比較</a><a href="../../gamba/tactics.html">戦術</a><a href="../../gamba/transfers.html">移籍</a><a href="../../gamba/history.html">クラブ史</a><a href="../../gamba/kits.html">ユニフォーム</a><a href="../../gamba/articles.html" aria-current="page">記事</a><a href="../../gamba/search.html">検索</a><a href="../../gamba/about.html">基本情報</a></nav>
+<nav class="gnav" aria-label="クラブ内ナビ"><a href="../../gamba/index.html">今日のガンバ</a><a href="../../gamba/schedule.html">試合・大会</a><a href="../../gamba/watch-tickets.html">観戦・チケット</a><a href="../../gamba/players.html">選手・編成</a><a href="../../gamba/academy.html">育成</a><a href="../../gamba/history.html">クラブ史</a><a href="../../gamba/supporters.html">応援・地域</a><a href="../../gamba/search.html">検索</a></nav>
 </div></header>
 <main class="wrap">
 <nav class="breadcrumb" aria-label="パンくず"><a href="../../index.html">ピッチノート</a><span class="sep">›</span><a href="../../gamba/index.html">ガンバ分析室</a><span class="sep">›</span><a href="../../gamba/articles.html">分析記事</a><span class="sep">›</span>xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由</nav>
 <h1>xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由</h1>
 <p class="meta"><span class="cat-badge">指標解説</span> 2026-12-05</p>
 <div class="tag-list"><span class="tag">xG</span><span class="tag">指標</span></div>
+<nav class="toc" aria-label="ページ内目次"><p class="toc-title">目次</p><ol><li><a href="#sec-1">xGの基本</a></li><li><a href="#sec-2">使うときの注意点</a></li><li><a href="#sec-3">ガンバの記事での使い方</a></li><li><a href="#sec-4">定義（事実）と読み解き（考察）の分け方</a></li><li><a href="#sec-5">次への接続</a></li></ol></nav>
 <article class="article-body">
   
-  <figure class="photo">
-    <img src="../../assets/img/pexels-ball-line.jpg" alt="タッチライン際のサッカーボール（イメージ写真）" width="1260" height="708">
-    <figcaption>イメージ写真。写真：Grégory Costa / Pexels</figcaption>
-  </figure>
   <div class="conclusion"><p>xGは「シュートがゴールになる確率」を積み上げた指標で、結果（得点）ではなく決定機の量と質を測るために使う。ただし算出モデルは提供元ごとに違い、同じ試合でもサイトによって値が変わる。出典を固定して使うことが前提の指標である。</p></div>
 
-  <h2>xGの基本</h2>
+  <h2 id="sec-1">xGの基本</h2>
   <p>シュート1本ごとに、打った位置・角度・状況などから「平均的な選手なら何%の確率で決めるか」を推定し、試合やシーズンで合計したものがxG（Expected Goals）です。たとえばxGが2.0の試合は「平均的には2点取れていたはずの内容」を意味します。実際の得点がxGを大きく上回れば決定力（または運）が良く、下回れば決定機を逃し続けた、という読み方ができます。</p>
 
-  <h2>使うときの注意点</h2>
+  <h2 id="sec-2">使うときの注意点</h2>
   <ul class="tight">
     <li><strong>モデルが違えば値も違う</strong>：xGは公式記録ではなく、各データ会社の独自モデルです。Football LABのxGと海外サイトのxGを同じ表に混ぜてはいけません。本サイトでは、使う場合は算出元を必ず明記します。</li>
     <li><strong>無料で取れる範囲に限りがある</strong>：JリーグのxGは、Football LABやOddAlerts、TACTIX（xPts）などで部分的に参照できます。一方、長年使われてきたFBrefでは、2026年1月にデータ提供元との契約終了に伴いxG等の高度指標が削除されました（本サイトの情報源カタログで確認）。</li>
@@ -55,15 +52,15 @@
   </ul>
   <p class="src-note">出典：Football LAB、OddAlerts（J-League xG）、TACTIX（xPts）、TheStatsAPI（FBrefの高度指標削除の経緯の整理）（確認日：2026-12-07）</p>
 
-  <h2>ガンバの記事での使い方</h2>
+  <h2 id="sec-3">ガンバの記事での使い方</h2>
   <p>本サイトでは、xGは「内容と結果のズレ」を見る補助線として使います。たとえば「負けたが決定機は作れていた」のか「決定機自体がなかった」のかで、次節への課題はまったく違います。ただし、出典を固定できない場合は無理に使わず、得点・失点・順位といった公式系の数字で語る方を優先します。なお、本サイトが収録している試合・選手のデータにxGの数値は含まれておらず、本サイトはxGの実数値を収録・掲載していません。xGの値そのものが必要な場合は、上記の各提供元のサイトで、算出元を確認したうえで参照してください。</p>
 
   <div class="ad-slot">広告枠（広告審査の通過後に配信を開始します）</div>
 
-  <h2>定義（事実）と読み解き（考察）の分け方</h2>
+  <h2 id="sec-4">定義（事実）と読み解き（考察）の分け方</h2>
   <p>この記事のうち「xGの基本」と「使うときの注意点」は、指標の定義と提供状況という事実の整理です。それに対して「実際の得点がxGを上回れば決定力が良かった」という読み方は、数字から先へ進む考察であり、同じ数字でも別の読み方がありえます。本サイトの記事では、定義・事実は出典を付けて示し、それに基づく読み解きは考察として分けて書くことにしています。xGは特に、値そのものがモデル依存であるため、この区別が重要になります。</p>
 
-  <h2>次への接続</h2>
+  <h2 id="sec-5">次への接続</h2>
   <p>指標の読み方に慣れてきたら、<a href="season-2026-27-start.html">2026-27序盤戦の分析</a>のような実データの記事で、数字の使い方を確認してみてください。表記の読み方は<a href="formation-reading.html">フォーメーション表記の読み方</a>、戦術面の整理は<a href="../tactics.html">戦術・フォーメーション</a>、現在の数字は<a href="../standings.html">順位・基本データ</a>で扱っています。</p>
 </article>
 
@@ -73,10 +70,14 @@
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
 <div><h4>クラブ内メニュー</h4><ul>
-<li><a href="../../gamba/players.html">選手一覧</a></li>
-<li><a href="../../gamba/schedule.html">日程・結果</a></li>
-<li><a href="../../gamba/standings.html">順位</a></li>
-<li><a href="../../gamba/articles.html">分析記事</a></li></ul></div>
+<li><a href="../../gamba/index.html">今日のガンバ</a></li>
+<li><a href="../../gamba/schedule.html">試合・大会</a></li>
+<li><a href="../../gamba/watch-tickets.html">観戦・チケット</a></li>
+<li><a href="../../gamba/players.html">選手・編成</a></li>
+<li><a href="../../gamba/academy.html">育成</a></li>
+<li><a href="../../gamba/history.html">クラブ史</a></li>
+<li><a href="../../gamba/supporters.html">応援・地域</a></li>
+<li><a href="../../gamba/search.html">検索</a></li></ul></div>
 <div><h4>他のクラブ（ピッチノート）</h4><ul>
 <li><a href="../../index.html">ピッチノート（ハブ）へ戻る</a></li>
 <li>他クラブの分析室は準備中です。開設したクラブから順次ここに並びます。</li></ul></div>
