@@ -26,26 +26,35 @@
 <main class="wrap">
 <nav class="breadcrumb" aria-label="パンくず"><a href="../index.html">ピッチノート</a><span class="sep">›</span><a href="../gamba/index.html">ガンバ分析室</a><span class="sep">›</span>横断検索</nav>
 <h1>横断検索｜選手・監督・シーズン・試合・タイトル・記録・ユニフォーム・移籍・年表</h1>
-<p class="lead">選手（現所属・歴代）・監督・シーズン・試合・大会成績・タイトル詳細・歴史的試合・記事・クラブ記録・ユニフォーム・スタジアム・対戦相手・移籍・背番号・アカデミー出身者・クラブ史年表・公式発表年表・スポンサー・メーカーを横断して検索できます。年度（例：2008）で検索すると、その年の選手・監督・試合・タイトル・ユニフォーム・出来事がまとめて表示されます。国籍・背番号・試合日（YYYY-MM-DD）でも検索できます。検索はブラウザ内だけで動作し、入力内容が外部に送信されることはありません。ひらがな・カタカナ・ローマ字表記の揺れを吸収して検索します。</p>
+<p class="lead">選手（現所属・歴代）・監督・シーズン・試合・大会成績・タイトル詳細・歴史的試合・記事・クラブ記録・ユニフォーム・スタジアム・対戦相手・移籍・背番号・アカデミー出身者・クラブ史年表・公式発表年表・スポンサー・メーカーを横断して検索できます。年度（例：2008）で検索すると、その年の選手・監督・試合・タイトル・ユニフォーム・出来事がまとめて表示されます。国籍・背番号・試合日（YYYY-MM-DD）でも検索でき、ポジション・国籍・背番号（現所属）での絞り込みもできます。検索はブラウザ内だけで動作し、入力内容が外部に送信されることはありません。ひらがな・カタカナ・ローマ字表記の揺れを吸収して検索します。</p>
 <div class="toolbar" role="search">
 <input type="search" id="sq" placeholder="キーワード（例：宇佐美、2005、大阪ダービー）" aria-label="キーワード">
 <label>種別 <select id="stype" aria-label="種別で絞り込み"><option value="">全て</option></select></label>
 <label>年度 <select id="syear" aria-label="年度で絞り込み"><option value="">全て</option></select></label>
+<label>ポジション <select id="spos" aria-label="ポジションで絞り込み"><option value="">全て</option></select></label>
+<label>国籍 <select id="snat" aria-label="国籍で絞り込み"><option value="">全て</option></select></label>
+<label>背番号（現所属） <select id="sno" aria-label="背番号で絞り込み"><option value="">全て</option></select></label>
 <span class="meta" id="scount"></span></div>
+<p class="src-note">国籍フィルターは、国籍が収録済みの選手が対象です（歴代選手353名中326名・現所属42名全員）。背番号フィルターは現所属選手のみが対象で、歴代選手の背番号はシーズンによって変わるため対象外です。</p>
 <div id="sresults"><div class="empty-note">検索インデックスを読み込んでいます。</div></div>
 <script>
 (function(){
   var q=document.getElementById('sq'),stype=document.getElementById('stype'),
-      syear=document.getElementById('syear'),count=document.getElementById('scount'),
+      syear=document.getElementById('syear'),spos=document.getElementById('spos'),
+      snat=document.getElementById('snat'),sno=document.getElementById('sno'),
+      count=document.getElementById('scount'),
       box=document.getElementById('sresults'),data=[];
   function norm(s){return (s||'').normalize('NFKC').toLowerCase().replace(/[ァ-ヶ]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-0x60);});}
   function esc(s){return (s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
   function apply(){
-    var kw=norm(q.value).trim(),t=stype.value,y=syear.value,shown=0,out='';
+    var kw=norm(q.value).trim(),t=stype.value,y=syear.value,p=spos.value,n=snat.value,num=sno.value,shown=0,out='';
     var hits=[];
     data.forEach(function(r){
       if(t&&r.type!==t)return;
       if(y&&r.years.indexOf(y)<0)return;
+      if(p&&r.pos!==p)return;
+      if(n&&r.nat!==n)return;
+      if(num&&!(r.type==='選手'&&r.no===num))return;
       var score=0;
       if(kw){
         var title=norm(r.title),all=norm(r.title+' '+(r.kana||'')+' '+(r.text||''));
@@ -77,9 +86,19 @@
     data.forEach(function(r){types[r.type]=1; (r.years||[]).forEach(function(y){if(y)years[y]=1;});});
     Object.keys(types).sort().forEach(function(t){var o=document.createElement('option');o.value=t;o.textContent=t;stype.appendChild(o);});
     Object.keys(years).sort().reverse().forEach(function(y){var o=document.createElement('option');o.value=y;o.textContent=y;syear.appendChild(o);});
+    var posc={},natc={},nos={};
+    data.forEach(function(r){
+      if(r.pos)posc[r.pos]=(posc[r.pos]||0)+1;
+      if(r.nat)natc[r.nat]=(natc[r.nat]||0)+1;
+      if(r.type==='選手'&&r.no)nos[r.no]=1;
+    });
+    ['GK','DF','MF','FW'].forEach(function(p){if(!posc[p])return;var o=document.createElement('option');o.value=p;o.textContent=p+'（'+posc[p]+'）';spos.appendChild(o);});
+    Object.keys(natc).map(function(k){return [k,natc[k]];}).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0],'ja');}).forEach(function(e){var o=document.createElement('option');o.value=e[0];o.textContent=e[0]+'（'+e[1]+'）';snat.appendChild(o);});
+    Object.keys(nos).sort(function(a,b){return Number(a)-Number(b);}).forEach(function(v){var o=document.createElement('option');o.value=v;o.textContent=v;sno.appendChild(o);});
     apply();
   }).catch(function(){box.innerHTML='<div class="empty-note">検索インデックスの読み込みに失敗しました。</div>';});
   q.addEventListener('input',apply); stype.addEventListener('change',apply); syear.addEventListener('change',apply);
+  spos.addEventListener('change',apply); snat.addEventListener('change',apply); sno.addEventListener('change',apply);
 })();
 </script><div class="source-block"><h3>出典・確認日</h3><ul><li>出典確認日：2026-12-06</li><li>データ更新日：2026-12-06（サイト生成日）</li></ul><p>出典確認日は各出典の内容を確認した日、データ更新日は本サイトの掲載データを再生成した日です。確認できない項目は「未確認」と明記し、推測で埋めていません。</p></div>
 </main>
