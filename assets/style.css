@@ -264,3 +264,5 @@ dl.kit-specs dd{margin:0;padding:5px 0;border-bottom:1px solid var(--line-soft);
 /* 見出し・余白の統一 (長ページ) */
 h2[id],h2.plain[id]{scroll-margin-top:14px}
 section-anchor,.toc a{white-space:nowrap}
+/* キーボード操作: フォーカス位置を明確にする (Stage 11) */
+:focus-visible{outline:3px solid var(--blue-mid);outline-offset:2px;border-radius:2px}
