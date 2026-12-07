@@ -48,6 +48,10 @@ nav.gnav::-webkit-scrollbar{display:none}
 nav.gnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;color:#c7daf2;text-decoration:none;font-weight:700;font-size:13.5px;padding:9px 12px;border-radius:8px 8px 0 0;border-bottom:3px solid transparent}
 nav.gnav a:hover{color:#fff;background:rgba(255,255,255,.08);text-decoration:none}
 nav.gnav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.13);border-bottom-color:var(--gold)}
+/* フォーム部品のタップ高さ統一 (S-B08、2026-12-07 第2弾フェーズ2):
+   個別指定のない select (大会絞り込み等) も最小44px・16pxフォントにする。
+   専用クラス (.toolbar select 等) の指定がある場合はそちらが優先される。 */
+main select{min-height:44px;font-size:16px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);max-width:100%}
 /* breadcrumbs */
 .breadcrumb{font-size:12.5px;color:var(--ink-2);padding:10px 0 0;overflow-x:auto;white-space:nowrap}
 .breadcrumb a{color:var(--ink-2)} .breadcrumb .sep{margin:0 5px;color:var(--ink-3)}
@@ -57,6 +61,17 @@ nav.gnav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.13);bord
 .card h2{background:none;color:var(--ink);padding:0 0 6px;border-bottom:2px solid var(--blue-light);border-radius:0;font-size:17px}
 .grid{display:grid;gap:14px;margin:14px 0}
 .grid>.card{margin:0}
+/* 狭幅ではヘッダーを圧縮し、1画面目に本文 (次戦サマリー) を入れる
+   (S-B01、2026-12-07 第2弾フェーズ2)。サイト名の説明文 (.site-tag) は
+   狭幅でのみ隠す (ヒーローとメタ情報に同じ説明があるため)。 */
+@media(max-width:719px){
+.site-header .wrap{padding-top:10px}
+.site-name{font-size:21px}
+.site-tag{display:none}
+.unofficial{margin-top:6px}
+.header-actions{margin-top:8px}
+nav.gnav{margin-top:8px;padding-right:20px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,#000 90%,transparent 100%)}
+}
 @media(min-width:720px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)} h1{font-size:28px} .site-name{font-size:28px}}
 .hero{background:linear-gradient(135deg,var(--blue-dark),var(--blue));color:#fff;border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
 .hero h1{color:#fff;margin-top:0}.hero a{color:#bcd6f5;text-decoration:underline}
@@ -320,8 +335,12 @@ details.subnav-box[open ] .subnav-btn::after{content:"▴"}
 /* フッターの最終確認日は本文級に (台帳1-6) */
 footer .foot-checked{font-size:14px}
 /* 先頭へ戻る (台帳1-11) */
-.to-top{position:fixed;right:14px;bottom:14px;z-index:60;display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;background:var(--blue-dark);color:#fff;font-weight:800;font-size:13.5px;border-radius:999px;box-shadow:0 4px 14px rgba(0,26,58,.35);opacity:.94}
+.to-top{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:60;display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;background:var(--blue-dark);color:#fff;font-weight:800;font-size:13.5px;border-radius:999px;box-shadow:0 4px 14px rgba(0,26,58,.35);opacity:.94}
 .to-top:hover{color:#fff;text-decoration:none;opacity:1}
+/* JS 有効時はスクロールするまで隠す (S-B09、2026-12-07 第2弾フェーズ2)。
+   JS が無い環境では従来どおり常時表示 (html.js-top は JS が付与する)。 */
+html.js-top .to-top{opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease}
+html.js-top .to-top.show{opacity:.94;pointer-events:auto;transform:none}
 /* PC: 比較表の列見出しを表内スクロールで固定 (台帳1-13) */
 @media(min-width:720px){
   .compare-wrap{max-height:80vh;overflow-y:auto}
