@@ -29919,6 +29919,90 @@
   ]
  },
  {
+  "date": "2026-09-15",
+  "kana": "Cong An Ha Noi FC",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "コンアン・ハノイ Cong An Ha Noi FC ACLE Suita City Football Stadium 宇佐美貴史、土信田悠生、宇佐美貴史、角昂志郎 2026-27 試合日 2026-09-15",
+  "title": "2026-09-15 vs コンアン・ハノイ（ACLE）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-acle-01-cong-an-ha-noi.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
+  "date": "2026-10-13",
+  "kana": "Newcastle Jets",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "ニューカッスル・ジェッツ Newcastle Jets ACLE Newcastle International Sports Centre 土信田悠生、デニス・ヒュメット、ウェルトン 2026-27 試合日 2026-10-13",
+  "title": "2026-10-13 vs ニューカッスル・ジェッツ（ACLE）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-acle-02-newcastle-jets.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
+  "date": "2026-10-28",
+  "kana": "Buriram United",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "ブリーラム・ユナイテッド Buriram United ACLE Suita City Football Stadium 宇佐美貴史 2026-27 試合日 2026-10-28",
+  "title": "2026-10-28 vs ブリーラム・ユナイテッド（ACLE）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-acle-03-buriram-united.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
+  "date": "2026-11-04",
+  "kana": "Pohang Steelers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦項スティーラーズ Pohang Steelers ACLE Pohang Steel Yard 食野亮太郎、イーライ・アダムス、角昂志郎 2026-27 試合日 2026-11-04",
+  "title": "2026-11-04 vs 浦項スティーラーズ（ACLE）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-acle-04-pohang-steelers.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
+  "date": "2026-11-25",
+  "kana": "Port FC",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "ポートFC Port FC ACLE Suita City Football Stadium 土信田悠生、デニス・ヒュメット 2026-27 試合日 2026-11-25",
+  "title": "2026-11-25 vs ポートFC（ACLE）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-acle-05-port-fc.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
+  "date": "2026-12-02",
+  "kana": "Jeonbuk Hyundai Motors",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "全北現代モータース Jeonbuk Hyundai Motors ACLE Jeonju World Cup Stadium 2026-27 試合日 2026-12-02",
+  "title": "2026-12-02 vs 全北現代モータース（ACLE）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-acle-06-jeonbuk-hyundai-motors.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
   "date": "",
   "kana": "",
   "nat": "",
@@ -30064,8 +30148,8 @@
   "nat": "",
   "no": "",
   "pos": "",
-  "text": "AFCチャンピオンズリーグ／ACLエリート 国際 2008 優勝 2015 ベスト4 2009 ベスト8相当（ラウンド16） 2010 ベスト8相当（ラウンド16） 2011 ベスト8相当（ラウンド16） 2008 2015 2009 2010 2011 2008年 2015年 2009年 2010年 2011年",
-  "title": "AFCチャンピオンズリーグ／ACLエリート",
+  "text": "AFCチャンピオンズリーグ（ACL） 国際 2008 優勝 2015 ベスト4 2009 ベスト8相当（ラウンド16） 2010 ベスト8相当（ラウンド16） 2011 ベスト8相当（ラウンド16） 2008 2015 2009 2010 2011 2008年 2015年 2009年 2010年 2011年",
+  "title": "AFCチャンピオンズリーグ（ACL）",
   "type": "大会成績",
   "url": "gamba/history-honours.html",
   "years": [
@@ -30209,6 +30293,20 @@
   "nat": "",
   "no": "",
   "pos": "",
+  "text": "AFCチャンピオンズリーグエリート（ACLE） 国際 2026-27 進行中 2026-27",
+  "title": "AFCチャンピオンズリーグエリート（ACLE）",
+  "type": "大会成績",
+  "url": "gamba/history-honours.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
+  "date": "",
+  "kana": "",
+  "nat": "",
+  "no": "",
+  "pos": "",
   "text": "浦和レッズ 天皇杯 ラウンド16（4回戦） パナソニックスタジアム吹田 2026-12-09 今後の日程 対戦予定 2026 2026年",
   "title": "2026-12-09 vs 浦和レッズ（天皇杯）",
   "type": "今後の日程",
@@ -30257,6 +30355,34 @@
   "url": "gamba/schedule.html",
   "years": [
    "2026"
+  ]
+ },
+ {
+  "date": "",
+  "kana": "",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "ラーチャブリーFC ACLE リーグステージ第7節 ラチャブリースタジアム 2027-02-09 今後の日程 対戦予定 2027 2027年",
+  "title": "2027-02-09 vs ラーチャブリーFC（ACLE）",
+  "type": "今後の日程",
+  "url": "gamba/schedule.html",
+  "years": [
+   "2027"
+  ]
+ },
+ {
+  "date": "",
+  "kana": "",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "大田ハナ・シチズン ACLE リーグステージ第8節 パナソニックスタジアム吹田 2027-02-16 今後の日程 対戦予定 2027 2027年",
+  "title": "2027-02-16 vs 大田ハナ・シチズン（ACLE）",
+  "type": "今後の日程",
+  "url": "gamba/schedule.html",
+  "years": [
+   "2027"
   ]
  },
  {
@@ -30629,8 +30755,8 @@
   "nat": "",
   "no": "",
   "pos": "",
-  "text": "AFCチャンピオンズリーグ／ACLエリート 優勝 決勝 アデレード・ユナイテッドに2戦合計5-0 アデレード・ユナイテッド 2戦合計5-0（第1戦 3-0／第2戦 2-0） 2008-11-05／2008-11-12 万博記念競技場／ハインドマーシュ・スタジアム 西野朗 A 2026-12-05 2008 2008年",
-  "title": "AFCチャンピオンズリーグ／ACLエリート 2008 優勝",
+  "text": "AFCチャンピオンズリーグ（ACL） 優勝 決勝 アデレード・ユナイテッドに2戦合計5-0 アデレード・ユナイテッド 2戦合計5-0（第1戦 3-0／第2戦 2-0） 2008-11-05／2008-11-12 万博記念競技場／ハインドマーシュ・スタジアム 西野朗 A 2026-12-05 2008 2008年",
+  "title": "AFCチャンピオンズリーグ（ACL） 2008 優勝",
   "type": "タイトル詳細",
   "url": "gamba/title-7-2008.html",
   "years": [
@@ -35021,6 +35147,54 @@
   "title": "アルセナルFC",
   "type": "対戦相手",
   "url": "gamba/opponent-arsenal-de-sarandi.html",
+  "years": []
+ },
+ {
+  "date": "",
+  "kana": "Cong An Ha Noi FC",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "コンアン・ハノイ Cong An Ha Noi FC ベトナムのクラブ。ACLE 2026-27リーグステージ第1節（2026-09-15）で初対戦。",
+  "title": "コンアン・ハノイ",
+  "type": "対戦相手",
+  "url": "gamba/opponent-cong-an-ha-noi.html",
+  "years": []
+ },
+ {
+  "date": "",
+  "kana": "Newcastle Jets",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "ニューカッスル・ジェッツ Newcastle Jets オーストラリアのクラブ。ACLE 2026-27リーグステージ第2節（2026-10-13）で初対戦。",
+  "title": "ニューカッスル・ジェッツ",
+  "type": "対戦相手",
+  "url": "gamba/opponent-newcastle-jets.html",
+  "years": []
+ },
+ {
+  "date": "",
+  "kana": "Port FC",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "ポートFC Port FC タイのクラブ。ACLE 2026-27リーグステージ第5節（2026-11-25）で初対戦。",
+  "title": "ポートFC",
+  "type": "対戦相手",
+  "url": "gamba/opponent-port-fc.html",
+  "years": []
+ },
+ {
+  "date": "",
+  "kana": "Daejeon Hana Citizen",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "大田ハナ・シチズン Daejeon Hana Citizen 韓国のクラブ。ACLE 2026-27リーグステージ第8節（2027-02-16）で対戦予定。レジストリへの収録は試合終了後に行う。",
+  "title": "大田ハナ・シチズン",
+  "type": "対戦相手",
+  "url": "gamba/opponent-daejeon-hana-citizen.html",
   "years": []
  },
  {
