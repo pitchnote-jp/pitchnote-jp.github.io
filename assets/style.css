@@ -41,11 +41,11 @@ ul.tight li{margin:4px 0}
 .site-name{font-size:24px;font-weight:800;margin:0;line-height:1.2}
 .site-name a{color:#fff}.site-name a:hover{text-decoration:none;opacity:.9}
 .site-tag{font-size:12.5px;color:#c7daf2;margin:2px 0 0}
-.unofficial{display:inline-block;font-size:11.5px;color:#dbeafe;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 10px;margin-top:8px}
+.unofficial{display:inline-block;font-size:12px;color:#dbeafe;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 10px;margin-top:8px}
 /* club nav: tab-like, horizontally scrollable on mobile */
 nav.gnav{display:flex;gap:4px;margin-top:12px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
 nav.gnav::-webkit-scrollbar{display:none}
-nav.gnav a{flex:0 0 auto;color:#c7daf2;text-decoration:none;font-weight:700;font-size:13.5px;padding:9px 12px;border-radius:8px 8px 0 0;border-bottom:3px solid transparent}
+nav.gnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;color:#c7daf2;text-decoration:none;font-weight:700;font-size:13.5px;padding:9px 12px;border-radius:8px 8px 0 0;border-bottom:3px solid transparent}
 nav.gnav a:hover{color:#fff;background:rgba(255,255,255,.08);text-decoration:none}
 nav.gnav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.13);border-bottom-color:var(--gold)}
 /* breadcrumbs */
@@ -68,7 +68,7 @@ nav.gnav a[aria-current="page"]{color:#fff;background:rgba(255,255,255,.13);bord
 @media(min-width:720px){.kpi-row{grid-template-columns:repeat(4,1fr)}}
 .kpi{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:var(--radius-s);padding:10px;text-align:center;box-shadow:var(--shadow)}
 .kpi .v{font-size:24px;font-weight:800;color:var(--blue-dark);line-height:1.2}
-.kpi .k{font-size:11.5px;color:var(--ink-2);font-weight:700}
+.kpi .k{font-size:12.5px;color:var(--ink-2);font-weight:700}
 .stat-bar{margin:10px 0}.stat-bar .row{display:flex;justify-content:space-between;font-size:13px;font-weight:700}
 .stat-bar .track{height:10px;background:var(--line-soft);border-radius:999px;overflow:hidden}
 .stat-bar .fill{height:100%;background:linear-gradient(90deg,var(--blue-mid),var(--blue));border-radius:999px;min-width:2px}
@@ -89,15 +89,15 @@ tr.self td:first-child{box-shadow:inset 4px 0 0 var(--gold)}
 .rank-badge.top{background:var(--blue);color:#fff}.rank-badge.champ{background:var(--gold);color:#231a00}
 .rank-badge.rel{background:#fee2e2;color:var(--loss)}
 .form-dots{display:inline-flex;gap:3px}
-.form-dot{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;font-size:10.5px;font-weight:800;color:#fff}
+.form-dot{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:800;color:#fff}
 .form-dot.w{background:var(--win)}.form-dot.l{background:var(--loss)}.form-dot.d{background:var(--draw)}
 /* ---- position badges / labels ---- */
-.pos-badge{display:inline-block;font-size:11px;font-weight:800;border-radius:999px;padding:1px 9px;letter-spacing:.04em}
+.pos-badge{display:inline-block;font-size:12px;font-weight:800;border-radius:999px;padding:1px 9px;letter-spacing:.04em}
 .pos-GK{background:var(--pos-gk-bg);color:var(--pos-gk);border:1px solid var(--pos-gk)}
 .pos-DF{background:var(--pos-df-bg);color:var(--pos-df);border:1px solid var(--pos-df)}
 .pos-MF{background:var(--pos-mf-bg);color:var(--pos-mf);border:1px solid var(--pos-mf)}
 .pos-FW{background:var(--pos-fw-bg);color:var(--pos-fw);border:1px solid var(--pos-fw)}
-.label{display:inline-block;font-size:11px;font-weight:800;border-radius:4px;padding:1px 8px;margin-right:5px;vertical-align:2px}
+.label{display:inline-block;font-size:12px;font-weight:800;border-radius:4px;padding:1px 8px;margin-right:5px;vertical-align:2px}
 /* 確度ラベル（A〜U、2026-12-06 WS-1 移行） */
 .label-A{background:var(--green-dark);color:#fff}
 .label-B{background:#dbeafe;color:#1e3a8a;border:1px solid #93c5fd}
@@ -114,7 +114,7 @@ tr.self td:first-child{box-shadow:inset 4px 0 0 var(--gold)}
 .player-card .pc-body{padding:10px 12px;flex:1}
 .player-card .pc-name{font-weight:800;font-size:16px;line-height:1.35}
 .player-card .pc-name a{color:var(--ink)}
-.player-card .pc-en{font-size:11.5px;color:var(--ink-3)}
+.player-card .pc-en{font-size:12px;color:var(--ink-3)}
 .player-card .pc-stats{display:flex;gap:12px;margin-top:8px;font-size:12.5px;color:var(--ink-2)}
 .player-card .pc-stats b{color:var(--blue-dark);font-size:16px}
 .player-card img.pc-photo{width:100%;height:150px;object-fit:cover;object-position:top;display:block}
@@ -132,15 +132,15 @@ dl.spec dd{margin:0;padding:7px 0;border-bottom:1px solid var(--line-soft)}
 .match-list{display:grid;gap:10px;margin:14px 0}
 @media(min-width:720px){.match-list{grid-template-columns:1fr 1fr}}
 .match-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px}
-.match-card .mc-meta{font-size:12px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:4px 10px}
+.match-card .mc-meta{font-size:12.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
 .match-card .mc-main{display:flex;align-items:center;gap:10px;margin-top:6px}
 .match-card .mc-team{flex:1;font-weight:700;font-size:15px}
 .match-card .mc-team.away{text-align:right}
-.match-card .mc-ha{font-size:11px;font-weight:800;color:var(--blue);background:var(--blue-light);border-radius:4px;padding:1px 6px}
+.match-card .mc-ha{font-size:12px;font-weight:800;color:var(--blue);background:var(--blue-light);border-radius:4px;padding:1px 6px}
 .match-card .score{font-size:22px;font-weight:800;background:var(--blue-deep);color:#fff;border-radius:8px;padding:2px 12px;white-space:nowrap}
 .match-card .score.vs{background:#e2e8f0;color:var(--ink-2);font-size:13px}
 .match-card .mc-note{font-size:12.5px;color:var(--ink-2);margin-top:6px}
-.result-chip{font-size:11px;font-weight:800;border-radius:4px;padding:1px 7px;color:#fff}
+.result-chip{font-size:12.5px;font-weight:800;border-radius:4px;padding:2px 9px;color:#fff}
 .result-chip.w{background:var(--win)}.result-chip.l{background:var(--loss)}.result-chip.d{background:var(--draw)}
 /* ---- articles ---- */
 .article-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
@@ -148,22 +148,22 @@ dl.spec dd{margin:0;padding:7px 0;border-bottom:1px solid var(--line-soft)}
 .article-list li{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 16px}
 .article-list .t{font-weight:800;font-size:16px;line-height:1.5}
 .article-list .d{font-size:13px;color:var(--ink-2);margin-top:4px}
-.cat-badge{display:inline-block;font-size:11px;font-weight:800;background:var(--blue-light);color:var(--blue-dark);border-radius:999px;padding:1px 9px}
+.cat-badge{display:inline-block;font-size:12px;font-weight:800;background:var(--blue-light);color:var(--blue-dark);border-radius:999px;padding:1px 9px}
 article.article-body h2{background:none;color:var(--ink);padding:0 0 6px;border-bottom:3px solid var(--blue);border-radius:0}
 /* ---- sources / PR / ads ---- */
-.source-block{background:#f7fafc;border:1px solid var(--line);border-radius:var(--radius-s);margin-top:30px;padding:12px 16px;font-size:13px;color:var(--ink-2)}
+.source-block{background:#f7fafc;border:1px solid var(--line);border-radius:var(--radius-s);margin-top:30px;padding:12px 16px;font-size:14px;color:var(--ink-2)}
 .source-block h3{margin:0 0 6px;font-size:13px;color:var(--ink)}
 .source-block ul{margin:4px 0;padding-left:18px}
-.src-note{font-size:12.5px;color:var(--ink-2);margin:4px 0 12px}
+.src-note{font-size:14px;color:var(--ink-2);margin:4px 0 12px}
 .pr-box{border:2px solid var(--gold);border-radius:var(--radius);background:#fffdf3;padding:14px 16px;margin:20px 0}
-.pr-box .pr-tag{display:inline-block;background:var(--gold);color:#231a00;font-size:11px;font-weight:800;border-radius:4px;padding:1px 8px}
+.pr-box .pr-tag{display:inline-block;background:var(--gold);color:#231a00;font-size:12px;font-weight:800;border-radius:4px;padding:1px 8px}
 .ad-slot{border:1.5px dashed #b9c2cf;border-radius:var(--radius);color:#8494a7;text-align:center;font-size:12.5px;padding:16px 8px;margin:22px 0;background:#f6f8fa}
 /* ---- toolbar (players search) ---- */
 .toolbar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
-.toolbar input[type="search"],.toolbar select{font:inherit;font-size:14px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px}
+.toolbar input[type="search"],.toolbar select{font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px}
 .toolbar input[type="search"]{flex:1 1 180px}
 .toolbar .pos-filter{display:flex;gap:5px;flex-wrap:wrap}
-.toolbar .pos-filter button{font:inherit;font-size:13px;font-weight:700;min-height:40px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
+.toolbar .pos-filter button{font:inherit;font-size:13px;font-weight:700;min-height:44px;padding:6px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;cursor:pointer}
 .toolbar .pos-filter button[aria-pressed="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
 /* ---- formation pitch ---- */
 .pitch-wrap{background:#14532d;border-radius:var(--radius);padding:10px;margin:14px 0;box-shadow:var(--shadow)}
@@ -180,13 +180,13 @@ footer ul{list-style:none;padding:0;margin:0;font-size:13.5px}
 footer li{margin:4px 0}
 footer .small{color:#8fb0d8}
 .empty-note{background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:16px;color:var(--ink-2);margin:14px 0}
-.tag-list{display:flex;flex-wrap:wrap;gap:5px}.tag{font-size:11.5px;background:#eef2f7;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--ink-2)}
+.tag-list{display:flex;flex-wrap:wrap;gap:5px}.tag{font-size:12px;background:#eef2f7;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--ink-2)}
 
 /* ---- club history (2026-12-05 history rebuild) ---- */
 .label-U{background:#f4f4f5;color:#6b7280;border:1px solid #c9ced6}
 .subnav{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:12px 0 2px;scrollbar-width:none}
 .subnav::-webkit-scrollbar{display:none}
-.subnav a{flex:0 0 auto;font-size:13px;font-weight:700;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2);text-decoration:none}
+.subnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2);text-decoration:none}
 .subnav a:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}
 .subnav a[aria-current="page"]{background:var(--blue);border-color:var(--blue);color:#fff}
 .timeline{position:relative;margin:18px 0 10px 10px;padding-left:24px;border-left:3px solid var(--blue-light)}
@@ -196,14 +196,14 @@ footer .small{color:#8fb0d8}
 .tl-year{font-weight:800;color:var(--blue-dark);font-size:15.5px}
 .tl-title{font-weight:800;font-size:15.5px}
 .tl-item p{margin:4px 0}
-.cat-tag{display:inline-block;font-size:11px;font-weight:800;background:var(--blue-light);color:var(--blue-dark);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
+.cat-tag{display:inline-block;font-size:12px;font-weight:800;background:var(--blue-light);color:var(--blue-dark);border-radius:999px;padding:1px 9px;margin-left:6px;vertical-align:2px}
 .era-matsushita .cat-tag{background:#f3e8cf;color:#7a4a12}
 .season-detail{scroll-margin-top:16px}
-td .src-name{font-size:11px;color:var(--ink-3);display:block}
+td .src-name{font-size:12px;color:var(--ink-3);display:block}
 
 /* ---- kits archive (2026-12-05 kits rebuild) ---- */
 .label-dispute{background:#fee2e2;color:#991b1b;border:1px solid #fca5a5}
-.kit-toolbar select{font:inherit;font-size:14px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px;max-width:100%}
+.kit-toolbar select{font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px;max-width:100%}
 .kit-season{scroll-margin-top:16px;margin:22px 0}
 .kit-grid{display:grid;gap:14px;margin:14px 0}
 @media(min-width:720px){.kit-grid{grid-template-columns:1fr 1fr}}
@@ -254,7 +254,7 @@ dl.spec.chart-meta{margin:4px 0 14px}
 .player-card:hover{transform:translateY(-2px);box-shadow:0 4px 8px rgba(0,26,58,.14),0 10px 24px rgba(0,26,58,.10)}
 .player-card .pc-stats{flex-direction:column;gap:6px}
 .pc-stat{display:block;line-height:1.5}
-.pc-stat-label{display:block;font-size:11px;font-weight:700;color:var(--ink-3);letter-spacing:.02em}
+.pc-stat-label{display:block;font-size:12px;font-weight:700;color:var(--ink-3);letter-spacing:.02em}
 /* 年表: 年代見出しとカード化 */
 .tl-decade{font-size:17px;font-weight:800;color:#fff;background:linear-gradient(90deg,var(--blue-dark),var(--blue));border-radius:var(--radius-s);padding:5px 12px;margin:22px 0 14px -8px}
 .tl-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-s);box-shadow:var(--shadow);padding:10px 14px;margin:0 0 14px}
@@ -269,3 +269,61 @@ h2[id],h2.plain[id]{scroll-margin-top:14px}
 section-anchor,.toc a{white-space:nowrap}
 /* キーボード操作: フォーカス位置を明確にする (Stage 11) */
 :focus-visible{outline:3px solid var(--blue-mid);outline-offset:2px;border-radius:2px}
+
+/* ---- サポーター監査フェーズ2 (2026-12-07: iPhoneのメニューと表) ---- */
+/* 読み上げ専用テキスト (結果チップの「結果：」等の区切り用) */
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* ヘッダー固定の導線: 全項目メニュー (details) と検索リンク (台帳1-1・1-2) */
+.header-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start;margin-top:10px}
+.menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;background:var(--gold);color:#231a00;font-weight:800;font-size:14.5px;border-radius:8px;cursor:pointer;list-style:none}
+.menu-btn::-webkit-details-marker{display:none}
+.menu-btn::after{content:"▾";margin-left:8px;font-size:12px}
+details.menu-box[open ] .menu-btn::after{content:"▴"}
+.menu-panel{display:grid;gap:6px;margin-top:8px;min-width:min(320px,82vw)}
+.menu-panel a{display:flex;align-items:center;min-height:44px;padding:10px 14px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);border-radius:8px;color:#fff;font-weight:700;font-size:14.5px;text-decoration:none}
+.menu-panel a:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.menu-panel a[aria-current="page"]{background:rgba(255,255,255,.22);border-color:var(--gold)}
+.header-search{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:10px 16px;border:1.5px solid rgba(255,255,255,.55);border-radius:8px;color:#fff;font-weight:800;font-size:14.5px;text-decoration:none}
+.header-search:hover{color:#fff;background:rgba(255,255,255,.10);text-decoration:none}
+/* サブメニューの全項目パネル (台帳1-3)。横スクロール版は補助として併置 */
+.subnav-box{margin-top:10px}
+.subnav-btn{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;background:var(--blue);color:#fff;font-weight:800;font-size:14px;border-radius:8px;cursor:pointer;list-style:none}
+.subnav-btn::-webkit-details-marker{display:none}
+.subnav-btn::after{content:"▾";margin-left:8px;font-size:12px}
+details.subnav-box[open ] .subnav-btn::after{content:"▴"}
+.subnav-panel{display:grid;gap:6px;margin-top:8px}
+@media(min-width:720px){.subnav-panel{grid-template-columns:1fr 1fr}}
+.subnav-panel a{display:flex;align-items:center;min-height:44px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font-weight:700;font-size:14px;text-decoration:none}
+.subnav-panel a:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}
+.subnav-panel a[aria-current="page"]{background:var(--blue);border-color:var(--blue);color:#fff}
+/* 横スクロール表の「横に続く」告知 (狭幅でのみ表示。台帳1-4) */
+.scroll-hint{display:none}
+@media(max-width:719px){.scroll-hint{display:block;font-size:12.5px;color:var(--ink-2);margin:12px 0 -8px}}
+/* 横スクロール表の先頭列固定 (台帳1-4)。見出し行固定 (top) と併用し、角セルを最前面に */
+.table-wrap th:first-child,.table-wrap td:first-child{position:sticky;left:0}
+.table-wrap td:first-child,.table-wrap tbody th{background:var(--card);z-index:2}
+.table-wrap thead th:first-child{z-index:4}
+.table-wrap tbody tr:nth-child(even) td:first-child,.table-wrap tbody tr:nth-child(even) th:first-child{background:#f7fafc}
+.table-wrap tbody tr:hover td:first-child,.table-wrap tbody tr:hover th:first-child{background:var(--blue-light)}
+.table-wrap tbody tr.self td:first-child{background:#fff7d6}
+@media(max-width:719px){.table-wrap td:first-child,.table-wrap th:first-child{max-width:52vw}}
+/* 順位表: 狭幅では優先列のみ + 展開ボタン (台帳1-4) */
+.standings-toggle{display:none}
+@media(max-width:719px){
+  .standings-toggle{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;margin:2px 0 10px;border:1.5px solid var(--blue);background:#fff;color:var(--blue);border-radius:8px;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+  .standings-scroll .col-opt{display:none}
+  .standings-scroll.expanded .col-opt{display:table-cell}
+}
+/* 結果チップの区切りと「試合前」チップ (台帳1-9・1-10) */
+.mc-sep{color:var(--ink-3);margin:0 2px}
+.result-chip.pre{background:var(--blue-mid)}
+/* フッターの最終確認日は本文級に (台帳1-6) */
+footer .foot-checked{font-size:14px}
+/* 先頭へ戻る (台帳1-11) */
+.to-top{position:fixed;right:14px;bottom:14px;z-index:60;display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;background:var(--blue-dark);color:#fff;font-weight:800;font-size:13.5px;border-radius:999px;box-shadow:0 4px 14px rgba(0,26,58,.35);opacity:.94}
+.to-top:hover{color:#fff;text-decoration:none;opacity:1}
+/* PC: 比較表の列見出しを表内スクロールで固定 (台帳1-13) */
+@media(min-width:720px){
+  .compare-wrap{max-height:80vh;overflow-y:auto}
+  #pout .table-wrap,#selfout .table-wrap,#sout .table-wrap,#mout .table-wrap{max-height:70vh;overflow-y:auto}
+}
