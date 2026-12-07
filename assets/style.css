@@ -327,3 +327,18 @@ footer .foot-checked{font-size:14px}
   .compare-wrap{max-height:80vh;overflow-y:auto}
   #pout .table-wrap,#selfout .table-wrap,#sout .table-wrap,#mout .table-wrap{max-height:70vh;overflow-y:auto}
 }
+
+/* ---- サポーター監査第2弾フェーズ1 (2026-12-07: 横はみ出し・次戦サマリー) ---- */
+/* 出典リンクは短いリンク名表示が原則。万一長い文字列が来ても枠内で折り返す */
+.source-block a{overflow-wrap:anywhere}
+/* トップ冒頭の次戦サマリー: 最初の画面で次戦と前節に答える */
+.next-summary{background:var(--card);border:2px solid var(--blue);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 16px;margin:16px 0 4px}
+.next-summary .ns-next{margin:2px 0 6px;font-size:14.5px}
+.next-summary .ns-label{display:inline-block;background:var(--blue);color:#fff;font-weight:800;font-size:12.5px;border-radius:4px;padding:1px 9px;margin-right:7px;vertical-align:2px}
+.next-summary .ns-next strong{font-size:17.5px}
+.next-summary .ns-links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+.next-summary .ns-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid var(--blue);border-radius:8px;font-weight:800;font-size:14px;background:#fff;color:var(--blue)}
+.next-summary .ns-links a:first-child{background:var(--blue);color:#fff}
+.next-summary .ns-prev,.next-summary .ns-next-j1{margin:6px 0 2px;font-size:14px;color:var(--ink-2)}
+/* 本文内のリンクに長い不可分文字列が来てもページ全体を広げない (防御) */
+main a{overflow-wrap:anywhere}
