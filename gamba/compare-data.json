@@ -867,6 +867,18 @@
    "years_label": "2026-27"
   },
   {
+   "apps": null,
+   "assists": null,
+   "goals": null,
+   "id": "cur-haruki-ozawa",
+   "kind": "現所属",
+   "name": "小澤晴樹",
+   "pos": "DF",
+   "scope": "リーグ戦のみ（収録シーズンの年度別成績の合算。カップ戦・天皇杯・ACLは含まない）",
+   "yearly": [],
+   "years_label": "2026-27"
+  },
+  {
    "apps": 48,
    "assists": 4,
    "goals": 7,
