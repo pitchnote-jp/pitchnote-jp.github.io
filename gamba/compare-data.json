@@ -1308,174 +1308,6 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 12,
-   "assists": null,
-   "goals": 0,
-   "id": "hist-amir-kari",
-   "kind": "歴代",
-   "name": "Amir Karič",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1997-1998"
-  },
-  {
-   "apps": 17,
-   "assists": null,
-   "goals": 3,
-   "id": "hist-dario-pereyra",
-   "kind": "歴代",
-   "name": "Darío Pereyra",
-   "pos": "DF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1990-1992"
-  },
-  {
-   "apps": 7,
-   "assists": null,
-   "goals": 1,
-   "id": "hist-dodo",
-   "kind": "歴代",
-   "name": "Dodô",
-   "pos": "FW",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "2010"
-  },
-  {
-   "apps": 81,
-   "assists": null,
-   "goals": 0,
-   "id": "hist-gen-sh-ji",
-   "kind": "歴代",
-   "name": "Gen Shōji",
-   "pos": "DF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "2020-2022"
-  },
-  {
-   "apps": 4,
-   "assists": null,
-   "goals": 0,
-   "id": "hist-mirko-hrgovic",
-   "kind": "歴代",
-   "name": "Mirko Hrgović",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "2001"
-  },
-  {
-   "apps": 20,
-   "assists": null,
-   "goals": 11,
-   "id": "hist-mladen-mladenovic",
-   "kind": "歴代",
-   "name": "Mladen Mladenović",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1996-1997"
-  },
-  {
-   "apps": 28,
-   "assists": null,
-   "goals": 11,
-   "id": "hist-m-ller",
-   "kind": "歴代",
-   "name": "Müller",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1990-1993"
-  },
-  {
-   "apps": 40,
-   "assists": null,
-   "goals": 11,
-   "id": "hist-nebojsa-krupnikovic",
-   "kind": "歴代",
-   "name": "Nebojša Krupniković",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1997-1998"
-  },
-  {
-   "apps": 9,
-   "assists": null,
-   "goals": 3,
-   "id": "hist-pedro-j-nior",
-   "kind": "歴代",
-   "name": "Pedro Júnior",
-   "pos": "FW",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "2009-2010"
-  },
-  {
-   "apps": 16,
-   "assists": null,
-   "goals": 2,
-   "id": "hist-piotr-wierczewski",
-   "kind": "歴代",
-   "name": "Piotr Świerczewski",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1999"
-  },
-  {
-   "apps": 16,
-   "assists": null,
-   "goals": 4,
-   "id": "hist-roni",
-   "kind": "歴代",
-   "name": "Rôni",
-   "pos": "FW",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "2008"
-  },
-  {
-   "apps": 15,
-   "assists": null,
-   "goals": 3,
-   "id": "hist-ta-lson",
-   "kind": "歴代",
-   "name": "Taílson",
-   "pos": "FW",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1999"
-  },
-  {
-   "apps": 45,
-   "assists": null,
-   "goals": 5,
-   "id": "hist-vjekoslav-skrinjar",
-   "kind": "歴代",
-   "name": "Vjekoslav Škrinjar",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1995-1996"
-  },
-  {
-   "apps": 1,
-   "assists": null,
-   "goals": 0,
-   "id": "hist-z-carlos",
-   "kind": "歴代",
-   "name": "Zé Carlos",
-   "pos": "FW",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "2010"
-  },
-  {
    "apps": 157,
    "assists": null,
    "goals": 42,
@@ -1632,6 +1464,18 @@
    "years_label": "2013-2020"
   },
   {
+   "apps": 12,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-amir-kari",
+   "kind": "歴代",
+   "name": "カーリッチ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1997-1998"
+  },
+  {
    "apps": 5,
    "assists": null,
    "goals": 0,
@@ -1678,6 +1522,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2022-2023"
+  },
+  {
+   "apps": 40,
+   "assists": null,
+   "goals": 11,
+   "id": "hist-nebojsa-krupnikovic",
+   "kind": "歴代",
+   "name": "クルプニ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1997-1998"
   },
   {
    "apps": 82,
@@ -1728,6 +1584,18 @@
    "years_label": "2020"
   },
   {
+   "apps": 45,
+   "assists": null,
+   "goals": 5,
+   "id": "hist-vjekoslav-skrinjar",
+   "kind": "歴代",
+   "name": "スクリーニャ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1995-1996"
+  },
+  {
    "apps": 91,
    "assists": null,
    "goals": 18,
@@ -1740,6 +1608,30 @@
    "years_label": "1993-1996"
   },
   {
+   "apps": 1,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-z-carlos",
+   "kind": "歴代",
+   "name": "ゼ・カルロス",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2010"
+  },
+  {
+   "apps": 15,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-ta-lson",
+   "kind": "歴代",
+   "name": "タイルソン",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1999"
+  },
+  {
    "apps": 2,
    "assists": null,
    "goals": 0,
@@ -1750,6 +1642,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2019"
+  },
+  {
+   "apps": 17,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-dario-pereyra",
+   "kind": "歴代",
+   "name": "ダリオ・ペレイラ",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1990-1992"
   },
   {
    "apps": 115,
@@ -1810,6 +1714,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2009-2010"
+  },
+  {
+   "apps": 7,
+   "assists": null,
+   "goals": 1,
+   "id": "hist-dodo",
+   "kind": "歴代",
+   "name": "ドド",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2010"
   },
   {
    "apps": 40,
@@ -1956,6 +1872,18 @@
    "years_label": "1986-1987"
   },
   {
+   "apps": 16,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-piotr-wierczewski",
+   "kind": "歴代",
+   "name": "ピオトル",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1999"
+  },
+  {
    "apps": 53,
    "assists": null,
    "goals": 4,
@@ -2026,6 +1954,30 @@
    "scope": "リーグ戦単独数値は未確定のため未収録。全公式戦110試合（G-DATA外国籍出場）",
    "yearly": [],
    "years_label": "2004-2006"
+  },
+  {
+   "apps": 4,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-mirko-hrgovic",
+   "kind": "歴代",
+   "name": "ヘルゴビッチ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2001"
+  },
+  {
+   "apps": 9,
+   "assists": null,
+   "goals": 3,
+   "id": "hist-pedro-j-nior",
+   "kind": "歴代",
+   "name": "ペドロ・ジュニオール",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2009-2010"
   },
   {
    "apps": 0,
@@ -2110,6 +2062,30 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2008"
+  },
+  {
+   "apps": 28,
+   "assists": null,
+   "goals": 11,
+   "id": "hist-m-ller",
+   "kind": "歴代",
+   "name": "ミューレル",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1990-1993"
+  },
+  {
+   "apps": 20,
+   "assists": null,
+   "goals": 11,
+   "id": "hist-mladen-mladenovic",
+   "kind": "歴代",
+   "name": "ムラデノビッチ",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1996-1997"
   },
   {
    "apps": 10,
@@ -2242,6 +2218,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2013"
+  },
+  {
+   "apps": 16,
+   "assists": null,
+   "goals": 4,
+   "id": "hist-roni",
+   "kind": "歴代",
+   "name": "ロニー",
+   "pos": "FW",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2008"
   },
   {
    "apps": 33,
@@ -3598,6 +3586,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2001-2006"
+  },
+  {
+   "apps": 81,
+   "assists": null,
+   "goals": 0,
+   "id": "hist-gen-sh-ji",
+   "kind": "歴代",
+   "name": "昌子源",
+   "pos": "DF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "2020-2022"
   },
   {
    "apps": 250,
