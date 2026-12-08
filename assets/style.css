@@ -177,6 +177,7 @@ article.article-body h2{background:none;color:var(--ink);padding:0 0 6px;border-
 .pr-box{border:2px solid var(--gold);border-radius:var(--radius);background:#fffdf3;padding:14px 16px;margin:20px 0}
 .pr-box .pr-tag{display:inline-block;background:var(--gold);color:#231a00;font-size:12px;font-weight:800;border-radius:4px;padding:1px 8px}
 .ad-slot{border:1.5px dashed #b9c2cf;border-radius:var(--radius);color:#8494a7;text-align:center;font-size:12.5px;padding:16px 8px;margin:22px 0;background:#f6f8fa}
+.ad-slot .ad-label{margin:0 0 6px;font-size:11px;letter-spacing:.12em;color:#8494a7}
 /* ---- toolbar (players search) ---- */
 .toolbar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
 .toolbar input[type="search"],.toolbar select{font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px}
