@@ -88,6 +88,8 @@ nav.gnav{margin-top:8px;padding-right:20px;-webkit-mask-image:linear-gradient(90
 .stat-bar .track{height:10px;background:var(--line-soft);border-radius:999px;overflow:hidden}
 .stat-bar .fill{height:100%;background:linear-gradient(90deg,var(--blue-mid),var(--blue));border-radius:999px;min-width:2px}
 .stat-bar.green .fill{background:linear-gradient(90deg,#22c55e,var(--green))}
+/* 指標バーの比較軸 (リーグ平均・直近5試合・前年) の注記行 (S-B13、2026-12-08) */
+.stat-bar .stat-sub{font-size:12.5px;color:var(--ink-2);margin-top:3px}
 /* ---- tables ---- */
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0;border:1px solid var(--line);border-radius:var(--radius-s);background:var(--card)}
 .table-wrap table{margin:0;border:0}
@@ -128,6 +130,8 @@ tr.self td:first-child{box-shadow:inset 4px 0 0 var(--gold)}
 .player-card .pc-no{font-size:26px;font-weight:800;line-height:1;color:#fff}
 .player-card .pc-body{padding:10px 12px;flex:1}
 .player-card .pc-name{font-weight:800;font-size:16px;line-height:1.35}
+/* 注目選手カードの選出理由 (S-B14、2026-12-08) */
+.player-card .pc-reason{font-size:12.5px;color:var(--blue);font-weight:700;margin:8px 0 0}
 .player-card .pc-name a{color:var(--ink)}
 .player-card .pc-en{font-size:12px;color:var(--ink-3)}
 .player-card .pc-stats{display:flex;gap:12px;margin-top:8px;font-size:12.5px;color:var(--ink-2)}
@@ -359,5 +363,22 @@ html.js-top .to-top.show{opacity:.94;pointer-events:auto;transform:none}
 .next-summary .ns-links a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid var(--blue);border-radius:8px;font-weight:800;font-size:14px;background:#fff;color:var(--blue)}
 .next-summary .ns-links a:first-child{background:var(--blue);color:#fff}
 .next-summary .ns-prev,.next-summary .ns-next-j1{margin:6px 0 2px;font-size:14px;color:var(--ink-2)}
+/* 極狭幅 (320px級) ではヘッダーと次戦サマリーをさらに圧縮し、サマリー全体が
+   1画面目に近づくようにする (S-B01 残件、2026-12-08)。導線リンクは
+   2列グリッドにして行数を固定し、タップ高さ44pxは維持する */
+@media(max-width:380px){
+.site-header .wrap{padding-top:6px}
+.site-name{font-size:19px}
+.unofficial{margin-top:4px}
+.header-actions{margin-top:6px}
+nav.gnav{margin-top:6px}
+.next-summary{padding:9px 12px;margin:10px 0 4px}
+.next-summary .ns-next{font-size:13.5px;margin:0 0 4px}
+.next-summary .ns-label{font-size:11.5px;padding:1px 7px;margin-right:5px}
+.next-summary .ns-next strong{font-size:16px}
+.next-summary .ns-links{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0 2px}
+.next-summary .ns-links a{justify-content:center;padding:8px 6px;font-size:13px}
+.next-summary .ns-prev,.next-summary .ns-next-j1{font-size:13px;margin:4px 0 2px}
+}
 /* 本文内のリンクに長い不可分文字列が来てもページ全体を広げない (防御) */
 main a{overflow-wrap:anywhere}
