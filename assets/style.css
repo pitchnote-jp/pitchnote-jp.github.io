@@ -102,7 +102,7 @@ td.num,th.num{text-align:right}
 tr.self{background:#fff7d6!important;font-weight:700}
 tr.self td:first-child{box-shadow:inset 4px 0 0 var(--gold)}
 /* rank badge */
-.rank-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 6px;border-radius:8px;background:#e2e8f0;color:var(--ink);font-weight:800;font-size:13px}
+.rank-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 6px;border-radius:8px;background:#e2e8f0;color:var(--ink);font-weight:800;font-size:13px;white-space:nowrap;line-height:1;box-sizing:border-box;vertical-align:middle}
 .rank-badge.top{background:var(--blue);color:#fff}.rank-badge.champ{background:var(--gold);color:#231a00}
 .rank-badge.rel{background:#fee2e2;color:var(--loss)}
 .form-dots{display:inline-flex;gap:3px}
