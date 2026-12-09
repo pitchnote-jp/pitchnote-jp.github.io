@@ -2256,18 +2256,6 @@
    "years_label": "2004-2009"
   },
   {
-   "apps": 13,
-   "assists": null,
-   "goals": 2,
-   "id": "hist-masayuki-mita",
-   "kind": "歴代",
-   "name": "三田光",
-   "pos": "MF",
-   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
-   "yearly": [],
-   "years_label": "1992-1995"
-  },
-  {
    "apps": 108,
    "assists": null,
    "goals": 3,
@@ -4594,6 +4582,18 @@
    "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
    "yearly": [],
    "years_label": "2012-2018"
+  },
+  {
+   "apps": 13,
+   "assists": null,
+   "goals": 2,
+   "id": "hist-masayuki-mita",
+   "kind": "歴代",
+   "name": "見田雅之",
+   "pos": "MF",
+   "scope": "クラブ通算値（範囲は歴代選手ページ参照）",
+   "yearly": [],
+   "years_label": "1992-1995"
   },
   {
    "apps": 10,
