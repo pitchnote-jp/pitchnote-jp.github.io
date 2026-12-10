@@ -88,11 +88,15 @@
   function renderPlayers(){
     var a=D.players[+sel('pa').value], b=D.players[+sel('pb').value], box=sel('pout');
     if(!a||!b){box.innerHTML='';return;}
-    var rows=[['選手',a.name,b.name],['区分',a.kind,b.kind],['ポジション',a.pos,b.pos],['在籍・対象',a.years_label,b.years_label],
+    var rows=[['選手',a.disp||a.name,b.disp||b.name],['区分',a.kind,b.kind],['ポジション',a.pos,b.pos],['在籍・対象',a.years_label,b.years_label],
       ['出場（通算）',a.apps,b.apps],['得点（通算）',a.goals,b.goals],['アシスト（通算）',a.assists,b.assists]];
-    var html='<h3>'+a.name+' vs '+b.name+'</h3>'+table(rows);
-    html+='<p class="src-note">集計範囲：'+a.name+'＝'+a.scope+'／'+b.name+'＝'+b.scope+'。範囲が異なる場合は単純比較に注意してください。</p>';
-    html+=bars([[a.name+' 出場',a.apps,'#00418e'],[b.name+' 出場',b.apps,'#7fb0e6'],[a.name+' 得点',a.goals,'#177245'],[b.name+' 得点',b.goals,'#7bc79a']]);
+    var html='<h3>'+(a.disp||a.name)+' vs '+(b.disp||b.name)+'</h3>'+table(rows);
+    html+='<p class="src-note">集計範囲：'+(a.disp||a.name)+'＝'+a.scope+'／'+(b.disp||b.name)+'＝'+b.scope+'。</p>';
+    if(a.scope_group&&b.scope_group&&a.scope_group===b.scope_group){
+      html+=bars([[a.name+' 出場',a.apps,'#00418e'],[b.name+' 出場',b.apps,'#7fb0e6'],[a.name+' 得点',a.goals,'#177245'],[b.name+' 得点',b.goals,'#7bc79a']]);
+    }else{
+      html+='<div class="empty-note">集計範囲の系統が異なるため、優劣の判定と棒グラフの並置は行いません。数値は参考値として表に並べています。</div>';
+    }
     var seasons={}, order=[];
     [a,b].forEach(function(p){p.yearly.forEach(function(y){if(!(y.season in seasons)){seasons[y.season]={};order.push(y.season);} seasons[y.season][p.name]=y;});});
     if(order.length){
@@ -144,8 +148,8 @@
   }
   fetch('compare-data.json').then(function(r){return r.json();}).then(function(j){
     D=j;
-    fill('pa',D.players,function(p){return p.name+'（'+p.kind+'）';});
-    fill('pb',D.players,function(p){return p.name+'（'+p.kind+'）';});
+    fill('pa',D.players,function(p){return (p.disp||p.name)+'（'+p.kind+'）';});
+    fill('pb',D.players,function(p){return (p.disp||p.name)+'（'+p.kind+'）';});
     if(D.players.length>1)sel('pb').value=1;
     fill('sa',D.seasons,function(s){return s.display;});
     fill('sb',D.seasons,function(s){return s.display;});
@@ -153,7 +157,7 @@
     fill('ma',D.managers,function(m){return m.name;});
     fill('mb',D.managers,function(m){return m.name;});
     if(D.managers.length>1)sel('mb').value=1;
-    D.selfPlayers=D.players.filter(function(p){return p.yearly&&p.yearly.length;}); fill('selfp',D.selfPlayers,function(p){return p.name+'（'+p.kind+'）';});
+    D.selfPlayers=D.players.filter(function(p){return p.yearly&&p.yearly.length;}); fill('selfp',D.selfPlayers,function(p){return (p.disp||p.name)+'（'+p.kind+'）';});
     renderPlayers(); renderSeasons(); renderManagers(); renderSelf();
   }).catch(function(){sel('pout').innerHTML='<div class="empty-note">比較データの読み込みに失敗しました。</div>';});
   ['pa','pb'].forEach(function(id){sel(id).addEventListener('change',renderPlayers);});
