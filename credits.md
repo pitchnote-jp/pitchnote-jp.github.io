@@ -6,19 +6,17 @@
 - CC BY-SA 画像は、元のライセンスと同じ条件で共有されます（継承）。
 - 確認日：2026-12-05（2026-12-12 更新：Pexels画像ファイル自体も公開ディレクトリから削除した。2026-12-07 更新：Pexels の汎用ストック写真は装飾画像として全て使用を取りやめたため、本一覧からも削除した。同日、サポーター監査フェーズ4で選手7名・スタジアム2枚の写真を権利確認のうえ追加した）
 
-## Wikimedia Commons（35枚）
+## Wikimedia Commons（33枚）
 
 | ファイル名 | 使用ページ | 元画像（Commons） | 作者 | ライセンス |
 |---|---|---|---|---|
 | panasta-exterior.jpg | ガンバ／日程・結果 | [Panasonic Stadium Suita.jpg](https://commons.wikimedia.org/wiki/File:Panasonic_Stadium_Suita.jpg) | Tokumeigakarinoaoshima | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| scfs03.jpg | ハブ／トップ | [SCFS03.JPG](https://commons.wikimedia.org/wiki/File:SCFS03.JPG) | Kanko3131 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | panasta-2016-kashima.jpg | ガンバ／トップ | [2016明治安田生命J1リーグ 第1節 G大阪 vs 鹿島 (25395925252).jpg](https://commons.wikimedia.org/wiki/File:2016%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0_%E7%AC%AC1%E7%AF%80_G%E5%A4%A7%E9%98%AA_vs_%E9%B9%BF%E5%B3%B6_(25395925252).jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | match-2017-kobe-4.jpg | ガンバ／順位・基本データ | [明治安田生命J1リーグG大阪vs神戸-4 (37304617896).jpg](https://commons.wikimedia.org/wiki/File:%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E7%94%9F%E5%91%BDJ1%E3%83%AA%E3%83%BC%E3%82%B0%E3%80%902017%E3%82%B7%E3%83%BC%E3%82%BA%E3%83%B317%E7%AC%AC25%E7%AF%80%E3%80%91G%E5%A4%A7%E9%98%AAvs%E7%A5%9E%E6%88%B8-4_(37304617896).jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | usami-2011-4.jpg | ガンバ／選手データ | [Takashi Usami - 2011 - 4.jpg](https://commons.wikimedia.org/wiki/File:Takashi_Usami_-_2011_-_4.jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | usami-2016.jpg | ガンバ／選手ページ（宇佐美貴史） | [Takashi-Usami-2016-07.jpg](https://commons.wikimedia.org/wiki/File:Takashi-Usami-2016-07.jpg) | Fuguito | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | nabisco-2007.jpg | ガンバ／クラブ年表 | [Nabisco Final 2007 G.Osaka.JPG](https://commons.wikimedia.org/wiki/File:Nabisco_Final_2007_G.Osaka.JPG) | Waka77 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | usami-2011.jpg | ガンバ／歴代ユニフォーム | [Takashi Usami - 2011 - 2.jpg](https://commons.wikimedia.org/wiki/File:Takashi_Usami_-_2011_-_2.jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
-| acl-seoul-2009-003.jpg | ガンバ／分析記事一覧 | [20090520 Gamba Osaka vs FC Seoul @Osaka Expo '70 Stadium 003.jpg](https://commons.wikimedia.org/wiki/File:20090520_Gamba_Osaka_vs_FC_Seoul_@Osaka_Expo_%2770_Stadium_003.jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | suita-interior.jpg | 記事：2026-27序盤の不振を数字で読む | [市立吹田サッカースタジアム.JPG](https://commons.wikimedia.org/wiki/File:%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0.JPG) | 黄犬太郎 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | scfs04.jpg | 記事：次節・柏レイソル戦の予習 | [SCFS04.JPG](https://commons.wikimedia.org/wiki/File:SCFS04.JPG) | Kanko3131 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | fans-choreo.jpg | 記事：ACL2優勝を確定情報だけで整理する | [オーオー オオー ガンバ オーサカ (25218734450).jpg](https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%83%BC%E3%82%AA%E3%83%BC_%E3%82%AA%E3%82%AA%E3%83%BC_%E3%82%AC%E3%83%B3%E3%83%90_%E3%82%AA%E3%83%BC%E3%82%B5%E3%82%AB_(25218734450).jpg) | TAKA@P.P.R.S | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |

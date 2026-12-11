@@ -1,2 +1,1 @@
 # ads.txt
-# Google AdSense の審査通過後、発行されたパブリッシャーIDの行をここに追加します。

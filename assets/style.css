@@ -432,4 +432,4 @@ footer .foot-h{font-size:13px;margin:14px 0 6px;color:#fff}
 caption{text-align:left;font-weight:700;padding:6px 8px}
 .date-badge{display:inline-block;background:var(--theme,#334155);color:#fff;border-radius:4px;padding:1px 8px;margin-right:8px;font-size:12px;font-weight:800}
 
-.site-header{border-bottom:6px solid var(--accent,var(--theme))}
+.site-header{border-bottom:6px solid var(--accent,var(--theme));box-shadow:0 3px 0 var(--theme)}
