@@ -183,10 +183,6 @@ article.article-body h2{background:none;color:var(--ink);padding:0 0 6px;border-
 .source-block h3{margin:0 0 6px;font-size:13px;color:var(--ink)}
 .source-block ul{margin:4px 0;padding-left:18px}
 .src-note{font-size:14px;color:var(--ink-2);margin:4px 0 12px}
-.pr-box{border:2px solid var(--accent);border-radius:var(--radius);background:#fffdf3;padding:14px 16px;margin:20px 0}
-.pr-box .pr-tag{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:800;border-radius:4px;padding:1px 8px}
-.ad-slot{border:1.5px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);text-align:center;font-size:12.5px;padding:16px 8px;margin:22px 0;background:var(--surface-alt)}
-.ad-slot .ad-label{margin:0 0 6px;font-size:11px;letter-spacing:.12em;color:var(--ink-3)}
 /* ---- toolbar (players search) ---- */
 .toolbar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
 .toolbar input[type="search"],.toolbar select{font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);border-radius:var(--radius-s);background:#fff;min-height:44px}
@@ -439,3 +435,9 @@ nav.gnav a[aria-current="page"]{color:var(--theme-dark);background:var(--theme-l
    大面の濃色グラデーションは使わない。--bg はクラブ別の薄色を有効化する。 */
 .site-header{border-bottom:3px solid var(--theme)}
 .hero{border-bottom:3px solid var(--theme)}
+
+.skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:#111;padding:8px 14px;z-index:99}
+.skip-link:focus{left:8px;top:8px}
+footer h2.foot-h{font-size:13px;margin:14px 0 6px;color:#fff}
+caption{text-align:left;font-weight:700;padding:6px 8px}
+.date-badge{display:inline-block;background:var(--theme,#334155);color:#fff;border-radius:4px;padding:1px 8px;margin-right:8px;font-size:12px;font-weight:800}
