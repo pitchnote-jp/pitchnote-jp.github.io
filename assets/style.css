@@ -9,18 +9,18 @@
    青系ハードコードを残さない。 */
 :root{
   --theme:#00418e; --theme-dark:#002a5c; --theme-deep:#001a3a; --theme-light:#e8f0fa;
-  --theme-mid:#2f6fb8; --accent:#c9a227;
+  --theme-mid:#2563a8; --accent:#c9a227;
   --blue:var(--theme); --blue-dark:var(--theme-dark); --blue-deep:var(--theme-deep);
   --blue-light:var(--theme-light); --blue-mid:var(--theme-mid); --gold:var(--accent);
   --tint:#c7daf2; --tint-strong:#9ec2ee; --tint-muted:#8fb0d8;
-  --ink:#141a22; --ink-2:#4b5563; --ink-3:#6b7280;
+  --ink:#141a22; --ink-2:#4b5563; --ink-3:#5f6672;
   --line:#dbe2ec; --line-soft:#e8edf3; --bg:#eef1f6; --card:#ffffff;
   --surface-alt:#f7fafc; --surface-soft:#eef2f7; --badge-bg:#e2e8f0;
   --shadow-rgb:0,26,58;
   --green:#177245; --green-dark:#0e4d2e;
   --pos-gk:#8a5a00; --pos-gk-bg:#fef3c7; --pos-df:#475569; --pos-df-bg:#e5e7eb;
-  --pos-mf:#15803d; --pos-mf-bg:#dcfce7; --pos-fw:#b91c1c; --pos-fw-bg:#fee2e2;
-  --win:#15803d; --loss:#b91c1c; --draw:#6b7280;
+  --pos-mf:#146c2e; --pos-mf-bg:#dcfce7; --pos-fw:#b91c1c; --pos-fw-bg:#fee2e2;
+  --win:#146c2e; --loss:#b91c1c; --draw:#5b6472;
   --radius:12px; --radius-s:8px;
   --shadow:0 1px 3px rgba(var(--shadow-rgb),.10),0 4px 14px rgba(var(--shadow-rgb),.06);
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;
@@ -106,7 +106,7 @@ table{border-collapse:collapse;width:100%;font-size:14px;background:var(--card)}
 th,td{padding:8px 10px;text-align:left;vertical-align:middle;border-bottom:1px solid var(--line-soft)}
 thead th{background:var(--theme-dark);color:#fff;font-weight:700;white-space:nowrap;border-bottom:0}
 tbody tr:nth-child(even){background:var(--surface-alt)}
-tbody tr:hover{background:var(--theme-light)}
+tbody tr:hover{background:var(--surface-soft)}
 td.num,th.num{text-align:right}
 tr.self{background:#fff7d6!important;font-weight:700}
 tr.self td:first-child{box-shadow:inset 4px 0 0 var(--accent)}
@@ -212,7 +212,7 @@ footer .small{color:var(--tint-muted)}
 .tag-list{display:flex;flex-wrap:wrap;gap:5px}.tag{font-size:12px;background:var(--surface-soft);border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--ink-2)}
 
 /* ---- club history (2026-12-05 history rebuild) ---- */
-.label-U{background:#f4f4f5;color:#6b7280;border:1px solid #c9ced6}
+.label-U{background:#f4f4f5;color:#4b5563;border:1px solid #c9ced6}
 .subnav{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:12px 0 2px;scrollbar-width:none}
 .subnav::-webkit-scrollbar{display:none}
 .subnav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;font-size:13px;font-weight:700;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink-2);text-decoration:none}
@@ -333,7 +333,7 @@ details.subnav-box[open ] .subnav-btn::after{content:"▴"}
 .table-wrap td:first-child,.table-wrap tbody th{background:var(--card);z-index:2}
 .table-wrap thead th:first-child{z-index:4}
 .table-wrap tbody tr:nth-child(even) td:first-child,.table-wrap tbody tr:nth-child(even) th:first-child{background:var(--surface-alt)}
-.table-wrap tbody tr:hover td:first-child,.table-wrap tbody tr:hover th:first-child{background:var(--theme-light)}
+.table-wrap tbody tr:hover td:first-child,.table-wrap tbody tr:hover th:first-child{background:var(--surface-soft)}
 .table-wrap tbody tr.self td:first-child{background:#fff7d6}
 @media(max-width:719px){.table-wrap td:first-child,.table-wrap th:first-child{max-width:52vw}}
 /* 順位表: 狭幅では優先列のみ + 展開ボタン (台帳1-4) */
@@ -345,7 +345,7 @@ details.subnav-box[open ] .subnav-btn::after{content:"▴"}
 }
 /* 結果チップの区切りと「試合前」チップ (台帳1-9・1-10) */
 .mc-sep{color:var(--ink-3);margin:0 2px}
-.result-chip.pre{background:var(--theme-mid)}
+.result-chip.pre{background:var(--theme-dark)}
 /* フッターの最終確認日は本文級に (台帳1-6) */
 footer .foot-checked{font-size:14px}
 /* 先頭へ戻る (台帳1-11) */
@@ -398,7 +398,7 @@ main a{overflow-wrap:anywhere}
    濃紺の大面・青グラデーション・金色ボタンをやめる。大きなカードは次戦だけにし、
    記事は見出しと罫線、日程はリスト、データは表で、色を消しても重要度が
    分かるようにする。本文は 16px 目安、12px 級は補足に限る。 */
-body{background:#fff;font-size:16px}
+body{background:var(--bg);font-size:16px}
 h2{background:none;color:var(--ink);border-left:5px solid var(--theme);border-radius:0;padding:4px 0 4px 10px}
 .site-header{background:#fff;color:var(--ink);border-bottom:2px solid var(--theme)}
 .site-header .wrap{padding:10px 14px 0}
@@ -433,3 +433,9 @@ nav.gnav a[aria-current="page"]{color:var(--theme-dark);background:var(--theme-l
 .hub-cta a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1.5px solid var(--theme);border-radius:8px;font-weight:800;background:var(--theme);color:#fff}
 .hub-cta a:hover{text-decoration:none;opacity:.92}
 @media(max-width:380px){.site-name{font-size:19px}}
+
+/* ---- 2026-12-12 見た目監査対応: 全クラブ白ヘッダー系に統一 ----
+   クラブカラーは要素 (ヘッダー下罫・h2左罫・バッジ・リンク・表見出し) で反映し、
+   大面の濃色グラデーションは使わない。--bg はクラブ別の薄色を有効化する。 */
+.site-header{border-bottom:3px solid var(--theme)}
+.hero{border-bottom:3px solid var(--theme)}
