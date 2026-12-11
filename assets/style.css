@@ -18,7 +18,7 @@
   --surface-alt:#f7fafc; --surface-soft:#eef2f7; --badge-bg:#e2e8f0;
   --shadow-rgb:0,26,58;
   --green:#177245; --green-dark:#0e4d2e;
-  --pos-gk:#b7791f; --pos-gk-bg:#fef3c7; --pos-df:#475569; --pos-df-bg:#e5e7eb;
+  --pos-gk:#8a5a00; --pos-gk-bg:#fef3c7; --pos-df:#475569; --pos-df-bg:#e5e7eb;
   --pos-mf:#15803d; --pos-mf-bg:#dcfce7; --pos-fw:#b91c1c; --pos-fw-bg:#fee2e2;
   --win:#15803d; --loss:#b91c1c; --draw:#6b7280;
   --radius:12px; --radius-s:8px;
@@ -112,7 +112,7 @@ tr.self{background:#fff7d6!important;font-weight:700}
 tr.self td:first-child{box-shadow:inset 4px 0 0 var(--accent)}
 /* rank badge */
 .rank-badge{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:0 6px;border-radius:8px;background:var(--badge-bg);color:var(--ink);font-weight:800;font-size:13px;white-space:nowrap;line-height:1;box-sizing:border-box;vertical-align:middle}
-.rank-badge.top{background:var(--theme);color:#fff}.rank-badge.champ{background:var(--accent);color:#231a00}
+.rank-badge.top{background:var(--theme);color:#fff}.rank-badge.champ{background:var(--accent);color:#fff}
 .rank-badge.rel{background:#fee2e2;color:var(--loss)}
 .form-dots{display:inline-flex;gap:3px}
 .form-dot{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;font-size:12px;font-weight:800;color:#fff}
@@ -184,7 +184,7 @@ article.article-body h2{background:none;color:var(--ink);padding:0 0 6px;border-
 .source-block ul{margin:4px 0;padding-left:18px}
 .src-note{font-size:14px;color:var(--ink-2);margin:4px 0 12px}
 .pr-box{border:2px solid var(--accent);border-radius:var(--radius);background:#fffdf3;padding:14px 16px;margin:20px 0}
-.pr-box .pr-tag{display:inline-block;background:var(--accent);color:#231a00;font-size:12px;font-weight:800;border-radius:4px;padding:1px 8px}
+.pr-box .pr-tag{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:800;border-radius:4px;padding:1px 8px}
 .ad-slot{border:1.5px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);text-align:center;font-size:12.5px;padding:16px 8px;margin:22px 0;background:var(--surface-alt)}
 .ad-slot .ad-label{margin:0 0 6px;font-size:11px;letter-spacing:.12em;color:var(--ink-3)}
 /* ---- toolbar (players search) ---- */
@@ -304,7 +304,7 @@ section-anchor,.toc a{white-space:nowrap}
 .visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 /* ヘッダー固定の導線: 全項目メニュー (details) と検索リンク (台帳1-1・1-2) */
 .header-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-start;margin-top:10px}
-.menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;background:var(--accent);color:#231a00;font-weight:800;font-size:14.5px;border-radius:8px;cursor:pointer;list-style:none}
+.menu-btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;background:var(--accent);color:#fff;font-weight:800;font-size:14.5px;border-radius:8px;cursor:pointer;list-style:none}
 .menu-btn::-webkit-details-marker{display:none}
 .menu-btn::after{content:"▾";margin-left:8px;font-size:12px}
 details.menu-box[open ] .menu-btn::after{content:"▴"}
