@@ -12,10 +12,10 @@
   --theme-mid:#2f6fb8; --accent:#c9a227;
   --blue:var(--theme); --blue-dark:var(--theme-dark); --blue-deep:var(--theme-deep);
   --blue-light:var(--theme-light); --blue-mid:var(--theme-mid); --gold:var(--accent);
-  --tint:var(--tint); --tint-strong:var(--tint-strong); --tint-muted:var(--tint-muted);
+  --tint:#c7daf2; --tint-strong:#9ec2ee; --tint-muted:#8fb0d8;
   --ink:#141a22; --ink-2:#4b5563; --ink-3:#6b7280;
   --line:#dbe2ec; --line-soft:#e8edf3; --bg:#eef1f6; --card:#ffffff;
-  --surface-alt:var(--surface-alt); --surface-soft:var(--surface-soft); --badge-bg:var(--badge-bg);
+  --surface-alt:#f7fafc; --surface-soft:#eef2f7; --badge-bg:#e2e8f0;
   --shadow-rgb:0,26,58;
   --green:#177245; --green-dark:#0e4d2e;
   --pos-gk:#b7791f; --pos-gk-bg:#fef3c7; --pos-df:#475569; --pos-df-bg:#e5e7eb;
