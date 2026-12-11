@@ -84,9 +84,9 @@
     });
     return out+'</svg></div>';
   }
-  function table(rows){
-    var out='<div class="table-wrap"><table><caption class="visually-hidden">監督 対 監督の表（列：'+r[0]+'）</caption><tbody>';
-    rows.forEach(function(r){out+='<tr><th scope="row">'+r[0]+'</th><td class="num">'+esc(r[1])+'</td><td class="num">'+esc(r[2])+'</td></tr>';});
+  function table(rows, cap){
+    var out='<div class="table-wrap"><table><caption class="visually-hidden">'+(cap||'比較の表（項目：'+rows.map(function(r){return r[0];}).join('・')+'）')+'</caption><tbody>';
+    rows.forEach(function(r){out+='<tr><th>'+r[0]+'</th><td class="num">'+esc(r[1])+'</td><td class="num">'+esc(r[2])+'</td></tr>';});
     return out+'</tbody></table></div>';
   }
   function renderPlayers(){
@@ -94,7 +94,7 @@
     if(!a||!b){box.innerHTML='';return;}
     var rows=[['選手',a.disp||a.name,b.disp||b.name],['区分',a.kind,b.kind],['ポジション',a.pos,b.pos],['在籍・対象',a.years_label,b.years_label],
       ['出場（通算）',a.apps,b.apps],['得点（通算）',a.goals,b.goals],['アシスト（通算）',a.assists,b.assists]];
-    var html='<h3>'+(a.disp||a.name)+' vs '+(b.disp||b.name)+'</h3>'+table(rows);
+    var html='<h3>'+(a.disp||a.name)+' vs '+(b.disp||b.name)+'</h3>'+table(rows,(a.disp||a.name)+'と'+(b.disp||b.name)+'の選手比較の表（項目：'+rows.map(function(r){return r[0];}).join('・')+'）');
     html+='<p class="src-note">集計範囲：'+(a.disp||a.name)+'＝'+a.scope+'／'+(b.disp||b.name)+'＝'+b.scope+'。</p>';
     if(a.scope_group&&b.scope_group&&a.scope_group===b.scope_group){
       html+=bars([[a.name+' 出場',a.apps,'#00418e'],[b.name+' 出場',b.apps,'#7fb0e6'],[a.name+' 得点',a.goals,'#177245'],[b.name+' 得点',b.goals,'#7bc79a']]);
@@ -104,7 +104,7 @@
     var seasons={}, order=[];
     [a,b].forEach(function(p){p.yearly.forEach(function(y){if(!(y.season in seasons)){seasons[y.season]={};order.push(y.season);} seasons[y.season][p.name]=y;});});
     if(order.length){
-      var yr='<div class="table-wrap"><table><caption class="visually-hidden">'+(a.disp||a.name)+' vs '+(b.disp||b.namの表（列：シーズン・'+a.name+'（出場／得点）・'+b.name+'（出場）</caption><thead><tr><th scope="col">シーズン</th><th scope="col" colspan="2">'+a.name+'（出場／得点）</th><th scope="col" colspan="2">'+b.name+'（出場／得点）</th></tr></thead><tbody>';
+      var yr='<div class="table-wrap"><table><caption class="visually-hidden">年度別出場・得点の表（列：シーズン・'+a.name+'・'+b.name+'）</caption><thead><tr><th>シーズン</th><th colspan="2">'+a.name+'（出場／得点）</th><th colspan="2">'+b.name+'（出場／得点）</th></tr></thead><tbody>';
       order.sort().forEach(function(sn){var x=seasons[sn][a.name]||{}, y=seasons[sn][b.name]||{};
         yr+='<tr><td>'+sn+'</td><td class="num">'+esc(x.apps)+'</td><td class="num">'+esc(x.goals)+'</td><td class="num">'+esc(y.apps)+'</td><td class="num">'+esc(y.goals)+'</td></tr>';});
       html+=yr+'</tbody></table></div>';
@@ -120,7 +120,7 @@
     var p=(D.selfPlayers||[])[+sel('selfp').value], box=sel('selfout');
     if(!p){box.innerHTML='';return;}
     if(!p.yearly||!p.yearly.length){box.innerHTML='<div class="empty-note">この選手には年度別成績データがありません（通算値のみ収録）。</div>';return;}
-    var html='<h3>'+p.name+' の年度別成績</h3><div class="table-wrap"><table><caption class="visually-hidden">'+p.name+' の年度別成績の表（列：シーズン・出場・得点・アシスト）</caption><thead><tr><th scope="col">シーズン</th><th scope="col" class="num">出場</th><th scope="col" class="num">得点</th><th scope="col" class="num">アシスト</th><th scope="col" class="num">出場時間</th></tr></thead><tbody>';
+    var html='<h3>'+p.name+' の年度別成績</h3><div class="table-wrap"><table><caption class="visually-hidden">'+p.name+'の年度別成績の表（列：シーズン・出場・得点・アシスト・出場時間）</caption><thead><tr><th>シーズン</th><th class="num">出場</th><th class="num">得点</th><th class="num">アシスト</th><th class="num">出場時間</th></tr></thead><tbody>';
     p.yearly.forEach(function(y){html+='<tr><td>'+y.season+'</td><td class="num">'+esc(y.apps)+'</td><td class="num">'+esc(y.goals)+'</td><td class="num">'+esc(y.assists)+'</td><td class="num">'+esc(y.minutes)+'</td></tr>';});
     html+='</tbody></table></div>';
     var pairs=[]; p.yearly.forEach(function(y){if(typeof y.apps==='number')pairs.push([y.season+' 出場',y.apps,'#00418e']); if(typeof y.goals==='number')pairs.push([y.season+' 得点',y.goals,'#177245']);});
@@ -134,7 +134,7 @@
       ['試合',a.played,b.played],['勝',a.won,b.won],['分',a.drawn,b.drawn],['敗',a.lost,b.lost],
       ['得点',a.gf,b.gf],['失点',a.ga,b.ga],['得失点差',a.gd,b.gd],['勝点',a.points,b.points],
       ['監督',a.manager,b.manager],['獲得タイトル数',a.titles,b.titles]];
-    var html='<h3>'+a.display+' vs '+b.display+'</h3>'+table(rows);
+    var html='<h3>'+a.display+' vs '+b.display+'</h3>'+table(rows,a.display+'と'+b.display+'のシーズン比較の表（項目：'+rows.map(function(r){return r[0];}).join('・')+'）');
     html+=bars([[a.display+' 勝点',a.points,'#00418e'],[b.display+' 勝点',b.points,'#7fb0e6'],[a.display+' 得点',a.gf,'#177245'],[b.display+' 得点',b.gf,'#7bc79a']]);
     box.innerHTML=html;
   }
@@ -145,12 +145,12 @@
       ['在任期間（換算）',a.tenure_label,b.tenure_label],['獲得タイトル数',a.titles,b.titles],
       ['獲得タイトル',(a.titles_list||[]).join('、')||'—',(b.titles_list||[]).join('、')||'—'],
       ['指揮試合数',a.matches,b.matches],['勝',a.won,b.won],['分',a.drawn,b.drawn],['敗',a.lost,b.lost]];
-    var html='<h3>'+a.name+' vs '+b.name+'</h3>'+table(rows);
+    var html='<h3>'+a.name+' vs '+b.name+'</h3>'+table(rows,a.name+'と'+b.name+'の監督比較の表（項目：'+rows.map(function(r){return r[0];}).join('・')+'）');
     html+='<p class="src-note">勝分敗・試合数はデータに収録がある範囲のみ表示しています（範囲は各監督の成績の集計範囲＝歴代監督ページの「成績の範囲」を参照）。範囲が監督ごとに異なるため勝率の比較は行いません。</p>';
     html+=bars([[a.name+' タイトル',a.titles,'#00418e'],[b.name+' タイトル',b.titles,'#7fb0e6'],[a.name+' 在任月数',a.tenure_months,'#177245'],[b.name+' 在任月数',b.tenure_months,'#7bc79a']]);
     box.innerHTML=html;
   }
-  fetch('compare-data.json').then(function(r){return 掲載データ();}).then(function(j){
+  fetch('compare-data.json').then(function(r){return r.json();}).then(function(j){
     D=j;
     fill('pa',D.players,function(p){return (p.disp||p.name)+'（'+p.kind+'）';});
     fill('pb',D.players,function(p){return (p.disp||p.name)+'（'+p.kind+'）';});
@@ -209,7 +209,7 @@
 <div><p class="foot-h">出典方針・このサイトについて</p><ul>
 <li>掲載する数字には出典名・URLと最終確認日を明記します。</li>
 <li>調べたうえで分からなかった項目は「不明」と明記し、推測で埋めません。</li>
-<li>確度ラベル（A〜Uの5段階）は判定できた主要項目に付けています。「不明」と明記した項目は確度Uに相当しますが、ラベル表示は主要項目のみです。意味は<a href="about.html#certainty-legend">確度ラベルの凡例</a>をご覧ください。</li>
+<li>確度ラベル（A・B・C・D・Uの5段階）は判定できた主要項目に付けています。「不明」と明記した項目は確度Uに相当しますが、ラベル表示は主要項目のみです。意味は<a href="about.html#certainty-legend">確度ラベルの凡例</a>をご覧ください。</li>
 <li><a href="../gamba/about.html">このサイトについて</a></li>
 <li><a href="../gamba/privacy.html">プライバシーポリシー</a></li>
 <li><a href="../credits.html">画像クレジット一覧</a></li></ul></div>
