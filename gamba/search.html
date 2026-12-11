@@ -21,9 +21,9 @@
 <meta name="twitter:title" content="横断検索｜ガンバ分析室">
 <meta name="twitter:description" content="ガンバ大阪の選手・監督・シーズン・試合・大会成績・タイトル詳細・歴史的試合・記事・クラブ記録・ユニフォーム・スタジアム・対戦相手・移籍・背番号・年表を横断検索できます。検索はブラウザ内で動作し外部送信はありません。">
 <meta name="twitter:image" content="https://pitchnote-jp.github.io/assets/og-image.png">
-<link rel="stylesheet" href="../assets/style.css?v=20261212b">
+<link rel="stylesheet" href="../assets/style.css?v=20261212c">
 <style>/* club theme: ガンバ青黒 */:root{--theme:#00418e;--theme-dark:#002a5c;--theme-deep:#05070a;--theme-light:#e8f0fa;--theme-mid:#2563a8;--accent:#111111;--tint:#c7daf2;--tint-strong:#9ec2ee;--tint-muted:#8fb0d8;--line:#dbe2ec;--line-soft:#e8edf3;--bg:#eef1f6;--surface-alt:#f7fafc;--surface-soft:#eef2f7;--badge-bg:#e2e8f0;--shadow-rgb:0,26,58}.site-header{border-bottom-color:#111111}</style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ピッチノート", "item": "https://pitchnote-jp.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "ガンバ分析室", "item": "https://pitchnote-jp.github.io/gamba/index.html"}, {"@type": "ListItem", "position": 3, "name": "横断検索", "item": "https://pitchnote-jp.github.io/gamba/search.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ピッチノート", "item": "https://pitchnote-jp.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ガンバ分析室", "item": "https://pitchnote-jp.github.io/gamba/"}, {"@type": "ListItem", "position": 3, "name": "横断検索", "item": "https://pitchnote-jp.github.io/gamba/search.html"}]}</script>
 </head>
 <body>
 <a class="skip-link" href="#main">本文へスキップ</a>
@@ -46,7 +46,7 @@
 <label>国籍 <select id="snat" aria-label="国籍で絞り込み"><option value="">全て</option></select></label>
 <label>背番号（現所属） <select id="sno" aria-label="背番号で絞り込み"><option value="">全て</option></select></label>
 <span class="meta" id="scount"></span></div>
-<p class="src-note">国籍フィルターは、国籍が収録済みの選手が対象です（歴代選手353名中326名・現所属43名全員）。背番号フィルターは現所属選手のみが対象で、歴代選手の背番号はシーズンによって変わるため対象外です。</p>
+<p class="src-note">国籍フィルターは、国籍が掲載済みの選手が対象です（歴代選手353名中326名・現所属43名全員）。背番号フィルターは現所属選手のみが対象で、歴代選手の背番号はシーズンによって変わるため対象外です。</p>
 <div id="sresults"><div class="empty-note">検索インデックスを読み込んでいます。</div></div>
 <script>
 (function(){
@@ -93,7 +93,7 @@
     if(!shown){box.innerHTML='<div class="empty-note">該当する項目がありません。</div>';}
     count.textContent=hits.length+' 件ヒット'+(hits.length>200?'（先頭200件を表示）':'');
   }
-  fetch('search-index.json').then(function(res){return 収録データ();}).then(function(j){
+  fetch('search-index.json').then(function(res){return 掲載データ();}).then(function(j){
     data=j;
     var types={},years={};
     data.forEach(function(r){types[r.type]=1; (r.years||[]).forEach(function(y){if(y)years[y]=1;});});
@@ -155,7 +155,7 @@
 <li>確度ラベル（A〜Uの5段階）は判定できた主要項目に付けています。「不明」と明記した項目は確度Uに相当しますが、ラベル表示は主要項目のみです。意味は<a href="about.html#certainty-legend">確度ラベルの凡例</a>をご覧ください。</li>
 <li><a href="../gamba/about.html">このサイトについて</a></li>
 <li><a href="../gamba/privacy.html">プライバシーポリシー</a></li>
-<li><a href="../credits.md">画像クレジット一覧</a></li></ul></div>
+<li><a href="../credits.html">画像クレジット一覧</a></li></ul></div>
 </div>
 <p class="small">本サイトは非公式ファンメディアです。ガンバ大阪およびリーグの公式サイトではありません。</p>
 <p class="small foot-checked">掲載データの確認日は項目ごとに異なります。各ページの「出典・確認日」と、順位表など時点依存の数字の時点表記をご覧ください。</p>
