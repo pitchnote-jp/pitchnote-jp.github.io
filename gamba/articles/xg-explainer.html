@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#00418e">
 <link rel="icon" href="../../assets/favicon-gamba.svg" type="image/svg+xml">
 <title>xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由｜ガンバ分析室</title>
-<meta name="description" content="サッカー分析の代表的指標xGの考え方と、使う際の注意点を解説する。 ガンバ大阪の順位・日程・選手・歴史を出典と確認日つきで整理する非公式分析メディアです。">
+<meta name="description" content="サッカー分析の代表的指標xGの考え方と、使う際の注意点を解説する。 xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由に関する数字と出典を、ガンバ分析室（ピッチノート）でまとめています。">
 <link rel="canonical" href="https://pitchnote-jp.github.io/gamba/articles/xg-explainer.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="ピッチノート">
 <meta property="og:title" content="xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由｜ガンバ分析室">
-<meta property="og:description" content="サッカー分析の代表的指標xGの考え方と、使う際の注意点を解説する。 ガンバ大阪の順位・日程・選手・歴史を出典と確認日つきで整理する非公式分析メディアです。">
+<meta property="og:description" content="サッカー分析の代表的指標xGの考え方と、使う際の注意点を解説する。 xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由に関する数字と出典を、ガンバ分析室（ピッチノート）でまとめています。">
 <meta property="og:url" content="https://pitchnote-jp.github.io/gamba/articles/xg-explainer.html">
 <meta property="og:image" content="https://pitchnote-jp.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -19,9 +19,9 @@
 <meta property="og:image:alt" content="ガンバ分析室（ピッチノート）">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由｜ガンバ分析室">
-<meta name="twitter:description" content="サッカー分析の代表的指標xGの考え方と、使う際の注意点を解説する。 ガンバ大阪の順位・日程・選手・歴史を出典と確認日つきで整理する非公式分析メディアです。">
+<meta name="twitter:description" content="サッカー分析の代表的指標xGの考え方と、使う際の注意点を解説する。 xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由に関する数字と出典を、ガンバ分析室（ピッチノート）でまとめています。">
 <meta name="twitter:image" content="https://pitchnote-jp.github.io/assets/og-image.png">
-<link rel="stylesheet" href="../../assets/style.css?v=20261212a">
+<link rel="stylesheet" href="../../assets/style.css?v=20261212b">
 <style>/* club theme: ガンバ青黒 */:root{--theme:#00418e;--theme-dark:#002a5c;--theme-deep:#05070a;--theme-light:#e8f0fa;--theme-mid:#2563a8;--accent:#111111;--tint:#c7daf2;--tint-strong:#9ec2ee;--tint-muted:#8fb0d8;--line:#dbe2ec;--line-soft:#e8edf3;--bg:#eef1f6;--surface-alt:#f7fafc;--surface-soft:#eef2f7;--badge-bg:#e2e8f0;--shadow-rgb:0,26,58}.site-header{border-bottom-color:#111111}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由", "datePublished": "2026-12-05", "author": {"@type": "Organization", "name": "ガンバ分析室"}, "publisher": {"@type": "Organization", "name": "ピッチノート"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ピッチノート", "item": "https://pitchnote-jp.github.io/index.html"}, {"@type": "ListItem", "position": 2, "name": "ガンバ分析室", "item": "https://pitchnote-jp.github.io/gamba/index.html"}, {"@type": "ListItem", "position": 3, "name": "分析記事", "item": "https://pitchnote-jp.github.io/gamba/articles.html"}, {"@type": "ListItem", "position": 4, "name": "xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由", "item": "https://pitchnote-jp.github.io/gamba/articles/xg-explainer.html"}]}</script>
@@ -30,13 +30,13 @@
 <a class="skip-link" href="#main">本文へスキップ</a>
 <header class="site-header" id="top"><div class="wrap">
 <div class="header-row">
-<p class="site-name"><a href="../../gamba/index.html">ガンバ分析室</a> <span class="unofficial">非公式ファンメディア（クラブ公式サイトではありません）</span></p>
-<div class="header-actions"><details class="menu-box"><summary class="menu-btn">メニュー（全項目）</summary><nav class="menu-panel" aria-label="全メニュー"><a href="../../gamba/index.html">今日のガンバ</a><a href="../../gamba/schedule.html">順位・日程</a><a href="../../gamba/watch-tickets.html">アクセス・観戦</a><a href="../../gamba/players.html">選手・編成</a><a href="../../gamba/search.html">検索</a><a href="../../gamba/academy.html">育成</a><a href="../../gamba/history.html">タイトル・歴史</a><a href="../../gamba/supporters.html">応援・地域</a><a href="../../gamba/articles.html" aria-current="page">データ記事</a><a href="../../gamba/about.html">このサイトについて</a></nav></details><a class="header-search" href="../../gamba/search.html"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="11" y1="11" x2="15" y2="15" stroke="currentColor" stroke-width="2"/></svg>検索</a></div>
+<p class="site-name"><a href="../../gamba/">ガンバ分析室</a> <span class="unofficial">非公式ファンメディア（クラブ公式サイトではありません）</span></p>
+<div class="header-actions"><details class="menu-box"><summary class="menu-btn">メニュー（全項目）</summary><nav class="menu-panel" aria-label="全メニュー"><a href="../../gamba/">今日のガンバ</a><a href="../../gamba/schedule.html">順位・日程</a><a href="../../gamba/watch-tickets.html">アクセス・観戦</a><a href="../../gamba/players.html">選手・編成</a><a href="../../gamba/search.html">検索</a><a href="../../gamba/academy.html">育成</a><a href="../../gamba/history.html">タイトル・歴史</a><a href="../../gamba/supporters.html">応援・地域</a><a href="../../gamba/articles.html" aria-current="page">データ記事</a><a href="../../gamba/about.html">このサイトについて</a></nav></details><a class="header-search" href="../../gamba/search.html"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/><line x1="11" y1="11" x2="15" y2="15" stroke="currentColor" stroke-width="2"/></svg>検索</a></div>
 </div>
 <nav class="gnav" aria-label="クラブ内ナビ"><a href="../../gamba/schedule.html">順位・日程</a><a href="../../gamba/watch-tickets.html">アクセス・観戦</a><a href="../../gamba/players.html">選手・編成</a><a href="../../gamba/articles.html" aria-current="page">データ記事</a><a href="../../gamba/history.html">タイトル・歴史</a></nav>
 </div></header>
 <main class="wrap" id="main">
-<nav class="breadcrumb" aria-label="パンくず"><a href="../../index.html">ピッチノート</a><span class="sep">›</span><a href="../../gamba/index.html">ガンバ分析室</a><span class="sep">›</span><a href="../../gamba/articles.html">分析記事</a><span class="sep">›</span>xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由</nav>
+<nav class="breadcrumb" aria-label="パンくず"><a href="../../">ピッチノート</a><span class="sep">›</span><a href="../../gamba/">ガンバ分析室</a><span class="sep">›</span><a href="../../gamba/articles.html">分析記事</a><span class="sep">›</span>xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由</nav>
 <h1>xG（ゴール期待値）とは何か。使える場所と、鵜呑みにできない理由</h1>
 <p class="meta"><span class="cat-badge">指標解説</span> 2026-12-05</p>
 <div class="tag-list"><span class="tag">xG</span><span class="tag">指標</span></div>
@@ -52,7 +52,7 @@
   <h2 id="sec-2">使うときの注意点</h2>
   <ul class="tight">
     <li><strong>モデルが違えば値も違う</strong>：xGは公式記録ではなく、各データ会社の独自モデルです。Football LABのxGと海外サイトのxGを同じ表に混ぜてはいけません。本サイトでは、使う場合は算出元を必ず明記します。</li>
-    <li><strong>無料で取れる範囲に限りがある</strong>：JリーグのxGは、Football LABやOddAlerts、TACTIX（xPts）などで部分的に参照できます。一方、長年使われてきたFBrefでは、2026年1月にデータ提供元との契約終了に伴いxG等の高度指標が削除されました（本サイトの情報源カタログで確認）。</li>
+    <li><strong>無料で取れる範囲に限りがある</strong>：JリーグのxGは、Football LABやOddAlerts、TACTIX（xPts）などで部分的に参照できます。一方、長年使われてきたFBrefでは、2026年1月にデータ提供元との契約満了に伴いxG等の高度指標が削除されました（本サイトの情報源カタログで確認）。</li>
     <li><strong>1試合のxGで断定しない</strong>：標本が小さいとブレが大きい指標です。複数試合の合計で傾向を見るのが基本です。</li>
   </ul>
   <p class="src-note">出典：Football LAB、OddAlerts（J-League xG）、TACTIX（xPts）、TheStatsAPI（FBrefの高度指標削除の経緯の整理）（確認日：2026-12-07）</p>
@@ -69,13 +69,13 @@
 </article>
 
 <h2 class="plain">この記事の数字の出どころ</h2><ul class="tight"><li><a href="../tactics.html">戦術分析</a></li></ul>
-<h2>出典・検証メモ</h2><ul class="tight"><li><a href="https://www.oddalerts.com/xg/j-league" rel="noopener">OddAlerts（J-League xG）</a></li><li><a href="https://tactix.football/xpts/j1-league" rel="noopener">TACTIX（xPts J1 League）</a></li><li><a href="https://www.football-lab.jp/" rel="noopener">Football LAB</a></li><li><a href="https://www.thestatsapi.com/blog/best-football-statistics-websites" rel="noopener">TheStatsAPI（Best Football Stats Websites 2026：FBrefの高度指標削除の経緯）</a></li></ul><p><strong>確認した事実：</strong>本文の「FBrefでは2026年1月にデータ提供元との契約終了に伴いxG等の高度指標が削除された」は複数資料で裏付けられる：2026年1月20日にSports Referenceが、提供元（Stats Perform/Opta）との契約終了によりxG・xA・PSxG等の高度指標を削除したと公表した経緯と一致。xGの定義・モデル依存性に関する一般解説部分も標準的な説明と整合。2026-12-07に追記した「本サイトの収録データにxGの数値は含まれていない」は、data/ 配下の試合・選手データにxGフィールドが存在しないことを確認したうえでの記述（本サイトはxG実数値を収録・掲載していない）。出典注記（src-note）を新設し、既存の出典エントリー（Football LAB、OddAlerts、TACTIX、TheStatsAPI）に対応づけた。新しい引用は追加していない。</p><p><strong>出典との差異：</strong>2026-12-07修正：旧稿は出典注記（src-note）がなく、考察と定義の分離もなかったため、src-noteと「定義（事実）と読み解き（考察）の分け方」節を追加した。事実主張の変更・削除はなし。</p><p class="src-note">出典確認日：2026-12-07</p>
+<h2>出典・検証メモ</h2><ul class="tight"><li><a href="https://www.oddalerts.com/xg/j-league" rel="noopener">OddAlerts（J-League xG）</a></li><li><a href="https://tactix.football/xpts/j1-league" rel="noopener">TACTIX（xPts J1 League）</a></li><li><a href="https://www.football-lab.jp/" rel="noopener">Football LAB</a></li><li><a href="https://www.thestatsapi.com/blog/best-football-statistics-websites" rel="noopener">TheStatsAPI（Best Football Stats Websites 2026：FBrefの高度指標削除の経緯）</a></li></ul><p><strong>確認した事実：</strong>本文の「FBrefでは2026年1月にデータ提供元との契約満了に伴いxG等の高度指標が削除された」は複数資料で裏付けられる：2026年1月20日にSports Referenceが、提供元（Stats Perform/Opta）との契約満了によりxG・xA・PSxG等の高度指標を削除したと公表した経緯と一致。xGの定義・モデル依存性に関する一般解説部分も標準的な説明と整合。2026-12-07に追記した「本サイトの収録データにxGの数値は含まれていない」は、data/ 配下の試合・選手データにxGフィールドが存在しないことを確認したうえでの記述（本サイトはxG実数値を収録・掲載していない）。出典注記（src-note）を新設し、既存の出典エントリー（Football LAB、OddAlerts、TACTIX、TheStatsAPI）に対応づけた。新しい引用は追加していない。</p><p><strong>出典との差異：</strong>2026-12-07修正：旧稿は出典注記（src-note）がなく、考察と定義の分離もなかったため、src-noteと「定義（事実）と読み解き（考察）の分け方」節を追加した。事実主張の変更・削除はなし。</p><p class="src-note">出典確認日：2026-12-07</p>
 <p><a href="../articles.html">記事一覧に戻る</a></p>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
-<div><h2 class="foot-h">クラブ内メニュー</h2><ul>
-<li><a href="../../gamba/index.html">今日のガンバ</a></li>
+<div><p class="foot-h">クラブ内メニュー</p><ul>
+<li><a href="../../gamba/">今日のガンバ</a></li>
 <li><a href="../../gamba/schedule.html">順位・日程</a></li>
 <li><a href="../../gamba/watch-tickets.html">アクセス・観戦</a></li>
 <li><a href="../../gamba/players.html">選手・編成</a></li>
@@ -84,34 +84,35 @@
 <li><a href="../../gamba/history.html">タイトル・歴史</a></li>
 <li><a href="../../gamba/supporters.html">応援・地域</a></li>
 <li><a href="../../gamba/articles.html">データ記事</a></li></ul></div>
-<div><h2 class="foot-h">他のクラブ（ピッチノート）</h2><ul>
-<li><a href="../../index.html">ピッチノート（ハブ）へ戻る</a></li>
-<li><a href="../../cerezo/index.html">セレッソ分析室</a></li>
-<li><a href="../../urawa/index.html">浦和分析室</a></li>
-<li><a href="../../kashima/index.html">鹿島分析室</a></li>
-<li><a href="../../kawasaki/index.html">川崎分析室</a></li>
-<li><a href="../../yokohama-fm/index.html">横浜FM分析室</a></li>
-<li><a href="../../nagoya/index.html">名古屋分析室</a></li>
-<li><a href="../../vissel/index.html">ヴィッセル分析室</a></li>
-<li><a href="../../hiroshima/index.html">広島分析室</a></li>
-<li><a href="../../fc-tokyo/index.html">FC東京分析室</a></li>
-<li><a href="../../kashiwa/index.html">柏分析室</a></li>
-<li><a href="../../shimizu/index.html">清水分析室</a></li>
-<li><a href="../../machida/index.html">町田分析室</a></li>
-<li><a href="../../kyoto/index.html">京都分析室</a></li>
-<li><a href="../../okayama/index.html">岡山分析室</a></li>
-<li><a href="../../verdy/index.html">東京V分析室</a></li>
-<li><a href="../../fukuoka/index.html">福岡分析室</a></li>
-<li><a href="../../jef/index.html">千葉分析室</a></li>
-<li><a href="../../mito/index.html">水戸分析室</a></li>
-<li><a href="../../nagasaki/index.html">長崎分析室</a></li>
+<div><p class="foot-h">他のクラブ（ピッチノート）</p><ul>
+<li><a href="../../">ピッチノート（ハブ）へ戻る</a></li>
+<li><a href="../../cerezo/">セレッソ分析室</a></li>
+<li><a href="../../urawa/">浦和分析室</a></li>
+<li><a href="../../kashima/">鹿島分析室</a></li>
+<li><a href="../../kawasaki/">川崎分析室</a></li>
+<li><a href="../../yokohama-fm/">横浜FM分析室</a></li>
+<li><a href="../../nagoya/">名古屋分析室</a></li>
+<li><a href="../../vissel/">ヴィッセル分析室</a></li>
+<li><a href="../../hiroshima/">広島分析室</a></li>
+<li><a href="../../fc-tokyo/">FC東京分析室</a></li>
+<li><a href="../../kashiwa/">柏分析室</a></li>
+<li><a href="../../shimizu/">清水分析室</a></li>
+<li><a href="../../machida/">町田分析室</a></li>
+<li><a href="../../kyoto/">京都分析室</a></li>
+<li><a href="../../okayama/">岡山分析室</a></li>
+<li><a href="../../verdy/">東京V分析室</a></li>
+<li><a href="../../fukuoka/">福岡分析室</a></li>
+<li><a href="../../jef/">千葉分析室</a></li>
+<li><a href="../../mito/">水戸分析室</a></li>
+<li><a href="../../nagasaki/">長崎分析室</a></li>
 </ul></div>
-<div><h2 class="foot-h">出典方針・このサイトについて</h2><ul>
+<div><p class="foot-h">出典方針・このサイトについて</p><ul>
 <li>掲載する数字には出典名・URLと最終確認日を明記します。</li>
 <li>調べたうえで分からなかった項目は「不明」と明記し、推測で埋めません。</li>
 <li>確度ラベル（A〜Uの5段階）は判定できた主要項目に付けています。「不明」と明記した項目は確度Uに相当しますが、ラベル表示は主要項目のみです。意味は<a href="../../gamba/about.html#certainty-legend">確度ラベルの凡例</a>をご覧ください。</li>
 <li><a href="../../gamba/about.html">このサイトについて</a></li>
-<li><a href="../../gamba/privacy.html">プライバシーポリシー</a></li></ul></div>
+<li><a href="../../gamba/privacy.html">プライバシーポリシー</a></li>
+<li><a href="../../credits.md">画像クレジット一覧</a></li></ul></div>
 </div>
 <p class="small">本サイトは非公式ファンメディアです。ガンバ大阪およびリーグの公式サイトではありません。</p>
 <p class="small foot-checked">掲載データの確認日は項目ごとに異なります。各ページの「出典・確認日」と、順位表など時点依存の数字の時点表記をご覧ください。</p>

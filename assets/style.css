@@ -10,8 +10,6 @@
 :root{
   --theme:#00418e; --theme-dark:#002a5c; --theme-deep:#001a3a; --theme-light:#e8f0fa;
   --theme-mid:#2563a8; --accent:#c9a227;
-  --blue:var(--theme); --blue-dark:var(--theme-dark); --blue-deep:var(--theme-deep);
-  --blue-light:var(--theme-light); --blue-mid:var(--theme-mid); --gold:var(--accent);
   --tint:#c7daf2; --tint-strong:#9ec2ee; --tint-muted:#8fb0d8;
   --ink:#141a22; --ink-2:#4b5563; --ink-3:#5f6672;
   --line:#dbe2ec; --line-soft:#e8edf3; --bg:#eef1f6; --card:#ffffff;
@@ -32,7 +30,7 @@ a{color:var(--theme);text-decoration:none}
 a:hover{text-decoration:underline}
 img{max-width:100%}
 .wrap{max-width:1100px;margin:0 auto;padding:0 14px 48px}
-.num,.kpi .v,.score,.stat-num{font-variant-numeric:tabular-nums}
+.num,.kpi .v,.score{font-variant-numeric:tabular-nums}
 .small{font-size:12.5px;color:var(--ink-2)} .meta{font-size:12.5px;color:var(--ink-2)}
 .lead{font-size:16.5px;line-height:1.85}
 h1{font-size:24px;line-height:1.4;margin:20px 0 10px;letter-spacing:.01em}
@@ -44,12 +42,8 @@ ul.tight li{margin:4px 0}
 /* ---- header ---- */
 .site-header{background:linear-gradient(180deg,var(--theme-deep),var(--theme-dark));color:#fff;border-bottom:4px solid var(--theme)}
 .site-header .wrap{padding:14px 14px 0}
-.header-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
-.network-name{font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--tint-strong);text-transform:uppercase}
-.network-name::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px}
 .site-name{font-size:24px;font-weight:800;margin:0;line-height:1.2}
 .site-name a{color:#fff}.site-name a:hover{text-decoration:none;opacity:.9}
-.site-tag{font-size:12.5px;color:var(--tint);margin:2px 0 0}
 .unofficial{display:inline-block;font-size:12px;color:var(--tint);background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:2px 10px;margin-top:8px}
 /* club nav: tab-like, horizontally scrollable on mobile */
 nav.gnav{display:flex;gap:4px;margin-top:12px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
@@ -76,12 +70,11 @@ main select{min-height:44px;font-size:16px;padding:6px 10px;border:1px solid var
 @media(max-width:719px){
 .site-header .wrap{padding-top:10px}
 .site-name{font-size:21px}
-.site-tag{display:none}
 .unofficial{margin-top:6px}
 .header-actions{margin-top:8px}
 nav.gnav{margin-top:8px;padding-right:20px;-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,#000 90%,transparent 100%)}
 }
-@media(min-width:720px){.grid-2{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:repeat(3,1fr)} h1{font-size:28px} .site-name{font-size:28px}}
+@media(min-width:720px){.grid-2{grid-template-columns:1fr 1fr}h1{font-size:28px} .site-name{font-size:28px}}
 .hero{background:linear-gradient(135deg,var(--theme-dark),var(--theme));color:#fff;border-radius:var(--radius);padding:20px;margin:16px 0;box-shadow:var(--shadow)}
 .hero h1{color:#fff;margin-top:0}.hero a{color:var(--tint);text-decoration:underline}
 .hero .meta,.hero .small{color:var(--tint)}
@@ -129,7 +122,6 @@ tr.self td:first-child{box-shadow:inset 4px 0 0 var(--accent)}
 .label-B{background:var(--theme-light);color:var(--theme-dark);border:1px solid var(--theme-mid)}
 .label-C{background:#e6e9ee;color:var(--ink-2)}
 .label-D{background:#fef3c7;color:#92400e;border:1px solid #fcd34d}
-.win{color:var(--win);font-weight:800}.loss{color:var(--loss);font-weight:800}.draw{color:var(--draw);font-weight:800}
 /* ---- player cards ---- */
 .player-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
 @media(min-width:720px){.player-grid{grid-template-columns:repeat(3,1fr)}}
@@ -426,8 +418,6 @@ nav.gnav a[aria-current="page"]{color:var(--theme-dark);background:var(--theme-l
 .standings-context p{font-size:16px}
 .match-lead{border:2px solid var(--theme);border-radius:var(--radius);padding:4px 16px 10px;margin:14px 0;background:var(--card)}
 .match-lead .lead-importance{font-weight:800;font-size:16.5px}
-.hub-cta a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1.5px solid var(--theme);border-radius:8px;font-weight:800;background:var(--theme);color:#fff}
-.hub-cta a:hover{text-decoration:none;opacity:.92}
 @media(max-width:380px){.site-name{font-size:19px}}
 
 /* ---- 2026-12-12 見た目監査対応: 全クラブ白ヘッダー系に統一 ----
@@ -438,6 +428,8 @@ nav.gnav a[aria-current="page"]{color:var(--theme-dark);background:var(--theme-l
 
 .skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:#111;padding:8px 14px;z-index:99}
 .skip-link:focus{left:8px;top:8px}
-footer h2.foot-h{font-size:13px;margin:14px 0 6px;color:#fff}
+footer .foot-h{font-size:13px;margin:14px 0 6px;color:#fff}
 caption{text-align:left;font-weight:700;padding:6px 8px}
 .date-badge{display:inline-block;background:var(--theme,#334155);color:#fff;border-radius:4px;padding:1px 8px;margin-right:8px;font-size:12px;font-weight:800}
+
+.site-header{border-bottom:6px solid var(--accent,var(--theme))}
