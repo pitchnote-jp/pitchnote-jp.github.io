@@ -324,7 +324,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 42,
+   "apps": 43,
    "assists": 8,
    "disp": "イッサム・ジェバリ",
    "goals": 12,
@@ -343,10 +343,10 @@
      "season": "2025"
     },
     {
-     "apps": 13,
+     "apps": 14,
      "assists": 3,
      "goals": 5,
-     "minutes": 900,
+     "minutes": 926,
      "season": "2026-27"
     }
    ],
@@ -404,10 +404,10 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 42,
+   "apps": 43,
    "assists": 3,
    "disp": "デニス・ヒュメット",
-   "goals": 10,
+   "goals": 11,
    "id": "cur-hummet-deniz",
    "kind": "現所属",
    "name": "デニス・ヒュメット",
@@ -423,17 +423,17 @@
      "season": "2025"
     },
     {
-     "apps": 13,
+     "apps": 14,
      "assists": 0,
-     "goals": 3,
-     "minutes": 774,
+     "goals": 4,
+     "minutes": 862,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 2,
+   "apps": 3,
    "assists": 0,
    "disp": "フアンペ",
    "goals": 1,
@@ -445,17 +445,17 @@
    "scope_group": "league-recorded",
    "yearly": [
     {
-     "apps": 2,
+     "apps": 3,
      "assists": 0,
      "goals": 1,
-     "minutes": 136,
+     "minutes": 206,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 49,
+   "apps": 50,
    "assists": 1,
    "disp": "一森純",
    "goals": 0,
@@ -474,10 +474,10 @@
      "season": "2025"
     },
     {
-     "apps": 12,
+     "apps": 13,
      "assists": 0,
      "goals": 0,
-     "minutes": 1043,
+     "minutes": 1133,
      "season": "2026-27"
     }
    ],
@@ -535,7 +535,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 52,
+   "apps": 53,
    "assists": 0,
    "disp": "中谷進之介",
    "goals": 3,
@@ -554,17 +554,17 @@
      "season": "2025"
     },
     {
-     "apps": 17,
+     "apps": 18,
      "assists": 0,
      "goals": 1,
-     "minutes": 1530,
+     "minutes": 1620,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 18,
+   "apps": 19,
    "assists": 1,
    "disp": "中野伸哉",
    "goals": 0,
@@ -583,10 +583,10 @@
      "season": "2025"
     },
     {
-     "apps": 11,
+     "apps": 12,
      "assists": 1,
      "goals": 0,
-     "minutes": 503,
+     "minutes": 559,
      "season": "2026-27"
     }
    ],
@@ -644,7 +644,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 28,
+   "apps": 29,
    "assists": 0,
    "disp": "倉田秋",
    "goals": 4,
@@ -663,17 +663,17 @@
      "season": "2025"
     },
     {
-     "apps": 3,
+     "apps": 4,
      "assists": 0,
      "goals": 0,
-     "minutes": 104,
+     "minutes": 106,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 20,
+   "apps": 21,
    "assists": 3,
    "disp": "初瀬亮",
    "goals": 0,
@@ -692,10 +692,10 @@
      "season": "2025"
     },
     {
-     "apps": 15,
+     "apps": 16,
      "assists": 1,
      "goals": 0,
-     "minutes": 1037,
+     "minutes": 1071,
      "season": "2026-27"
     }
    ],
@@ -862,7 +862,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 31,
+   "apps": 32,
    "assists": 3,
    "disp": "安部柊斗",
    "goals": 2,
@@ -881,10 +881,10 @@
      "season": "2025"
     },
     {
-     "apps": 16,
+     "apps": 17,
      "assists": 2,
      "goals": 0,
-     "minutes": 1357,
+     "minutes": 1447,
      "season": "2026-27"
     }
    ],
@@ -927,7 +927,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 48,
+   "apps": 49,
    "assists": 4,
    "disp": "山下諒也",
    "goals": 7,
@@ -946,10 +946,10 @@
      "season": "2025"
     },
     {
-     "apps": 14,
+     "apps": 15,
      "assists": 3,
      "goals": 0,
-     "minutes": 1254,
+     "minutes": 1344,
      "season": "2026-27"
     }
    ],
@@ -978,7 +978,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 38,
+   "apps": 39,
    "assists": 2,
    "disp": "岸本武流",
    "goals": 4,
@@ -997,10 +997,10 @@
      "season": "2025"
     },
     {
-     "apps": 14,
+     "apps": 15,
      "assists": 2,
      "goals": 0,
-     "minutes": 908,
+     "minutes": 934,
      "season": "2026-27"
     }
    ],
@@ -1124,7 +1124,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 4,
+   "apps": 5,
    "assists": 0,
    "disp": "池谷銀姿郎",
    "goals": 0,
@@ -1136,17 +1136,17 @@
    "scope_group": "league-recorded",
    "yearly": [
     {
-     "apps": 4,
+     "apps": 5,
      "assists": 0,
      "goals": 0,
-     "minutes": 253,
+     "minutes": 343,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 1,
+   "apps": 2,
    "assists": 0,
    "disp": "當野泰生",
    "goals": 0,
@@ -1158,10 +1158,10 @@
    "scope_group": "league-recorded",
    "yearly": [
     {
-     "apps": 1,
+     "apps": 2,
      "assists": 0,
      "goals": 0,
-     "minutes": 6,
+     "minutes": 70,
      "season": "2026-27"
     }
    ],
@@ -1248,7 +1248,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 7,
+   "apps": 8,
    "assists": 0,
    "disp": "藤原奏哉",
    "goals": 0,
@@ -1260,10 +1260,10 @@
    "scope_group": "league-recorded",
    "yearly": [
     {
-     "apps": 7,
+     "apps": 8,
      "assists": 0,
      "goals": 0,
-     "minutes": 569,
+     "minutes": 659,
      "season": "2026-27"
     }
    ],
@@ -1336,7 +1336,7 @@
    "years_label": "2026-27"
   },
   {
-   "apps": 40,
+   "apps": 41,
    "assists": 0,
    "disp": "鈴木徳真",
    "goals": 0,
@@ -1355,17 +1355,17 @@
      "season": "2025"
     },
     {
-     "apps": 7,
+     "apps": 8,
      "assists": 0,
      "goals": 0,
-     "minutes": 416,
+     "minutes": 436,
      "season": "2026-27"
     }
    ],
    "years_label": "2026-27"
   },
   {
-   "apps": 23,
+   "apps": 24,
    "assists": 2,
    "disp": "食野亮太郎",
    "goals": 2,
@@ -1384,10 +1384,10 @@
      "season": "2025"
     },
     {
-     "apps": 14,
+     "apps": 15,
      "assists": 0,
      "goals": 2,
-     "minutes": 749,
+     "minutes": 813,
      "season": "2026-27"
     }
    ],
@@ -6487,18 +6487,18 @@
    "display": "2026-27",
    "drawn": 7,
    "ga": 26,
-   "gd": -8,
-   "gf": 18,
+   "gd": -7,
+   "gf": 19,
    "id": "2026-27",
    "league": "J1",
    "lost": 7,
    "manager": "明神智和",
-   "played": 17,
-   "points": 16,
-   "position": 18,
+   "played": 18,
+   "points": 19,
+   "position": 14,
    "titles": 0,
    "titles_list": [],
-   "won": 3
+   "won": 4
   }
  ]
 }
