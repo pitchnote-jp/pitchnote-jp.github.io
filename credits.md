@@ -95,7 +95,7 @@
 - usami-2011.jpg（2011練習着・参考）：原ページ https://commons.wikimedia.org/wiki/File:Takashi_Usami_-_2011_-_2.jpg ／著作者 TAKA@P.P.R.S／CC BY-SA 2.0／期限なし／公開可否：可
 - nabisco-2007.jpg（2007カップ戦ホーム）：原ページ https://commons.wikimedia.org/wiki/File:Nabisco_Final_2007_G.Osaka.JPG ／著作者 Waka77／CC0 1.0（権利放棄、改変・商用とも自由）／期限なし／公開可否：可
 
-## 選手・スタジアム写真の権利確認記録（2026-12-07 サポーター監査フェーズ4追加分）
+## 選手・スタジアム写真の権利確認記録（2026-12-07追加分）
 
 以下の9枚は、2026-12-07に Wikimedia Commons の各ファイルページで著作者・ライセンス・撮影日を確認し、表示用に幅1280px以下への縮小とJPEG再圧縮のみを行って掲載したものです（内容の改変なし。切り抜き済みと明記された原ファイルは、原ファイルの状態のまま使用）。
 
