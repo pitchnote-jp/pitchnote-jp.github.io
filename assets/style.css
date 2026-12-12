@@ -455,3 +455,6 @@ caption{text-align:left;font-weight:700;padding:6px 8px}
   .table-wrap{overflow:visible!important}
 }
 .opp-agg{font-weight:700}
+
+/* 第6周: ハブ検索入力（狭幅ではみ出さない） */
+.hub-search-input{width:min(100%,420px);padding:8px;box-sizing:border-box}
