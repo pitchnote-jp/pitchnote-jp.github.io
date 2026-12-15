@@ -21,7 +21,7 @@
 <meta name="twitter:title" content="比較｜選手・シーズン・監督｜ガンバ分析室">
 <meta name="twitter:description" content="ガンバ大阪の選手同士・シーズン同士・監督同士を、本サイトに収録されているデータの範囲で表とグラフで比較できます。 比較に関する数字と出典を、ガンバ分析室（ピッチノート）でまとめています。">
 <meta name="twitter:image" content="https://pitchnote-jp.github.io/assets/og-image.png">
-<link rel="stylesheet" href="../assets/style.css?v=20261212e">
+<link rel="stylesheet" href="../assets/style.css?v=20261212f">
 <style>/* club theme: ガンバ青黒 */:root{--theme:#00418e;--theme-dark:#002a5c;--theme-deep:#05070a;--theme-light:#e8f0fa;--theme-mid:#2563a8;--accent:#111111;--tint:#c7daf2;--tint-strong:#9ec2ee;--tint-muted:#8fb0d8;--line:#dbe2ec;--line-soft:#e8edf3;--bg:#eef1f6;--surface-alt:#f7fafc;--surface-soft:#eef2f7;--badge-bg:#e2e8f0;--shadow-rgb:0,26,58}.site-header{border-bottom-color:#111111}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ピッチノート", "item": "https://pitchnote-jp.github.io/"}, {"@type": "ListItem", "position": 2, "name": "ガンバ分析室", "item": "https://pitchnote-jp.github.io/gamba/"}, {"@type": "ListItem", "position": 3, "name": "比較", "item": "https://pitchnote-jp.github.io/gamba/compare.html"}]}</script>
 </head>
@@ -104,7 +104,7 @@
     var seasons={}, order=[];
     [a,b].forEach(function(p){p.yearly.forEach(function(y){if(!(y.season in seasons)){seasons[y.season]={};order.push(y.season);} seasons[y.season][p.name]=y;});});
     if(order.length){
-      var yr='<div class="table-wrap"><table><caption class="visually-hidden">年度別出場・得点の表（列：シーズン・'+a.name+'・'+b.name+'）</caption><thead><tr><th scope="col">シーズン</th><th scope="col" colspan="2">'+a.name+'（出場／得点）</th><th scope="col" colspan="2">'+b.name+'（出場／得点）</th></tr></thead><tbody>';
+      var yr='<p class="scroll-hint">※ この表は左右にスクロールできます。</p><div class="table-wrap"><table><caption class="visually-hidden">年度別出場・得点の表（列：シーズン・'+a.name+'・'+b.name+'）</caption><thead><tr><th scope="col">シーズン</th><th scope="col" colspan="2">'+a.name+'（出場／得点）</th><th scope="col" colspan="2">'+b.name+'（出場／得点）</th></tr></thead><tbody>';
       order.sort().forEach(function(sn){var x=seasons[sn][a.name]||{}, y=seasons[sn][b.name]||{};
         yr+='<tr><td>'+sn+'</td><td class="num">'+esc(x.apps)+'</td><td class="num">'+esc(x.goals)+'</td><td class="num">'+esc(y.apps)+'</td><td class="num">'+esc(y.goals)+'</td></tr>';});
       html+=yr+'</tbody></table></div>';
@@ -120,7 +120,7 @@
     var p=(D.selfPlayers||[])[+sel('selfp').value], box=sel('selfout');
     if(!p){box.innerHTML='';return;}
     if(!p.yearly||!p.yearly.length){box.innerHTML='<div class="empty-note">この選手には年度別成績データがありません（通算値のみ収録）。</div>';return;}
-    var html='<h3>'+p.name+' の年度別成績</h3><div class="table-wrap"><table><caption class="visually-hidden">'+p.name+'の年度別成績の表（列：シーズン・出場・得点・アシスト・出場時間）</caption><thead><tr><th scope="col">シーズン</th><th scope="col" class="num">出場</th><th scope="col" class="num">得点</th><th scope="col" class="num">アシスト</th><th scope="col" class="num">出場時間</th></tr></thead><tbody>';
+    var html='<h3>'+p.name+' の年度別成績</h3><p class="scroll-hint">※ この表は左右にスクロールできます。</p><div class="table-wrap"><table><caption class="visually-hidden">'+p.name+'の年度別成績の表（列：シーズン・出場・得点・アシスト・出場時間）</caption><thead><tr><th scope="col">シーズン</th><th scope="col" class="num">出場</th><th scope="col" class="num">得点</th><th scope="col" class="num">アシスト</th><th scope="col" class="num">出場時間</th></tr></thead><tbody>';
     p.yearly.forEach(function(y){html+='<tr><td>'+y.season+'</td><td class="num">'+esc(y.apps)+'</td><td class="num">'+esc(y.goals)+'</td><td class="num">'+esc(y.assists)+'</td><td class="num">'+esc(y.minutes)+'</td></tr>';});
     html+='</tbody></table></div>';
     var pairs=[]; p.yearly.forEach(function(y){if(typeof y.apps==='number')pairs.push([y.season+' 出場',y.apps,'#00418e']); if(typeof y.goals==='number')pairs.push([y.season+' 得点',y.goals,'#177245']);});
@@ -171,7 +171,7 @@
   ['ma','mb'].forEach(function(id){sel(id).addEventListener('change',renderManagers);});
 })();
 </script>
-<div class="source-block"><h3>出典・確認日</h3><ul><li>出典：<a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA" rel="noopener">Wikipedia（日本語）ガンバ大阪</a></li><li>出典：<a href="https://en.wikipedia.org/wiki/Gamba_Osaka" rel="noopener">Wikipedia (English) Gamba Osaka - Honours</a></li><li>出典：<a href="https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0" rel="noopener">Wikipedia（日本語）市立吹田サッカースタジアム</a></li><li>出典：<a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season" rel="noopener">Wikipedia (English) 2026-27 Gamba Osaka season - Staff</a></li><li>出典：<a href="https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC" rel="noopener">Wikipedia（日本語）Template:ガンバ大阪のメンバー（スタッフ）</a></li><li>出典：<a href="https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html" rel="noopener">JFA 天皇杯 チーム紹介 ガンバ大阪</a></li><li>出典：<a href="https://www.jleague.jp/news/article/33905/" rel="noopener">Jリーグ公式 ACL2決勝サマリー（2026年5月17日）</a></li><li>出典：<a href="https://www.gamba-osaka.net/" rel="noopener">ガンバ大阪公式サイト</a></li><li>出典：ピッチノート掲載データ（監督就任日）</li><li>出典確認日：2026-12-12</li></ul><p>出典確認日は各出典の内容を確認した日です。調べたうえで分からなかった項目は「不明」と明記し、推測で埋めていません。</p></div>
+<div class="source-block"><h3>出典・確認日</h3><ul><li>出典：<a href="https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA" rel="noopener">Wikipedia（日本語）ガンバ大阪</a></li><li>出典：<a href="https://en.wikipedia.org/wiki/Gamba_Osaka" rel="noopener">Wikipedia (English) Gamba Osaka - Honours</a></li><li>出典：<a href="https://ja.wikipedia.org/wiki/%E5%B8%82%E7%AB%8B%E5%90%B9%E7%94%B0%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A0" rel="noopener">Wikipedia（日本語）市立吹田サッカースタジアム</a></li><li>出典：<a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_Gamba_Osaka_season" rel="noopener">Wikipedia (English) 2026-27 Gamba Osaka season - Staff</a></li><li>出典：<a href="https://ja.wikipedia.org/wiki/Template:%E3%82%AC%E3%83%B3%E3%83%90%E5%A4%A7%E9%98%AA%E3%81%AE%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC" rel="noopener">Wikipedia（日本語）Template:ガンバ大阪のメンバー（スタッフ）</a></li><li>出典：<a href="https://www.jfa.jp/match/emperorscup_2026/team_detail/17.html" rel="noopener">JFA 天皇杯 チーム紹介 ガンバ大阪</a></li><li>出典：<a href="https://www.jleague.jp/news/article/33905/" rel="noopener">Jリーグ公式 ACL2決勝サマリー（2026年5月17日）</a></li><li>出典：<a href="https://www.gamba-osaka.net/" rel="noopener">ガンバ大阪公式サイト</a></li><li>出典：ピッチノート掲載データ（監督就任日）</li><li>出典確認日：2026-12-14</li></ul><p>出典確認日は各出典の内容を確認した日です。調べたうえで分からなかった項目は「不明」と明記し、推測で埋めていません。</p></div>
 </main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
@@ -180,8 +180,8 @@
 <li><a href="../gamba/schedule.html">順位・日程</a></li>
 <li><a href="../gamba/watch-tickets.html">アクセス・観戦</a></li>
 <li><a href="../gamba/players.html">選手・編成</a></li>
-<li><a href="../gamba/search.html">検索（ガンバ分析室内）</a></li>
-<li><a href="../search.html">全クラブ横断検索</a></li>
+<li><a href="../gamba/search.html">ガンバ内検索</a></li>
+<li><a href="../search.html">全クラブ検索</a></li>
 <li><a href="../gamba/academy.html">育成</a></li>
 <li><a href="../gamba/history.html">タイトル・歴史</a></li>
 <li><a href="../gamba/supporters.html">応援・地域</a></li>
@@ -207,6 +207,46 @@
 <li><a href="../jef/">千葉分析室</a></li>
 <li><a href="../mito/">水戸分析室</a></li>
 <li><a href="../nagasaki/">長崎分析室</a></li>
+<li><a href="../sapporo/">札幌分析室</a></li>
+<li><a href="../hachinohe/">八戸分析室</a></li>
+<li><a href="../sendai/">仙台分析室</a></li>
+<li><a href="../akita/">秋田分析室</a></li>
+<li><a href="../yamagata/">山形分析室</a></li>
+<li><a href="../iwaki/">いわき分析室</a></li>
+<li><a href="../tochigi-city/">栃木シティ分析室</a></li>
+<li><a href="../omiya/">大宮分析室</a></li>
+<li><a href="../yokohama-fc/">横浜FC分析室</a></li>
+<li><a href="../shonan/">湘南分析室</a></li>
+<li><a href="../kofu/">甲府分析室</a></li>
+<li><a href="../niigata/">新潟分析室</a></li>
+<li><a href="../toyama/">富山分析室</a></li>
+<li><a href="../iwata/">磐田分析室</a></li>
+<li><a href="../fujieda/">藤枝分析室</a></li>
+<li><a href="../tokushima/">徳島分析室</a></li>
+<li><a href="../imabari/">今治分析室</a></li>
+<li><a href="../tosu/">鳥栖分析室</a></li>
+<li><a href="../oita/">大分分析室</a></li>
+<li><a href="../miyazaki/">宮崎分析室</a></li>
+<li><a href="../fukushima/">福島分析室</a></li>
+<li><a href="../tochigi-sc/">栃木SC分析室</a></li>
+<li><a href="../gunma/">群馬分析室</a></li>
+<li><a href="../sagamihara/">相模原分析室</a></li>
+<li><a href="../matsumoto/">松本分析室</a></li>
+<li><a href="../nagano/">長野分析室</a></li>
+<li><a href="../kanazawa/">金沢分析室</a></li>
+<li><a href="../gifu/">岐阜分析室</a></li>
+<li><a href="../shiga/">滋賀分析室</a></li>
+<li><a href="../fc-osaka/">FC大阪分析室</a></li>
+<li><a href="../nara/">奈良分析室</a></li>
+<li><a href="../tottori/">鳥取分析室</a></li>
+<li><a href="../yamaguchi/">山口分析室</a></li>
+<li><a href="../sanuki/">讃岐分析室</a></li>
+<li><a href="../ehime/">愛媛分析室</a></li>
+<li><a href="../kochi/">高知分析室</a></li>
+<li><a href="../kitakyushu/">北九州分析室</a></li>
+<li><a href="../kumamoto/">熊本分析室</a></li>
+<li><a href="../kagoshima/">鹿児島分析室</a></li>
+<li><a href="../ryukyu/">琉球分析室</a></li>
 </ul></div>
 <div><p class="foot-h">出典方針・このサイトについて</p><ul>
 <li>掲載する数字には出典名・URLと最終確認日を明記します。</li>
@@ -218,7 +258,7 @@
 </div>
 <p class="small">本サイトは非公式ファンメディアです。ガンバ大阪およびリーグの公式サイトではありません。</p>
 <p class="small foot-checked">掲載データの確認日は項目ごとに異なります。各ページの「出典・確認日」と、順位表など時点依存の数字の時点表記をご覧ください。</p>
-<p class="small">各ページの最終更新日はサイトマップ（sitemap.xml）の lastmod に、実変更があった日をページ単位で申告しています。</p>
+<p class="small">各ページの最終更新日は、内容に実変更があった日をページごとに申告しています。</p>
 <p class="small">© ガンバ分析室（ピッチノート／非公式ファンメディア）</p>
 </div></footer>
 <a class="to-top" href="#top">↑ 先頭へ戻る</a>
@@ -267,7 +307,7 @@ function replaceTicketElements(main,label){
      &&!/入場|開門|プレゼント|来場者/.test(t)){
    el.textContent=label;}});}
 function replaceTextNodes(fn){
- var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);var nodes=[];
+ var _root=document.querySelector('main')||document.body;var w=document.createTreeWalker(_root,NodeFilter.SHOW_TEXT);var nodes=[];
  while(w.nextNode())nodes.push(w.currentNode);
  nodes.forEach(function(t){
   if(!t.parentNode||t.parentNode.tagName==='SCRIPT'||t.parentNode.tagName==='STYLE')return;
