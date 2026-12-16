@@ -7478,7 +7478,7 @@
   "nat": "",
   "no": "",
   "pos": "",
-  "text": "2026-27 J1 明神智和 中谷進之介 イッサム・ジェバリ、一森純 秋春制の初年度シーズン。2026年12月12日時点で18試合を消化し暫定14位（進行中。第19節の残り7試合は12月13日開催）。 2026-27",
+  "text": "2026-27 J1 明神智和 中谷進之介 イッサム・ジェバリ、一森純 秋春制の初年度シーズン。2026年12月16日時点で19試合を消化し13位（進行中。第16節延期分・柏戦1-0で2連勝）。 2026-27",
   "title": "2026-27シーズン",
   "type": "シーズン",
   "url": "gamba/season-2026-27.html",
@@ -30209,6 +30209,342 @@
   ]
  },
  {
+  "date": "None vs 三菱",
+  "kana": "Mitsubishi Heavy Industries",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "三菱重工 Mitsubishi Heavy Industries 天皇杯 1985 1985年 試合日 None vs 三菱",
+  "title": "None vs 三菱重工（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1985-86.html#matches",
+  "years": [
+   "1985"
+  ]
+ },
+ {
+  "date": "1991-12-15",
+  "kana": "Mitsubishi Motors",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "三菱自動車 Mitsubishi Motors 天皇杯 尼崎（会場名不明） 1991 1991年 試合日 1991-12-15",
+  "title": "1991-12-15 vs 三菱自動車（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1990-91.html#matches",
+  "years": [
+   "1991"
+  ]
+ },
+ {
+  "date": "1992-10-11",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 神戸総合運動公園ユニバー記念競技場 美濃部直彦 1992 1992年 試合日 1992-10-11",
+  "title": "1992-10-11 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1992.html#matches",
+  "years": [
+   "1992"
+  ]
+ },
+ {
+  "date": "1994-07-30",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 万博記念競技場 1994 1994年 試合日 1994-07-30",
+  "title": "1994-07-30 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1994.html#matches",
+  "years": [
+   "1994"
+  ]
+ },
+ {
+  "date": "1995-12-17",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds 天皇杯 1995 1995年 試合日 1995-12-17",
+  "title": "1995-12-17 vs 浦和レッズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1995.html#matches",
+  "years": [
+   "1995"
+  ]
+ },
+ {
+  "date": "1996-08-17",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 万博記念競技場 1996 1996年 試合日 1996-08-17",
+  "title": "1996-08-17 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1996.html#matches",
+  "years": [
+   "1996"
+  ]
+ },
+ {
+  "date": "1996-08-21",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 浦和市駒場スタジアム 1996 1996年 試合日 1996-08-21",
+  "title": "1996-08-21 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1996.html#matches",
+  "years": [
+   "1996"
+  ]
+ },
+ {
+  "date": "1997-12-20",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds 天皇杯 鳥取（会場名不明） 1997 1997年 試合日 1997-12-20",
+  "title": "1997-12-20 vs 浦和レッズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1997.html#matches",
+  "years": [
+   "1997"
+  ]
+ },
+ {
+  "date": "2001-06-13",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 万博記念競技場 二川孝広 2001 2001年 試合日 2001-06-13",
+  "title": "2001-06-13 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-2001.html#matches",
+  "years": [
+   "2001"
+  ]
+ },
+ {
+  "date": "2001-06-20",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 浦和市駒場スタジアム 2001 2001年 試合日 2001-06-20",
+  "title": "2001-06-20 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-2001.html#matches",
+  "years": [
+   "2001"
+  ]
+ },
+ {
+  "date": "2002-10-02",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 万博記念競技場 マグロン、マグロン 2002 2002年 試合日 2002-10-02",
+  "title": "2002-10-02 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-2002.html#matches",
+  "years": [
+   "2002"
+  ]
+ },
+ {
+  "date": "2010-12-25",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds 天皇杯 万博記念競技場 遠藤保仁、宇佐美貴史 2010 2010年 試合日 2010-12-25",
+  "title": "2010-12-25 vs 浦和レッズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-2010.html#matches",
+  "years": [
+   "2010"
+  ]
+ },
+ {
+  "date": "2011-10-09",
+  "kana": "Urawa Reds",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "浦和レッズ Urawa Reds リーグカップ 埼玉スタジアム2002 大塚翔平 2011 2011年 試合日 2011-10-09",
+  "title": "2011-10-09 vs 浦和レッズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-2011.html#matches",
+  "years": [
+   "2011"
+  ]
+ },
+ {
+  "date": "1992-10-07",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers リーグカップ 西京極 草木克洋、梶野智 1992 1992年 試合日 1992-10-07",
+  "title": "1992-10-07 vs 鹿島アントラーズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1992.html#matches",
+  "years": [
+   "1992"
+  ]
+ },
+ {
+  "date": "1993-09-25",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers リーグカップ 神戸総合運動公園ユニバー記念競技場 1993 1993年 試合日 1993-09-25",
+  "title": "1993-09-25 vs 鹿島アントラーズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1993.html#matches",
+  "years": [
+   "1993"
+  ]
+ },
+ {
+  "date": "1997-12-23",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers 天皇杯 浦和市駒場スタジアム 1997 1997年 試合日 1997-12-23",
+  "title": "1997-12-23 vs 鹿島アントラーズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-1997.html#matches",
+  "years": [
+   "1997"
+  ]
+ },
+ {
+  "date": "1999-06-12",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers リーグカップ 万博記念競技場 1999 1999年 試合日 1999-06-12",
+  "title": "1999-06-12 vs 鹿島アントラーズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1999.html#matches",
+  "years": [
+   "1999"
+  ]
+ },
+ {
+  "date": "1999-06-19",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers リーグカップ 秋田県立中央公園陸上競技場 1999 1999年 試合日 1999-06-19",
+  "title": "1999-06-19 vs 鹿島アントラーズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-1999.html#matches",
+  "years": [
+   "1999"
+  ]
+ },
+ {
+  "date": "2000-12-29",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers 天皇杯 横浜国際総合競技場 2000 2000年 試合日 2000-12-29",
+  "title": "2000-12-29 vs 鹿島アントラーズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-2000.html#matches",
+  "years": [
+   "2000"
+  ]
+ },
+ {
+  "date": "2004-12-19",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers 天皇杯 鳥取（会場名不明） 2004 2004年 試合日 2004-12-19",
+  "title": "2004-12-19 vs 鹿島アントラーズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-2004.html#matches",
+  "years": [
+   "2004"
+  ]
+ },
+ {
+  "date": "2006-06-04",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers リーグカップ カシマサッカースタジアム 2006 2006年 試合日 2006-06-04",
+  "title": "2006-06-04 vs 鹿島アントラーズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-2006.html#matches",
+  "years": [
+   "2006"
+  ]
+ },
+ {
+  "date": "2006-06-08",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers リーグカップ 万博記念競技場 2006 2006年 試合日 2006-06-08",
+  "title": "2006-06-08 vs 鹿島アントラーズ（リーグカップ）",
+  "type": "試合",
+  "url": "gamba/season-2006.html#matches",
+  "years": [
+   "2006"
+  ]
+ },
+ {
+  "date": "2012-12-29",
+  "kana": "Kashima Antlers",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "鹿島アントラーズ Kashima Antlers 天皇杯 エコパスタジアム 遠藤保仁 2012 2012年 試合日 2012-12-29",
+  "title": "2012-12-29 vs 鹿島アントラーズ（天皇杯）",
+  "type": "試合",
+  "url": "gamba/season-2012.html#matches",
+  "years": [
+   "2012"
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "kana": "Kashiwa Reysol",
+  "nat": "",
+  "no": "",
+  "pos": "",
+  "text": "柏レイソル Kashiwa Reysol J1 パナソニックスタジアム吹田 デニス・ヒュメット 2026-27 試合日 2026-12-16",
+  "title": "2026-12-16 vs 柏レイソル（J1）",
+  "type": "試合",
+  "url": "gamba/match-2026-27-j1-16-kashiwa.html",
+  "years": [
+   "2026-27"
+  ]
+ },
+ {
   "date": "",
   "kana": "",
   "nat": "",
@@ -30518,20 +30854,6 @@
   "nat": "",
   "no": "",
   "pos": "",
-  "text": "柏レイソル J1 第16節 パナソニックスタジアム吹田 2026-12-16 今後の日程 対戦予定 2026 2026年",
-  "title": "2026-12-16 vs 柏レイソル（J1）",
-  "type": "今後の日程",
-  "url": "gamba/schedule.html",
-  "years": [
-   "2026"
-  ]
- },
- {
-  "date": "",
-  "kana": "",
-  "nat": "",
-  "no": "",
-  "pos": "",
   "text": "FC町田ゼルビア J1 第20節 パナソニックスタジアム吹田 2026-12-19 今後の日程 対戦予定 2026 2026年",
   "title": "2026-12-19 vs FC町田ゼルビア（J1）",
   "type": "今後の日程",
@@ -30588,8 +30910,8 @@
   "nat": "",
   "no": "",
   "pos": "",
-  "text": "次のJ1 次戦 2026-12-16 19:00 第16節 柏レイソル パナソニックスタジアム吹田 ホーム 2026 2026年",
-  "title": "次の試合：J1 柏レイソル戦",
+  "text": "次のJ1 次戦 2026-12-19 16:00 第20節 FC町田ゼルビア パナソニックスタジアム吹田 ホーム 2026 2026年",
+  "title": "次の試合：J1 FC町田ゼルビア戦",
   "type": "次の試合",
   "url": "gamba/index.html",
   "years": [
@@ -31456,8 +31778,8 @@
   "nat": "",
   "no": "",
   "pos": "",
-  "text": "柏レイソル戦の予習：昨季2位の堅守をどう崩すか 試合プレビュー 2026年12月16日の柏レイソル戦に向け、昨季・今季の相手の成績と直近の対戦成績、ガンバの注目点を整理する。 プレビュー 柏レイソル 2026 2026年",
-  "title": "柏レイソル戦の予習：昨季2位の堅守をどう崩すか",
+  "text": "柏レイソル戦の予習：2025年2位の堅守をどう崩すか 試合プレビュー 2026年12月16日の柏レイソル戦に向け、昨季・今季の相手の成績と直近の対戦成績、ガンバの注目点を整理する。 プレビュー 柏レイソル 2026 2026年",
+  "title": "柏レイソル戦の予習：2025年2位の堅守をどう崩すか",
   "type": "記事",
   "url": "gamba/articles/preview-kashiwa-20261216.html",
   "years": [
